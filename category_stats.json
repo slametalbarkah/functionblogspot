@@ -1,0 +1,29 @@
+{
+  "generated_at": "2026-12-31T15:42:29+07:00",
+  "total_articles": 4103,
+  "by_category": {
+    "General": 3079,
+    "EV & Auto": 88,
+    "Business & Policy": 288,
+    "AI & Tech": 516,
+    "Gadgets": 94,
+    "Hardware & Chips": 38
+  },
+  "top_sources": {
+    "Co": 438,
+    "CNBC": 151,
+    "Dailymail": 126,
+    "Abcnews": 98,
+    "Cbc": 90,
+    "Ars Technica": 89,
+    "WIRED": 89,
+    "TechCrunch": 74,
+    "Cbsnews": 63,
+    "Latimes": 61,
+    "Dw": 56,
+    "Thelocal": 55,
+    "Livemint": 53,
+    "Com": 48,
+    "Sciencedaily": 48
+  }
+}

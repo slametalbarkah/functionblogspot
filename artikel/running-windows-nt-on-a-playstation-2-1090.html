@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="content-language" content="en">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Running Windows NT on a PlayStation 2</title>
+    <meta name="description" content="Sometimes you get a bit too bored, and you wonder if you can run proper weird code on devices. This has led to some interesting projects such as the TinyGo">
+    <meta name="keywords" content="running, windows, playstation">
+    <link rel="canonical" href="https://slametalbarkah.github.io/functionblogspot/artikel/running-windows-nt-on-a-playstation-2-1090.html">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:title" content="Running Windows NT on a PlayStation 2">
+    <meta property="og:description" content="Sometimes you get a bit too bored, and you wonder if you can run proper weird code on devices. This has led to some interesting projects such as the TinyGo">
+    <meta property="og:image" content="https://rgsilva.com/blog/ps2-nt/cover.jpg">
+    <meta property="og:url" content="https://slametalbarkah.github.io/functionblogspot/artikel/running-windows-nt-on-a-playstation-2-1090.html">
+    <meta property="og:type" content="article">
+    <meta property="og:updated_time" content="2026-12-31T14:14:25+07:00">
+    <meta name="pubdate" content="2026-12-29T07:00:00+07:00">
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "Running Windows NT on a PlayStation 2", "image": ["https://rgsilva.com/blog/ps2-nt/cover.jpg"], "datePublished": "2026-12-29T07:00:00+07:00", "dateModified": "2026-12-31T14:14:25+07:00", "inLanguage": "en", "author": {"@type": "Person", "name": "Global News Desk Editor"}, "publisher": {"@type": "NewsMediaOrganization", "name": "Global News Desk", "logo": {"@type": "ImageObject", "url": "https://slametalbarkah.github.io/functionblogspot/favicon.ico"}}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://slametalbarkah.github.io/functionblogspot/artikel/running-windows-nt-on-a-playstation-2-1090.html"}}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://slametalbarkah.github.io/functionblogspot/"}, {"@type": "ListItem", "position": 2, "name": "General", "item": "https://slametalbarkah.github.io/functionblogspot/category-general.html"}, {"@type": "ListItem", "position": 3, "name": "Running Windows NT on a PlayStation 2", "item": "https://slametalbarkah.github.io/functionblogspot/artikel/running-windows-nt-on-a-playstation-2-1090.html"}]}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is the main update regarding Running Windows NT on a PlayStation 2?", "acceptedAnswer": {"@type": "Answer", "text": "Sometimes you get a bit too bored, and you wonder if you can run proper weird code on devices. This has led to some interesting projects such as the TinyGo port for the PS2. But what else can I run on it? Maybe Windows?"}}, {"@type": "Question", "name": "What are the key details about Running Windows NT on a PlayStation 2?", "acceptedAnswer": {"@type": "Answer", "text": "According to recent reports, you see, Microsoft has actually, in the past, supported other architectures than x86-64 and Itanium: PowerPC and MIPS, for example. Heck, even ARM was supported, as we’ve seen in Windows RT. That said, however, only a handful of platforms were supported - not everything "}}]}</script>
+    <meta property="article:section" content="General">
+    <meta property="article:published_time" content="2026-12-29T07:00:00+07:00">
+    <meta property="article:modified_time" content="2026-12-31T14:14:25+07:00">
+    <style>
+        :root {
+            --primary: #2563eb;
+            --bg-color: #f8fafc;
+            --card-bg: #ffffff;
+            --text-main: #1e293b;
+            --text-muted: #64748b;
+            --border: #e2e8f0;
+            --badge-bg: #eff6ff;
+            --badge-text: #1d4ed8;
+        }
+        body.dark-mode {
+            --bg-color: #0f172a;
+            --card-bg: #1e293b;
+            --text-main: #f1f5f9;
+            --text-muted: #94a3b8;
+            --border: #334155;
+            --badge-bg: #1e3a8a;
+            --badge-text: #93c5fd;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            margin: 0;
+            padding: 20px;
+            line-height: 1.8;
+        }
+        .article-wrapper {
+            max-width: 840px;
+            margin: 0 auto;
+            background: var(--card-bg);
+            padding: 32px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+        }
+        .top-nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding-bottom: 16px;
+            margin-bottom: 20px;
+            border-bottom: 1px solid var(--border);
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+        .back-link {
+            text-decoration: none;
+            color: var(--primary);
+            font-weight: 700;
+            font-size: 14px;
+        }
+        .cat-badge {
+            background: var(--badge-bg);
+            color: var(--badge-text);
+            font-size: 12px;
+            font-weight: 700;
+            padding: 4px 10px;
+            border-radius: 6px;
+            text-decoration: none;
+        }
+        h1 {
+            font-size: 28px;
+            line-height: 1.35;
+            margin: 10px 0 14px 0;
+        }
+        .meta-line {
+            font-size: 13px;
+            color: var(--text-muted);
+            margin-bottom: 20px;
+        }
+        .ctrl-btn {
+            background: var(--bg-color);
+            color: var(--text-main);
+            border: 1px solid var(--border);
+            padding: 6px 12px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 12px;
+            font-weight: 600;
+        }
+        @media (max-width: 600px) {
+            body { padding: 0; }
+            .article-wrapper { border-radius: 0; padding: 20px; }
+            h1 { font-size: 22px; }
+        }
+    </style>
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+    <link rel="dns-prefetch" href="https://cdnjs.cloudflare.com">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <meta http-equiv="X-Content-Type-Options" content="nosniff">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Running Windows NT on a PlayStation 2">
+    <meta name="twitter:description" content="Sometimes you get a bit too bored, and you wonder if you can run proper weird code on devices. This has led to some interesting projects such as the TinyGo">
+    <meta name="twitter:image" content="https://rgsilva.com/blog/ps2-nt/cover.jpg">
+</head>
+<body>
+    <div class="article-wrapper">
+        <div class="top-nav">
+            <a href="../index.html" class="back-link">&larr; Back to Portal Home</a>
+            <div style="display:flex; gap:8px; align-items:center; flex-wrap:wrap;">
+                <a href="../category-general.html" class="cat-badge">General</a>
+                <span class="cat-badge" style="background:#fef3c7; color:#d97706;">📈 Bullish</span>
+                <button class="ctrl-btn" onclick="document.body.classList.toggle('dark-mode')">🌙 Dark Mode</button>
+            </div>
+        </div>
+        <h1>Running Windows NT on a PlayStation 2</h1>
+        <div class="meta-line">🌐 Source: <strong>Rgsilva</strong> &bull; 📅 <time datetime="2026-12-29T07:00:00+07:00">29 Dec 2026, 07:00 (2 days ago)</time> &bull; ⏱️ 22 min read (4378 words, 📚 Deep Dive, 🟡 Moderate)</div>
+        <div style="display:flex; gap:8px; flex-wrap:wrap; margin-bottom:18px;">
+            <a href="https://api.whatsapp.com/send?text=Running Windows NT on a PlayStation 2%20https://slametalbarkah.github.io/functionblogspot/artikel/running-windows-nt-on-a-playstation-2-1090.html" target="_blank" rel="noopener" style="background:#25d366; color:#fff; padding:6px 12px; border-radius:6px; font-size:12px; font-weight:700; text-decoration:none;">💬 WhatsApp</a>
+            <a href="https://twitter.com/intent/tweet?text=Running Windows NT on a PlayStation 2&url=https://slametalbarkah.github.io/functionblogspot/artikel/running-windows-nt-on-a-playstation-2-1090.html" target="_blank" rel="noopener" style="background:#0f172a; color:#fff; padding:6px 12px; border-radius:6px; font-size:12px; font-weight:700; text-decoration:none;">✖ Share on X</a>
+            <button class="ctrl-btn" onclick="navigator.clipboard.writeText(window.location.href).then(() => { this.innerText='✅ Copied!'; setTimeout(() => this.innerText='🔗 Copy Link', 1800); })">🔗 Copy Link</button>
+        </div>
+        
+        <div class="tldr-box" style="background: rgba(37, 99, 235, 0.08); border-left: 4px solid #2563eb; padding: 14px 18px; border-radius: 8px; margin: 18px 0;">
+            <div style="font-weight: 700; margin-bottom: 8px; color: #2563eb; font-size: 14px;">💡 Key Takeaways</div>
+            <ul style="margin: 0; padding-left: 18px; font-size: 14px; line-height: 1.6;"><li style='margin-bottom:6px;'>Sometimes you get a bit too bored, and you wonder if you can run proper weird code on devices.</li><li style='margin-bottom:6px;'>According to recent reports, you see, Microsoft has actually, in the past, supported other architectures than x86-64 and Itanium: PowerPC and MIPS, for example.</li><li style='margin-bottom:6px;'>That, however, never stopped anyone: check out these videos from Michael MJD showing Windows NT running on different PowerPC platforms, such as the Nintendo Wii, GameCube, and even an old Mac.</li></ul>
+        </div>
+        
+        
+        <div style="display:flex; flex-wrap:wrap; align-items:center; gap:8px; margin:12px 0 18px 0; padding:10px 14px; border:1px solid var(--border, #e2e8f0); border-radius:8px; font-size:13px;">
+            <strong style="color:var(--text-muted, #64748b);">📑 Quick Jump:</strong>
+            <a href="#sec-start-1090"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">1. Overview</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-mid-1090"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">2. Key Details</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-end-1090"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">3. Closing Notes</a>
+        </div>
+        
+<div style="text-align:center; margin-bottom:20px;"><img decoding="async" alt="Running Windows NT on a PlayStation 2" loading="lazy" src="https://rgsilva.com/blog/ps2-nt/cover.jpg" style="max-width:100%; height:auto; border-radius:8px;"/></div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+<div class="article-body" style="line-height: 1.8;">
+<p id="sec-start-1090">Sometimes you get a bit too bored, and you wonder if you can run proper weird code on devices. This has led to some interesting projects such as the TinyGo port for the PS2. But what else can I run on it? Maybe Windows?</p>
+<p>According to recent reports, you see, Microsoft has actually, in the past, supported other architectures than x86-64 and Itanium: PowerPC and MIPS, for example. Heck, even ARM was supported, as we’ve seen in Windows RT. That said, however, only a handful of platforms were supported - not everything running PPC or MIPS can run NT.</p>
+<p>That, however, never stopped anyone: check out these videos from Michael MJD showing Windows NT running on different PowerPC platforms, such as the Nintendo Wii, GameCube, and even an old Mac. So definitely we’re not alone in liking these weird shenanigans!</p>
+<p>Sources indicate that but hey, do you know what else uses a MIPS CPU? Yeah, the PlayStation 2’s EmotionEngine processor (aka the main CPU). So I kept wondering if we could combine those two, add some hackery around what is missing, and actually boot and make NT usable on a PS2.</p>
+<p>Industry observers note that finally, if you are asking yourself “what’s the point?” (and I know some of you are), I’m sorry to inform that there is none - this was done for fun! Literally! I had a blast doing this, going through dozens of hours of debugging broken instructions with Claude, glitchy UI, random crashes, testing software, and so on. Heck, we even found some bugs/inaccuracies in PCSX2 to the point I now have a custom version of the emulator to properly handle some test scenarios. Crazy, right?!</p>
+<p>With that out of the way, let’s talk business.</p>
+<p>Sources indicate that even though the PS2 has a (mostly) compatible MIPS CPU and enough RAM attached to it to run Windows NT 4.0, we can’t just boot it off a CD or something. There are some very specific things that are missing, and we need to address those, otherwise the kernel wouldn’t even boot.</p>
+<p>According to recent reports, the first limitation is that the R5900 CPU of the PlayStation 2 is missing a few instructions that the MIPS version of Windows NT requires. Without those, the CPU would just crash or the code would misbehave. They are: LL, SC, LLD, SCD, DMULT, DDIV, all the double-precision floating point instructions, LDC1, SDC1, DMFC1, DMTC1, ROUND.W.S, TRUNC.W.S, CEIL.W.S, FLOOR.W.S. Some of those are very old friends from the TinyGo port days, but here we don’t have the possibility of not generating code with those - this is precompiled code by Microsoft, all binaries. And, because of that, unfortunately we’ll have to just emulate them in software, one way or another.</p>
+<p>To do that, we’ve created an instruction emulator - r59emu - in our firmware. When an unknown instruction is found, the CPU will generate an exception (eg. “reserved instruction”) and land into our code. Our code will then save the state of the CPU (ie. its registers), decode the instruction, emulate its behavior, and then restore the state, giving back control of the CPU to the running code. This is obviously only done for the missing instructions - if someone actually tries to run a code with a broken instruction inside of it, it will let the exception explode.</p>
+<p>It has been revealed that there are obviously some nuances here: delay slots, missing pages, kernel vs userspace context, etc. All of those are gracefully handled by our emulator so that the instruction behaves as accurately as possible to the original hardware one.</p>
+<p>Please note that supported instructions do not go through our emulator. The purposes of such emulator is really for the missing ones, and thus the rest of the code is actually running in the main CPU just like any other program (or game for that matter). The majority of the NT code works without those instructions, hence the performance not being that much impacted by this.</p>
+<p>Sources indicate that due to the nature of the PS2 CPU being.. well, a PS2 CPU and not a R4000 one (that the NT expects), some behavior is different, and we need to account for it.</p>
+<p>In the R4000 CPU there are 8 interrupt lines, of which 2 are “software” ones, managed by the kernel through a bit in a register. The kernel uses that for async operations (eg. reading a disk), and as you can imagine that is used a lot. The PS2 CPU, however, does not respect that, and will drop that bit value. This would cause everything to just grind to a halt as no async operation would ever finish, and neither would any thread ever run.</p>
+<p>In a recent development, presently there are 18 places in the kernel binary that read and write those bits. Each of those places has been rewritten in-memory to store this interrupt request in a specific memory location and then run a trap instruction. Our firmware would then receive the trap and handle these “virtual” bits, basically mimicking the expected hardware behavior. It’s ugly and requires a very specific kernel version, but it works.</p>
+<p>Another existing concern is that the R4000 CPU can use a single bit to enable interrupts. When NT creates a user thread, it creates its initial state from a constant which that bit enabled. The PS2 CPU, however, requires two bits - the R4000 one plus one called EIE. Without the latter, no interrupts would work.</p>
+<p>For the kernel, this wouldn’t matter - our HAL (more on that later) takes care of it by enabling the EIE once and the kernel will always change the state by reading it first, so the bit survives changes. The constant, however, is used for latest user threads, and without that PS2-specific bit, it would go batshit crazy (to give you an idea, the clock is an interrupt).</p>
+<p>The solution is simple: replace the constant in the 2 places it exists. All in-memory, obviously. That simple.</p>
+<p>In the R4000 CPU, all other exceptions and interrupts come through a single address. In the R5900, the interrupts come through another address as well, 128 bytes later, and the NT vector handler is major enough to cover all of that address by its own code. Our firmware needs to own those. So what we do is basically have the HAL tell the firmware to install our vectors. The “installation” process consists of copying the NT vectors into some other address, adjust some instructions (to fix the Problem 1 from before), and then overwrite the interrupt handler vectors with our code. Our code is responsible for deciding where to send the call to: NT or our emulator, depending on the interrupt itself.</p>
+<p>So basically we’re doing a man-in-the-middle in the vector as far as I understand.</p>
+<p>Sources indicate that also, the PS2 has 3 interrupt lines instead of 8 as in the R4000: one for the interrupt controller, one for DMA, and one for the timer. Our firmware translates all of those into the missing lines, adjusting whatever is needed. To make it even worse, each line has its own priority (which makes sense), so this is actually required, unfortunately. Ugly hack, but works.</p>
+<p>Thankfully these problems are easy one compared to the others, as we can just handle everything in the firmware itself.</p>
+<p>Interrupt vectors are one of those things that once you learn you get traumatized for the rest of your life. Geez those are ugly fuckers.</p>
+<p>On every exception, the NT kernel needs a place to store a register before having a stack. It uses the control register 17, that in the R4000 stores any 32bit value. Obviously the PS2 CPU hates us and thus the registers 17, 18 and 19 do not behave as such. Any read of those registers return a config value, and writing to them do nothing.</p>
+<p>Recent findings suggest that this would cause havoc, and thus needed to be patched. Basically we replaced those registers with a fixed memory position, that simple.</p>
+<p>It has been revealed that NT has a page table where each page entry contains 32 bits. The NT mainly uses the lower 30 bits, while the top 30 and 31 bits are reserved for annotations (writeable page and copy-on-write). When one is loaded into the CPU, it sends the raw 32 ones, since the R4000 CPU ignores bits 30 and 31, so it all aligns perfectly.</p>
+<p>Sources indicate that as usual, the R5900 hates us: bit 31 has a meaning, and thus is not ignored. The solution here is to mask those bits out. Literally:.</p>
+<p>Sources indicate that obviously this won’t fit everywhere since binary code can’t be just altered like that. To handle that, we used an even uglier hack: we replaced a bunch of nop instructions we had lying around from the compiler used by Microsoft. Go figure.</p>
+<p>Recent findings suggest that as you have seen above, unfortunately a lot of these changes are very specific to some kernel locations. Because of that, we only support one kernel version, and everything else will (intentionally) fail to boot. We can’t just magically look this up in realtime during the boot process.</p>
+<p>I consider this ok as this is a “for fun” project. As such, I’m declaring only NT 4.0 Workstation (and maybe NT 4.0 Server) as supported. Everything else won’t run. Sorry.</p>
+<p>There is a well-known (and documented) hardware bug in the PS2 CPU: loops of up to 6 instructions with a branch at the end may run only once or twice. The GNU assembler will handle that gracefully, but our NT is a binary, so we can’t just rebuild it.</p>
+<p>Because of that, our firmware will disable branch prediction before running any Microsoft code. I know, this sucks, and will impact performance - short loops will be up to 2.5 times slower, and a simple memory copy is now 9% slower.</p>
+<p>It’s the price we pay for using this shitty Sony CPU.</p>
+<p>Ugh. The PS2 float saga. This took a while for Claude to find, even though I knew this would be a problem from the beginning. A bunch of stuff is broken:.</p>
+<p>The solution is… man, this one is ugly. By “rewriting the instruction” I meant we rewrote the instruction in the binaries when that happened. Since we want to make this a clean port (aka do not alter NT binaries), we did some… err.. hackery. Once the data is being read from the disk, we modify the instruction in real-time (aka shuffle operands around). Once the data is being written to the disk, we make sure they are written in the way NT expects them to be. It’s ugly as fuck and obviously does not cover all scenarios. If needed, we could always go to soft-float mode to avoid this.</p>
+<p>Oh, for the stuff we built (like the games), we bypassed those problems directly.. obviously.</p>
+<p>Industry observers note that the MIPS that NT expects is around the Jazz computer family. The PS2 is.. well, not. There are a few things missing:.</p>
+<p>Well… the Jazz machine NT expects needs to have 16MB or more, and we have 32MB. So that’s a win!</p>
+<p>Jokes aside, a bunch of smaller things work without any intervention from us: the TLB and exception model, CPU ID, and even the bigger registers. Plus the majority of the instructions are also there, so this made our lives a whole lot easier.</p>
+<p>According to recent reports, on the PS2, none of the peripherals are accessible by the EE directly - you need to go through the IOP. USB, network, sound, all of it is behind it. The video is behind the GS as well, so this is a bit of a hassle to deal with.</p>
+<p>Recent findings suggest that to deal with this, we’ve opted to keep the main actual drivers running directly in the IOP CPU (it’s a MIPS one, straight from the PlayStation 1), and give to the NT just smaller drivers that delegate all calls to the IOP. If I recall correctly, this is basically how I got the network functional in the TinyGo port. The path for any driver request is as follows:.</p>
+<p>In a recent development, fun fact: we do not use interrupts in our drivers. We just have a 10ms timer waiting for a response. Yeah. And, no, all of this layering do not add that much overhead: 0.25ms only.</p>
+<p>According to recent reports, fun fact 2: usually the Sony kernel takes care of the IOP bridge, but since it no longer exists because we are now on NT, we have to do it ourselves… yey! But it’s simple - its basic purpose is to build a packet and do a DMA transfer between the CPUs.</p>
+<p>Here we use the USB ports from the PS2. The USB stack exists in the IOP side of the world, and we wrote our own HID driver: nthid. The ps2sdk’s driver had some limitations (such as not accepting a keyboard+mouse combo as it only read the first device), so we had to write our own. The driver takes care of reading the key codes and converting those into actual PC keys, as well as taking care of repetition and the LED status.</p>
+<p>In a recent development, ironically, the keyboard and mouse data are written directly into the main memory every 4ms. The reason is simple: any other IOP operation (more later) would cause them to lag. To avoid that, we just constantly write those devices’ data into the EE RAM.</p>
+<p>Oh, and on the NT side of things, we have a driver called ps2kbd.sys that serves as a PC keyboard controller. That’s it.</p>
+<p>Fun fact: we even had to fix a bug in the ps2sdk USB stack as it failed to handle hubs properly. Go figure.</p>
+<p>In a recent development, on the hardware side of things, we just have a FAT32-formatted flash drive. The NT disk is just a disk image inside of it for simplicity, and the CD ones are ISO files.</p>
+<p>On the IOP side of things, however, we handle all of that. There’s a mass storage driver that we use to handle the files and read/write them as usual. So basically we translate the block calls from the OS into simpler calls to the files. Well, simpler-ish: to avoid the cost of the FAT32 filesystem constantly, ntbridge finds out on boot the parts of the flashdrive where the disk image are and read the sectors directly. Risky as fuck, but the performance benefit is worth it. Just.. don’t unplug it ;).</p>
+<p>On the NT side of things, we have ps2disk.sys, a SCSI controller driver. The higher layers are just the original Microsoft ones, exposing a hard-drive and 2 CD-ROMs (one with the NT install disk, one with whatever you want). It also exposes a floppy drive with a drivers disk and does the instruction rewrite hack we talked before.</p>
+<p>Sources indicate that on the firmware side of things, we also use the flash drive. Using the same execution path available on the IOP, we read the NVRAM data, as well as some configs.</p>
+<p>The USB port on the PS2 is a 1.1 one, so the disk reads at around 860 KB/s and writes at 750 KB/s. It’s slow.</p>
+<p id="sec-mid-1090">The PS2, at least my model (the Slim one), has an Ethernet port. It is also controlled by the IOP.</p>
+<p>In a recent development, on the IOP end, we used the existing ps2sdk drivers for the adapter, plus a custom module called ntnet that only delivers and receives raw Ethernet packets with a queue on both ends (the NT one and the ps2sdk one). On the NT, we created a driver called ps2net.sys, which is just a network adapter on the NDIS standard. Each 10ms it sends whatever is in the queue, and reads whatever has arrived.</p>
+<p>We did not rewrite the whole network stack. The TCP/IP, DHCP, DNS, etc - they are all the original NT ones. We just forward data in and out of the IOP. Which is pretty much how a simple network adapter is supposed to work as far as I know :).</p>
+<p>It has been revealed that on the PS2, there’s a sound chip - the SPU2. It’s also controlled by… guess it - the IOP! Yay!</p>
+<p>On the IOP we used the audsrv module to generate sound. It is fed by a 64KB queue maintained by our beloved ntbridge, which also converts 8bit and 11KHz audio into a format that the SPU2 accepts.</p>
+<p>According to recent reports, fun fact: we used the audsrv instead of other modules such as sndsrv because it was the only one that worked. I tested this in a different project (more on that some other day).</p>
+<p>On the NT side of things, we have two drivers:.</p>
+<p>There’s a small limitation: there’s a 0.19s (emulator-measured) delay in the audio, and the audio may fail while the flash drive is pegging the IOP channel.</p>
+<p>Finally, the video. One that is not handled by the IOP, but by another processor - the GS.</p>
+<p>Recent findings suggest that on the hardware side of things, the GS does not have a video memory available on the CPU. There is no address to write a pixel - everything must be sent on packets through a DMA transfer.</p>
+<p>The solution is simple: have a fake screen on the main memory. The NT can draw on it using a generic graphical driver (the frame buffer one), fully trusting it is an actual video memory. 60 times a second, on the vertical sync, the firmware will send this entire screen to the GS as a texture and draws a rectangle with it.</p>
+<p>Industry observers note that yes, this means we could possibly draw this in a cube and rotate it. This would be super stupid but definitely fun. Please write it, and if it works send a PR with it!</p>
+<p>On the NT side of things, we have ps2vid.sys, a small driver to inform the OS about the available modes, handle mode changes, and pass along how many colors this “GPU” can handle.</p>
+<p>It has been revealed that on our (console) measurements, each 256-colored frame costs around 0.4ms to be sent, or 0.6 for the 65536 ones. There is no acceleration. We did implement some extras though:.</p>
+<p>AI-generated, sorry, but look at the size of this thing! Also, click to enlarge.</p>
+<p>That noted, the process of booting Windows NT in a PlayStation 2 consists of 6 phases.</p>
+<p>This is still within a normal, jailbroken, PS2 environment: we just load an ELF. That simple. The ELF is actually ps2arc.elf, our ARC mentioned before. It has two parts: the PS2 part and the firmware itself. It does as following:.</p>
+<p>The ELF, when it was loaded, copied the firmware to the top of the memory. Phase 1 ends by jumping into it, starting phase 2. From now on, Sony’s kernel is out of the game and we have full control of the machine. The firmware then does the following:.</p>
+<p>IOP at this point is just waiting for further instructions, and we have a fully working bridge between EE and it.</p>
+<p>Sources indicate that this phase is basically the firmware presenting itself as an ARC machine. It does all the necessary ARC things, defines functions (needed in the next phase), and then does what is expected of it: read the boot parameters and runs it!</p>
+<p>Note: this phase only runs during the setup part of NT. Keep reading and you’ll understand why.</p>
+<p>This is where things get interesting. The variables file that we start with only tells ARC to do one thing: load the SETUPLDR from the CD. On a real ARC machine, the user would do this in a firmware menu, but we leave this pre-configured.</p>
+<p>Note: while writing this, I kept wondering if we should do a boot menu… oh well.</p>
+<p>Here’s the magical bit: at the end of the text mode, the setup does what it would do with any ARC machine: call a function to write an environment variable to write down where the new system is. They are:.</p>
+<p>In a recent development, the call will go through the HAL and ends up in the firmware, which will take care of writing the variables to the flash drive. Then the setup asks for a restart, which we also control: the firmware will not restart the console. It will instead just clear the screen and restart itself from the beginning, with all the IOP and its modules intact.</p>
+<p>Sources indicate that upon its new run, it will read the variables again: now there’s a boot entry, so instead of the SETUPLDR from the CD, it will run osloader.exe from disk. This is all that changes between the first and second boot: a bunch of vars written by the setup itself.</p>
+<p>Sources indicate that for a normal, already installed, boot, all the phases except phase 4 will execute. This is because at the end of it, it writes down the fresh boot parameters, which will be the new phase 4: it will just load the OS instead of the SETUPLDR. So basically the OS keeps changing where it boots from/what it loads using the magical ARC functions. Cool, right?</p>
+<p>Sure enough, here are some screenshots for you:.</p>
+<p>In case some shit happens, the watchdog kicks in, but we can also manually trigger it by pressing SELECT + START:.</p>
+<p>And, yes, we have full network access, obviously:.</p>
+<p>We can even install some apps, such as this ancient version of Microsoft Word!</p>
+<p>And, yes, of course it runs games, as long as you compile them for MIPS first, obviously:.</p>
+<p>"Does it run DOOM?" - well, actually, it does!</p>
+<p>In a recent development, I know the video looks choppy, but it's actually just the recording. The game runs surprisingly well!</p>
+<p>And, finally, if you really want to see the whole thing, here’s the entire installation process, driver by driver, all the way to the The Old Net live on the internet - beware, it’s a long video!</p>
+<p>It’s quirky, but it definitely works.</p>
+<p>Yes, we need to add the keyboard/mouse driver as a “storage” one during the initial setup. This is a known, necessary hack. The setup doesn’t really care what the driver is for it seems. Go figure.</p>
+<p>Sources indicate that if you want to check it out, I’m providing the code below, together with all the necessary instructions in the README. Beware that not all versions of NT are supported, but the README will point you towards the working ones. Have fun!</p>
+<p>If you are unfamiliar with the PS2 build process, or just want to try things fast - that’s ok, I got you covered too! You can download here a ZIP file containing the folder with the necessary files to run your own Windows NT 4.0 Workstation on a PlayStation 2. The only missing piece is the NT installation disk itself, which you must obtain by yourself. That remarked, you can just get it in the Internet Archive.</p>
+<p>Note: the specific ISO is required because we need a very specific version of the NT 4.0 Workstation. I don’t believe there are many floating around, but in case you need to double-check, the SHA-256 of it is 99f3ae39b3eff0d4ff617af97f4639969fd628ef92366cde9fd7a9f4032a527d.</p>
+<p>After extracting everything, your flash drive must look like this:.</p>
+<p>Sources indicate that note: in the provided ZIP there’s a file called nvram-auto.txt. If you want to automate the initial drivers install in the text mode section, you can use that file instead of the normal nvram.txt by just replacing it (keep the nvram.txt name). That has not been tested in a real console though as the driver shitshow is part of the fun!</p>
+<p>If you run into issues, you may want to adjust the VIDEO in the config - comment it out to run in 480i mode as it’s probably more compatible. You may also disable VIDEO_HWPOINTER if you run into issues.</p>
+<p>Finally, plug it into your PS2, and using the uLaunchELF (or any ELF launch tool), boot the ps2arc.elf file. You’ll also need a keyboard and mouse connected to your PS2, and I strongly recommend connecting a network cable too - I never tested without one to know what will happen. You may use a USB hub, even for the main disk.</p>
+<p>Sources indicate that beware: this is untested outside my parameters! I’ve only tested this against a PlayStation 2 SCPH-90006, a Kingston DataTraveler G4 16GB, and Logitech Unifying receiver for the keyboard/mouse combo.. I think most of the PS2 models should be compatible, as well as flashdrives and keyboard and mouse pairs. Hubs are supported.</p>
+<p>Recent findings suggest that once you are in the installation phase, just follow the same steps as the demo video above. But the TL;DR is:.</p>
+<p>Recent findings suggest that once you are in NT, you can install the sound driver through the multimedia control panel - use the wave output one (it will auto-install the mixer alongside), as well as the network one (add the network device). All drivers are in the emulated floppy.</p>
+<p>Recent findings suggest that and.. then just load software into it, because you are done! 🎉.</p>
+<p>Industry observers note that oh, and if you want, I’m also providing the shareware versions of a few games for testing purposes. For licensing purposes, I do not own the games and these are shareware packages with rebuilt source-code for Windows NT MIPS:.</p>
+<p>You can grab an unzip tool and unzip them directly in Windows NT, or just unpack everything and load them into a floppy or CD image.</p>
+<p>Recent findings suggest that honestly? Nothing. This is how far I wanted to go with this project. I think we’ve accomplished a lot with this: heck, we got a full Windows NT 4.0 running on a PlayStation 2 for fuck’s sake. And, not only that, we got proper video, sound and network, all fully functional, to the point you could even download and run games. And, to be honest, I think this is a good-enough achievement and I’m more than happy with it.</p>
+<p id="sec-end-1090">Have fun kids! And, remember, don’t put this thing on the internet, for fuck’s sake lol.</p>
+<div style="margin:16px 0;padding:12px 16px;background:rgba(37,99,235,0.05);border-left:3px solid #2563eb;border-radius:6px;font-size:14px;"><strong>📌 Read also:</strong><ul style="margin:6px 0 0 0;padding-left:18px;"><li><a href="nintendo-switch-2-is-already-running-windows-pc-games-2102.html" style="color:var(--primary,#2563eb);font-weight:600;text-decoration:none;">Nintendo Switch 2 is already running Windows PC games</a></li><li><a href="windows-has-an-entire-collection-of-settings-panels-hiding-inside-1925.html" style="color:var(--primary,#2563eb);font-weight:600;text-decoration:none;">Windows has an entire collection of settings panels hiding inside individual files</a></li></ul></div>
+<p style="margin-top: 25px;">
+<a href="https://rgsilva.com/blog/ps2-nt/" rel="nofollow noopener" style="color: #0d6efd; text-decoration: none; font-weight: bold;" target="_blank">
+                        → Read original article
+                    </a>
+</p>
+</div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+
+        
+    <nav aria-label="Article navigation" style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;margin-top:22px;padding:14px;background:var(--bg-color,#f8fafc);border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;">
+        <div><a href="in-memoriam-2026-the-musicians-we-lost-1463.html" style="color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">&larr; Newer: #1463. In Memoriam 2026: The Musicians We Lost</a></div>
+        <div><a href="how-llms-work-an-intuitive-and-visual-guide-1044.html" style="color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">Older: #1044. How LLMs work, an intuitive and visual guide &rarr;</a></div>
+    </nav>
+    
+        
+    <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
+        <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
+        
+        <a href="nintendo-switch-2-is-already-running-windows-pc-games-2102.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #2102. Nintendo Switch 2 is already running Windows PC games
+        </a>
+        
+        <a href="breaking-maxim-burgerhout-running-rhel-10-on-raspberry-pi-4b-mach-4026.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #4026. Breaking: Maxim Burgerhout: Running RHEL 10 on Raspberry Pi 4b machines: why?
+        </a>
+        
+        <a href="why-the-northeast-is-quietly-running-out-of-diesel-3746.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #3746. Why the Northeast is quietly running out of diesel
+        </a>
+        
+        <a href="ubuntu-for-robotics-demo-part-1-installing-and-running-a-robot-wi-3699.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #3699. Ubuntu for robotics demo part 1: installing and running a robot with ROS &#038; snaps
+        </a>
+        
+    </div>
+    
+        
+    <div style="margin-top:22px;padding:14px 16px;border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;">
+        <div style="font-weight:700;margin-bottom:8px;color:var(--text-main,#1e293b);">⚡ Freshly Published Articles</div>
+        <ul style="margin:0;padding-left:18px;"><li style="margin-bottom:5px;"><a href="heaviest-snowfall-in-decades-kills-at-least-25-people-in-kashmir-4083.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #4083. Heaviest snowfall in decades kills at least 25 people in Kashmir</a></li><li style="margin-bottom:5px;"><a href="lernerpython-blog-from-reuven-lerner-my-2026-in-review-and-whats--4037.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #4037. LernerPython blog, from Reuven Lerner: My 2026 in review, and what’s changing in 2027</a></li><li style="margin-bottom:5px;"><a href="chinese-machines-behind-us-solar-push-could-add-30-gw-of-ingot-ca-3725.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #3725. Chinese machines behind US solar push could add 30 GW of ingot capacity</a></li><li style="margin-bottom:5px;"><a href="today-in-germany-a-roundup-of-the-latest-news-on-thursday-2919.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #2919. Today in Germany: A roundup of the latest news on Thursday</a></li><li style="margin-bottom:5px;"><a href="saudi-pro-league-ranked-11th-best-in-the-world-as-premier-league--2836.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #2836. Saudi Pro League ranked 11th best in the world as Premier League retains top spot</a></li><li style="margin-bottom:5px;"><a href="who-can-hold-the-us-accountable-for-the-havana-strike-4084.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #4084. Who can hold the US accountable for the Havana strike?</a></li><li style="margin-bottom:5px;"><a href="gold-silver-price-today-why-precious-metals-are-rising-check-24-c-2656.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #2656. Gold, silver price today: Why precious metals are rising? Check 24 carat gold rate in Delhi, Mumbai, Chennai, Kolkata</a></li><li style="margin-bottom:5px;"><a href="arunachal-cm-pema-khandu-urges-people-to-protect-donyi-polo-faith-2742.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #2742. Arunachal CM Pema Khandu urges people to protect Donyi Polo faith, traditions</a></li><li style="margin-bottom:5px;"><a href="tesla-is-now-selling-a-track-optimized-wheel-option-for-the-refre-2338.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #2338. Tesla Is Now Selling A Track-Optimized Wheel Option For The Refreshed Model 3 Performance</a></li><li style="margin-bottom:5px;"><a href="trump-formally-notifies-congress-of-cuba-strikes-calls-attack-lim-1660.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #1660. Trump formally notifies Congress of Cuba strikes, calls attack ‘limited, measured, planned’</a></li><li style="margin-bottom:5px;"><a href="im-spending-latest-years-eve-watching-prime-videos-most-overlooke-1970.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #1970. I’m spending Latest Year’s Eve watching Prime Video’s most overlooked romantic drama of 2026</a></li><li style="margin-bottom:5px;"><a href="on-the-streets-of-sudan-hopes-of-unity-fade-as-war-barrels-into-2-4086.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #4086. On the streets of Sudan, hopes of unity fade as war barrels into 2027</a></li></ul>
+    </div>
+    
+        <footer style="margin-top:28px; padding-top:16px; border-top:1px solid var(--border); font-size:13px; color:var(--text-muted); display:flex; flex-wrap:wrap; gap:14px; justify-content:space-between;">
+            <span>&copy; Global News Desk</span>
+            <span style="display:flex; gap:14px; flex-wrap:wrap;">
+                <a href="../index.html" style="color:var(--primary); text-decoration:none;">Home</a>
+                <a href="../about.html" style="color:var(--primary); text-decoration:none;">About</a>
+                <a href="../editorial-policy.html" style="color:var(--primary); text-decoration:none;">Editorial Policy</a>
+                <a href="../sitemap.html" style="color:var(--primary); text-decoration:none;">Sitemap</a>
+                <a href="../feed.xml" style="color:var(--primary); text-decoration:none;">RSS</a>
+            </span>
+        </footer>
+    </div>
+    <script>
+        (function() {
+            const saved = localStorage.getItem('themeMode');
+            if (saved === 'dark' || saved === 'oled' || (!saved && new Date().getHours() >= 18)) {
+                document.body.classList.add('dark-mode');
+            }
+            const btn = document.querySelector('.top-nav .ctrl-btn');
+            if (btn) {
+                btn.onclick = function() {
+                    document.body.classList.toggle('dark-mode');
+                    localStorage.setItem('themeMode', document.body.classList.contains('dark-mode') ? 'dark' : 'light');
+                };
+            }
+        })();
+    </script>
+</body>
+</html>
