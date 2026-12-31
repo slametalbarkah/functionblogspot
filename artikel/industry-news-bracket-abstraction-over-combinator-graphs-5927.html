@@ -1,0 +1,499 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="content-language" content="en">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Industry News: Bracket Abstraction over Combinator Graphs</title>
+    <meta name="description" content="Recent findings suggest that having spent the past six months preparing for and defending my PhD thesis, I finally have some time for hacking. My current r">
+    <meta name="keywords" content="industry, bracket, abstraction, combinator, graphs">
+    <link rel="canonical" href="https://slametalbarkah.github.io/functionblogspot/artikel/industry-news-bracket-abstraction-over-combinator-graphs-5927.html">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:title" content="Industry News: Bracket Abstraction over Combinator Graphs">
+    <meta property="og:description" content="Recent findings suggest that having spent the past six months preparing for and defending my PhD thesis, I finally have some time for hacking. My current r">
+    <meta property="og:image" content="https://www.krook.dev/resources/me.jpg">
+    <meta property="og:url" content="https://slametalbarkah.github.io/functionblogspot/artikel/industry-news-bracket-abstraction-over-combinator-graphs-5927.html">
+    <meta property="og:type" content="article">
+    <meta property="og:updated_time" content="2027-01-01T03:12:28+07:00">
+    <meta name="pubdate" content="2026-12-29T07:00:00+07:00">
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "Industry News: Bracket Abstraction over Combinator Graphs", "image": ["https://www.krook.dev/resources/me.jpg"], "datePublished": "2026-12-29T07:00:00+07:00", "dateModified": "2027-01-01T03:12:28+07:00", "inLanguage": "en", "author": {"@type": "Person", "name": "Global News Desk Editor"}, "publisher": {"@type": "NewsMediaOrganization", "name": "Global News Desk", "logo": {"@type": "ImageObject", "url": "https://slametalbarkah.github.io/functionblogspot/favicon.ico"}}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://slametalbarkah.github.io/functionblogspot/artikel/industry-news-bracket-abstraction-over-combinator-graphs-5927.html"}}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://slametalbarkah.github.io/functionblogspot/"}, {"@type": "ListItem", "position": 2, "name": "General", "item": "https://slametalbarkah.github.io/functionblogspot/category-general.html"}, {"@type": "ListItem", "position": 3, "name": "Industry News: Bracket Abstraction over Combinator Graphs", "item": "https://slametalbarkah.github.io/functionblogspot/artikel/industry-news-bracket-abstraction-over-combinator-graphs-5927.html"}]}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is the main update regarding Industry News: Bracket Abstraction over Combinator Graphs?", "acceptedAnswer": {"@type": "Answer", "text": "Recent findings suggest that having spent the past six months preparing for and defending my\n      PhD thesis, I finally have some time for hacking. My current\n      research involves combinator graph reduction and all the\n      interesting mechanisms that entails. Recently, I needed to\n      implem"}}, {"@type": "Question", "name": "What are the key details about Industry News: Bracket Abstraction over Combinator Graphs?", "acceptedAnswer": {"@type": "Answer", "text": "Industry observers note that in this post, I introduce bracket abstraction and graph\n      reduction, then show how I separate the abstraction rules from the\n      operations that inspect and build the graph. The result is a\n      function that feels “beautifully functional”, and something I\n      w"}}]}</script>
+    <meta property="article:section" content="General">
+    <meta property="article:published_time" content="2026-12-29T07:00:00+07:00">
+    <meta property="article:modified_time" content="2027-01-01T03:12:28+07:00">
+    <style>
+        :root {
+            --primary: #2563eb;
+            --bg-color: #f8fafc;
+            --card-bg: #ffffff;
+            --text-main: #1e293b;
+            --text-muted: #64748b;
+            --border: #e2e8f0;
+            --badge-bg: #eff6ff;
+            --badge-text: #1d4ed8;
+        }
+        body.dark-mode {
+            --bg-color: #0f172a;
+            --card-bg: #1e293b;
+            --text-main: #f1f5f9;
+            --text-muted: #94a3b8;
+            --border: #334155;
+            --badge-bg: #1e3a8a;
+            --badge-text: #93c5fd;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            margin: 0;
+            padding: 20px;
+            line-height: 1.8;
+        }
+        .article-wrapper {
+            max-width: 840px;
+            margin: 0 auto;
+            background: var(--card-bg);
+            padding: 32px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+        }
+        .top-nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding-bottom: 16px;
+            margin-bottom: 20px;
+            border-bottom: 1px solid var(--border);
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+        .back-link {
+            text-decoration: none;
+            color: var(--primary);
+            font-weight: 700;
+            font-size: 14px;
+        }
+        .cat-badge {
+            background: var(--badge-bg);
+            color: var(--badge-text);
+            font-size: 12px;
+            font-weight: 700;
+            padding: 4px 10px;
+            border-radius: 6px;
+            text-decoration: none;
+        }
+        h1 {
+            font-size: 28px;
+            line-height: 1.35;
+            margin: 10px 0 14px 0;
+        }
+        .meta-line {
+            font-size: 13px;
+            color: var(--text-muted);
+            margin-bottom: 20px;
+        }
+        .ctrl-btn {
+            background: var(--bg-color);
+            color: var(--text-main);
+            border: 1px solid var(--border);
+            padding: 6px 12px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 12px;
+            font-weight: 600;
+        }
+        @media (max-width: 600px) {
+            body { padding: 0; }
+            .article-wrapper { border-radius: 0; padding: 20px; }
+            h1 { font-size: 22px; }
+        }
+    </style>
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+    <link rel="dns-prefetch" href="https://cdnjs.cloudflare.com">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <meta http-equiv="X-Content-Type-Options" content="nosniff">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Industry News: Bracket Abstraction over Combinator Graphs">
+    <meta name="twitter:description" content="Recent findings suggest that having spent the past six months preparing for and defending my PhD thesis, I finally have some time for hacking. My current r">
+    <meta name="twitter:image" content="https://www.krook.dev/resources/me.jpg">
+</head>
+<body>
+    <div class="article-wrapper">
+        <div class="top-nav">
+            <a href="../index.html" class="back-link">&larr; Back to Portal Home</a>
+            <div style="display:flex; gap:8px; align-items:center; flex-wrap:wrap;">
+                <a href="../category-general.html" class="cat-badge">General</a>
+                <span class="cat-badge" style="background:#fef3c7; color:#d97706;">⚖️ Neutral</span>
+                <button class="ctrl-btn" onclick="document.body.classList.toggle('dark-mode')">🌙 Dark Mode</button>
+            </div>
+        </div>
+        <h1>Industry News: Bracket Abstraction over Combinator Graphs</h1>
+        <div class="meta-line">🌐 Source: <strong>Krook</strong> &bull; 📅 <time datetime="2026-12-29T07:00:00+07:00">29 Dec 2026, 07:00 (2 days ago)</time> &bull; ⏱️ 11 min read (2266 words, 📚 Deep Dive, 🟡 Moderate)</div>
+        <div style="display:flex; gap:8px; flex-wrap:wrap; margin-bottom:18px;">
+            <a href="https://api.whatsapp.com/send?text=Industry News: Bracket Abstraction over Combinator Graphs%20https://slametalbarkah.github.io/functionblogspot/artikel/industry-news-bracket-abstraction-over-combinator-graphs-5927.html" target="_blank" rel="noopener" style="background:#25d366; color:#fff; padding:6px 12px; border-radius:6px; font-size:12px; font-weight:700; text-decoration:none;">💬 WhatsApp</a>
+            <a href="https://twitter.com/intent/tweet?text=Industry News: Bracket Abstraction over Combinator Graphs&url=https://slametalbarkah.github.io/functionblogspot/artikel/industry-news-bracket-abstraction-over-combinator-graphs-5927.html" target="_blank" rel="noopener" style="background:#0f172a; color:#fff; padding:6px 12px; border-radius:6px; font-size:12px; font-weight:700; text-decoration:none;">✖ Share on X</a>
+            <button class="ctrl-btn" onclick="navigator.clipboard.writeText(window.location.href).then(() => { this.innerText='✅ Copied!'; setTimeout(() => this.innerText='🔗 Copy Link', 1800); })">🔗 Copy Link</button>
+        </div>
+        
+        <div class="tldr-box" style="background: rgba(37, 99, 235, 0.08); border-left: 4px solid #2563eb; padding: 14px 18px; border-radius: 8px; margin: 18px 0;">
+            <div style="font-weight: 700; margin-bottom: 8px; color: #2563eb; font-size: 14px;">💡 Key Takeaways</div>
+            <ul style="margin: 0; padding-left: 18px; font-size: 14px; line-height: 1.6;"><li style='margin-bottom:6px;'>Recent findings suggest that having spent the past six months preparing for and defending my
+      PhD thesis, I finally have some time for hacking.</li><li style='margin-bottom:6px;'>Industry observers note that in this post, I introduce bracket abstraction and graph
+      reduction, then show how I separate the abstraction rules from the
+      operations that inspect and build the graph.</li><li style='margin-bottom:6px;'>Combinatory logic is more than a hundred years old.</li></ul>
+        </div>
+        
+        
+        <div style="display:flex; flex-wrap:wrap; align-items:center; gap:8px; margin:12px 0 18px 0; padding:10px 14px; border:1px solid var(--border, #e2e8f0); border-radius:8px; font-size:13px;">
+            <strong style="color:var(--text-muted, #64748b);">📑 Quick Jump:</strong>
+            <a href="#sec-start-5927"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">1. Overview</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-mid-5927"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">2. Key Details</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-end-5927"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">3. Closing Notes</a>
+        </div>
+        
+<div style="text-align:center; margin-bottom:20px;"><img decoding="async" alt="Industry News: Bracket Abstraction over Combinator Graphs" loading="lazy" src="https://www.krook.dev/resources/me.jpg" style="max-width:100%; height:auto; border-radius:8px;"/></div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+<div class="article-body" style="line-height: 1.8;">
+<p id="sec-start-5927">Recent findings suggest that having spent the past six months preparing for and defending my
+      PhD thesis, I finally have some time for hacking. My current
+      research involves combinator graph reduction and all the
+      interesting mechanisms that entails. Recently, I needed to
+      implement bracket abstraction, a well-known algorithm for
+      compiling lambda terms to combinators, over a graph. Implementing
+      the algorithm was no problem, but the heap operations obscured the
+      concise rules of the classical version.</p>
+<p>Industry observers note that in this post, I introduce bracket abstraction and graph
+      reduction, then show how I separate the abstraction rules from the
+      operations that inspect and build the graph. The result is a
+      function that feels “beautifully functional”, and something I
+      would be happy to show my advisors!</p>
+<p>Combinatory logic is more than a hundred years old. In 1920,
+      Moses Schönfinkel gave a lecture on the subject to the Göttingen
+      Mathematical Society. Heinrich Behmann prepared it for publication
+      in 1924[1]. A central topic of
+      combinatory logic is the treatment and elimination of quantified
+      variables. Haskell Curry[2] encountered Schönfinkel’s
+      paper while working on similar problems and went on to spend much
+      of his career developing the theory.</p>
+<p>Sources indicate that there are many combinators, with many uses. For now, I will
+      introduce three: S, K, and I. Together, they are known as the SKI
+      combinators. Their defining equations are:.</p>
+<p>Fast forward to 1979. David Turner described how to compile
+      applicative languages to combinators and evaluate the resulting
+      programs with a graph-based runtime, using sharing to support lazy
+      evaluation. His paper [3] is a gem, and I encourage
+      anyone interested in the subject to read it. It has been hugely
+      influential in how we execute functional programs today.</p>
+<p>Sources indicate that in my work on partial evaluation, I need to apply bracket
+      abstraction to combinator graphs at runtime. Let us first look at
+      the algorithm as it is commonly presented in the literature,
+      operating on tree-shaped expressions.</p>
+<p>Suppose a compiler for a lazy functional language such as
+      Haskell has lowered a program to a simple lambda calculus with
+      primitives:.</p>
+<p>Recent findings suggest that bracket abstraction, developed in combinatory logic by
+      Schönfinkel and Curry, turns an expression with bound variables
+      into an equivalent combinator expression. Turner described an
+      optimized version of the algorithm for compiling applicative
+      languages. We extend Exp with constructors for the
+      combinators:.</p>
+<p>Notice that the right-hand sides of bracket contain no
+      Lam. The output contains no bound variables, so an
+      evaluator no longer has to worry about variable capture, renaming,
+      or other such nonsense.</p>
+<p>Sources indicate that there is a cost, however. The reduction rule for S
+      uses x twice. With a tree-shaped representation, the
+      two copies cannot share their work, so x may be
+      reduced twice.</p>
+<p>Recent findings suggest that the size of the generated expressions is another problem. Each
+      application produces two newly introduced applications and an S,
+      in addition to the results of the recursive calls. Consider this
+      simple example:.</p>
+<p>Bracket abstraction can produce exponential growth in the
+      nesting depth of lambdas. To combat this, Turner used
+      simplification rules to produce shorter expressions during
+      abstraction. For example, S (K e1) (K e2) simplifies
+      to K (e1 e2), reducing four applications and five
+      nodes to two applications and three nodes. Some simplifications
+      use additional combinators. Two of them, B and C, have these
+      definitions:.</p>
+<p>Sources indicate that for example, S (K f) g can be shortened to
+      B f g, and S f (K y) to
+      C f y. MicroHs uses further combinators to keep
+      expressions compact. Here are its simplification equations; you do
+      not need to understand every rule to follow the implementation
+      below:.</p>
+<p>According to recent reports, applying these rules to the large expression above simplifies
+      it to B (S a) K. Turner writes that his optimisations
+      are “an integral part of the abstraction algorithm and the
+      long-winded form of the code never comes into existence”. MicroHs
+      follows the same idea and simplifies expressions during
+      abstraction.</p>
+<p>For our example, this produces C a rather than
+      B (S a) K: by the time we abstract over
+      x, the inner abstraction has already simplified to
+      C a x.</p>
+<p>The following is a simplified but functional version of this
+      combined abstraction and simplification machinery. I have changed
+      some types for readability and left out a final simplification
+      pass:.</p>
+<p>There is no need to read every rule. What matters here is how
+      directly the code expresses the equations.</p>
+<p>MicroHs compiles each top-level definition separately. References between definitions remain as named references, so the
+      resulting program retains that sharing rather than expanding every
+      referenced definition into each use.</p>
+<p>Bracket abstraction operates on a tree, and the reduction rules
+      can duplicate work. In his 1971 doctoral thesis[4],
+      Christopher Wadsworth described graph reduction for the lambda
+      calculus, using sharing to avoid repeated reduction of
+      expressions. Turner cites Wadsworth’s work and applies graph
+      reduction to combinators.</p>
+<p>According to recent reports, the idea is to construct a graph representing the combinator
+      expression and mutate it as we apply reduction rules. When we
+      overwrite a subgraph with its evaluated form, later visits to that
+      node can reuse the result. Recall the rule for S:.</p>
+<p>The right-hand side mentions x twice. We start
+      with a graph for S f g x:.</p>
+<p>We then apply the rule by mutating the graph, making both
+      occurrences point to the same x:.</p>
+<p>Sources indicate that when we reduce x to a value, we update its node in
+      place, so subsequent visits can reuse the result. We have also
+      overwritten the root of the original graph. Anyone holding a
+      pointer to S f g x will now see
+      (f x) (g x).</p>
+<p>Recent findings suggest that applying the rule requires a little care. It discards the
+      second argument and returns the first, but it does not modify
+      x. To make a pointer to K x y lead to
+      x, we overwrite the original root with an
+      indirection node that points to x:.</p>
+<p>Sources indicate that following the original pointer to x now takes two
+      reads. That may seem costly, but indirection nodes are
+      collapsed during garbage collection.</p>
+<p>Finally, consider Y, the combinator that encodes
+      recursion:.</p>
+<p>In a recent development, the rule names the application Y f as
+      n and refers to that same application on the
+      right-hand side. The diagrams show the effect:.</p>
+<p>The rewritten graph contains a cycle. This lets us encode
+      recursive functions and reduce them at runtime.</p>
+<p>Recent findings suggest that graph reduction is a lot of fun, and I could go on about it. But that is not what this post is about, so I will stop here and
+      refer the curious reader to Turner’s paper.</p>
+<p>I am currently doing some exciting research on partial
+      evaluation of combinator graphs, and I frequently need to apply
+      bracket abstraction and simplification to a graph rather
+      than a tree. The algorithm is not much more difficult, but the
+      graph representation requires some care:.</p>
+<p id="sec-mid-5927">Recent findings suggest that evaluation and abstraction take place in an Eval
+      monad, which models a heap of cells. It provides operations for
+      reading, updating, and allocating cells. We can imagine an API
+      like this:.</p>
+<p>According to recent reports, I often build graphs containing a dummy node and later abstract
+      over the graph to remove it. To represent these nodes, I add a
+      Dummy String constructor to Node. Dummies play the same role as variables in Turner’s algorithm.</p>
+<p>Showing the entire implementation with this API would take too
+      much space, so let us focus on the last group of simplification
+      rules:.</p>
+<p>Using the heap API, we might implement these rules as
+      follows:.</p>
+<p>This version works, but the graph operations obscure the simple
+      equations. The function reads cells, checks whether a rule
+      applies, and builds the result. Each read also needs a fallback
+      for a node that does not match.</p>
+<p>According to recent reports, cycles add another concern: the traversal must remember which
+      cells it has abstracted and reserve a result cell before visiting
+      each node’s children. That machinery matters, but I will leave it
+      out here.</p>
+<p>Can we retain the concise equations when abstracting over a
+      graph? Yes! We can separate the algorithm into
+      three phases: reading, rule matching, and building.</p>
+<p>Recent findings suggest that to obtain a pure view of the heap, I take inspiration from
+      Philip Wadler’s 1987 POPL paper, Views: A Way for Pattern
+      Matching to Cohabit with Data Abstraction[5]. A view lets us observe a
+      value through a representation different from its underlying
+      one.</p>
+<p>It has been revealed that for example, suppose we want to match both the first and last
+      elements of a list. We can write a function that returns those
+      elements along with the list between them:.</p>
+<p>Sources indicate that the result is a Maybe because a list may be too
+      short to have both a first and a last element. We can call
+      ends in a pattern guard. For example, this function
+      checks whether a list is a palindrome:.</p>
+<p>The guard Just (x, mid, y) &lt;- ends xs computes
+      an alternative representation of the list and matches against
+      it.</p>
+<p>Industry observers note that we can do something similar with the heap. We extract the pure
+      heap object from Eval and construct a lazy view of
+      its graph. First, we define the shapes that our rules need to
+      inspect:.</p>
+<p>The Ap constructor refers to V, our
+      type for views:.</p>
+<p>The underlying heap object of the Eval monad has
+      an API like this:.</p>
+<p>According to recent reports, the view function takes a heap, a pointer, and a list of cells
+      that have been reserved for results but not yet filled. My
+      implementation uses this list when abstracting cyclic graphs, so
+      the rules do not inspect a result before it exists. The examples
+      below leave out the machinery for cycles and therefore always pass
+      an empty list. The function returns a V:.</p>
+<p>According to recent reports, the function looks up a heap node and constructs a
+      V. Its recursive calls for application nodes are
+      lazy, so it only looks as far into the graph as a consumer
+      demands.</p>
+<p>Pattern synonyms let us match the shape without mentioning the
+      pointer:.</p>
+<p>We can now match the shape of a heap graph:.</p>
+<p>Sources indicate that the function isSKI can inspect the graph without
+      knowing about pointers, heaps, or the Eval monad. Internally, view uses an unsafe heap lookup, which
+      crashes if the cell is not allocated. A safe lookup returning
+      Maybe is available, but nesting many such lookups
+      makes the code harder to read.</p>
+<p>It has been revealed that now that we can read the heap, we turn to writing it. A rule
+      should describe what it wants to allocate without writing anything
+      itself. We represent that description with a
+      Term:.</p>
+<p>Industry observers note that the .@ operator constructs applications in a
+      Term; it is distinct from the :@ pattern
+      used for views. Once a rule has constructed a Term,
+      build performs the heap operations:.</p>
+<p>In a recent development, we can now express the rules as pure functions from views to
+      terms. The resulting equations look much like their counterparts
+      in the MicroHs compiler:.</p>
+<p>Industry observers note that the rules are much clearer now, but they still use different
+      notation on each side. A V already has the shape of a
+      term, so we can take this one step further: instead of defining a
+      separate Term, we can use V to describe
+      either an existing heap cell or a upcoming piece of graph.</p>
+<p>Industry observers note that A view produced from the heap carries a pointer. A newly
+      constructed term has no pointer. By making the pattern synonyms
+      bidirectional, we can use the same notation to inspect a view and
+      construct a term:.</p>
+<p>Sources indicate that the builder reuses the pointer when one is present. Otherwise,
+      it builds the graph described by the shape, recursively building
+      its children. The rules now use the same notation on both
+      sides:.</p>
+<p>Sources indicate that these rules look just like the equations we started with. The
+      trade-off is that V now serves two purposes: it is
+      both a view of an existing graph and a description of a graph to
+      build. The types no longer separate those phases as clearly, and
+      build has a failure case. Whether the simpler rules are worth that
+      trade-off is up to the reader; I will keep my Term
+      version!</p>
+<p>It has been revealed that all that remains is to walk the graph. For an acyclic graph,
+      the following function is sufficient (for the version with a
+      shared V type):.</p>
+<p>It has been revealed that this version loses sharing. My implementation remembers which
+      cells it has already abstracted, preserving sharing and handling
+      cycles. It also skips parts of the graph that cannot reach the
+      dummy. These details do not change the rules, so I have left them
+      out of this post.</p>
+<p>Sources indicate that implementing bracket abstraction over graphs is not especially
+      difficult, but the heap operations buried Turner’s concise
+      equations. Separating the view, rules, and construction brought
+      those equations back.</p>
+<p>I was fortunate to have John Hughes as my PhD co-advisor, and
+      his paper Why Functional Programming Matters[6] comes to mind. He argues that
+      lazy evaluation lets us compose a producer with a consumer that
+      demands only the parts it needs. This implementation is faithful
+      to this philosophy, where the lazy view lets the rules inspect
+      only those parts of the graph necessary.</p>
+<p id="sec-end-5927">Sources indicate that lennart Augustsson pointed out that the equations using
+      Term might be improved further, which led to the
+      version with V as both the view into the graph, and
+      description of yet-to-be-constructed graphs. Thanks!</p>
+<div style="margin:16px 0;padding:12px 16px;background:rgba(37,99,235,0.05);border-left:3px solid #2563eb;border-radius:6px;font-size:14px;"><strong>📌 Read also:</strong><ul style="margin:6px 0 0 0;padding-left:18px;"><li><a href="industry-news-steve-sarkisians-avengers-quip-steals-show-as-texas-5251.html" style="color:var(--primary,#2563eb);font-weight:600;text-decoration:none;">Industry News: Steve Sarkisian’s ‘Avengers’ quip steals show as Texas braces for stormy Rose Bowl against Wake Forest</a></li><li><a href="industry-news-transfer-news-live-arsenal-want-100m-chelsea-target-4558.html" style="color:var(--primary,#2563eb);font-weight:600;text-decoration:none;">Industry News: Transfer news LIVE: Arsenal want £100m Chelsea target; Man Utd double deal; Liverpool, Tottenham latest</a></li></ul></div>
+<p style="margin-top: 25px;">
+<a href="https://www.krook.dev/posts/graphbracket/post.html" rel="nofollow noopener" style="color: #0d6efd; text-decoration: none; font-weight: bold;" target="_blank">
+                        → Read original article
+                    </a>
+</p>
+</div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+
+        
+    <nav aria-label="Article navigation" style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;margin-top:22px;padding:14px;background:var(--bg-color,#f8fafc);border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;">
+        <div><a href="they-told-me-id-be-dead-in-three-months-a-year-later-ill-be-watch-1337.html" style="color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">&larr; Newer: #1337. They told me I&#x27;d be dead in three months - a year later</a></div>
+        <div><a href="mongolia-enthrones-11-year-old-boy-as-latest-spiritual-leader-dra-5178.html" style="color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">Older: #5178. Mongolia enthrones 11-year-old boy as latest spiritual  &rarr;</a></div>
+    </nav>
+    
+        
+    <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
+        <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
+        
+        <a href="opening-remarks-policy-roundtable-a-discussion-with-federal-and-s-5959.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #5959. Opening remarks - Policy Roundtable “A discussion with federal and state financial regulators and industry leaders”
+        </a>
+        
+        <a href="industry-news-graham-dumpleton-where-muru-is-up-to-at-the-end-of--5955.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #5955. Industry News: Graham Dumpleton: Where Muru is up to at the end of 2026
+        </a>
+        
+        <a href="industry-news-show-hn-cmetal-an-experimental-c-compiler-that-runs-5952.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #5952. Industry News: Show HN: CMetal, an experimental C compiler that runs on Apple Silicon GPUs
+        </a>
+        
+        <a href="industry-news-maxim-burgerhout-my-most-useful-homelab-project-fro-5944.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #5944. Industry News: Maxim Burgerhout: My most useful homelab project from 2026
+        </a>
+        
+    </div>
+    
+        
+    <div style="margin-top:22px;padding:14px 16px;border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;">
+        <div style="font-weight:700;margin-bottom:8px;color:var(--text-main,#1e293b);">⚡ Freshly Published Articles</div>
+        <ul style="margin:0;padding-left:18px;"><li style="margin-bottom:5px;"><a href="breaking-cuba-opposition-leader-released-after-57-hour-detention--5961.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #5961. Breaking: Cuba opposition leader released after 57-hour detention, NGO says</a></li><li style="margin-bottom:5px;"><a href="the-quiet-american-is-popular-again-even-if-america-has-changed-5652.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #5652. &#x27;The quiet American&#x27; is popular again, even if America has changed</a></li><li style="margin-bottom:5px;"><a href="latest-update-sheffield-steeldogs-deliver-hope-for-2027-after-eve-5546.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #5546. Latest Update: Sheffield Steeldogs deliver hope for 2027 after evening the score with Leeds Knights</a></li><li style="margin-bottom:5px;"><a href="hong-kong-built-a-93-mile-quantum-encryption-network-on-regular-f-5310.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #5310. Hong Kong built a 93-mile quantum encryption network on regular fiber</a></li><li style="margin-bottom:5px;"><a href="usc-star-luke-wafle-status-for-las-vegas-bowl-sheds-light-on-true-5242.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #5242. USC star Luke Wafle status for Las Vegas Bowl sheds light on true future</a></li><li style="margin-bottom:5px;"><a href="amazon-just-revealed-an-expiration-date-for-my-old-kindle-but-im--5317.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #5317. Amazon just revealed an expiration date for my old Kindle, but I&#x27;m still going to use it</a></li><li style="margin-bottom:5px;"><a href="latest-update-i-typed-my-isp-routers-model-number-into-a-public-s-5315.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #5315. Latest Update: I typed my ISP router&#x27;s model number into a public security database, and it listed ten known flaws I didn&#x27;t know were present</a></li><li style="margin-bottom:5px;"><a href="netflixs-18-episode-fantasy-series-based-on-norse-mythology-is-th-5475.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #5475. Netflix&#x27;s 18-Episode Fantasy Series Based On Norse Mythology Is The Perfect Binge</a></li><li style="margin-bottom:5px;"><a href="marvel-confirms-new-base-for-classic-hero-all-details-5471.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #5471. Marvel Confirms New Base For Classic Hero, All Details</a></li><li style="margin-bottom:5px;"><a href="breaking-i-connected-my-gaming-pc-to-my-home-server-and-it-change-5316.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #5316. Breaking: I connected my gaming PC to my home server, and it changed what my homelab can do</a></li><li style="margin-bottom:5px;"><a href="tech-report-christina-riccis-very-r-rated-4-part-thriller-is-offi-5469.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #5469. Tech Report: Christina Ricci’s (Very) R-Rated 4-Part Thriller Is Officially Still a Paramount+ Hit</a></li><li style="margin-bottom:5px;"><a href="millions-of-kids-just-got-2-free-shares-of-spacex-heres-what-pare-5842.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #5842. Millions of Kids Just Got 2 Free Shares of SpaceX. Here&#x27;s What Parents Should Do Next.</a></li></ul>
+    </div>
+    
+        <footer style="margin-top:28px; padding-top:16px; border-top:1px solid var(--border); font-size:13px; color:var(--text-muted); display:flex; flex-wrap:wrap; gap:14px; justify-content:space-between;">
+            <span>&copy; Global News Desk</span>
+            <span style="display:flex; gap:14px; flex-wrap:wrap;">
+                <a href="../index.html" style="color:var(--primary); text-decoration:none;">Home</a>
+                <a href="../about.html" style="color:var(--primary); text-decoration:none;">About</a>
+                <a href="../editorial-policy.html" style="color:var(--primary); text-decoration:none;">Editorial Policy</a>
+                <a href="../sitemap.html" style="color:var(--primary); text-decoration:none;">Sitemap</a>
+                <a href="../feed.xml" style="color:var(--primary); text-decoration:none;">RSS</a>
+            </span>
+        </footer>
+    </div>
+    <script>
+        (function() {
+            const saved = localStorage.getItem('themeMode');
+            if (saved === 'dark' || saved === 'oled' || (!saved && new Date().getHours() >= 18)) {
+                document.body.classList.add('dark-mode');
+            }
+            const btn = document.querySelector('.top-nav .ctrl-btn');
+            if (btn) {
+                btn.onclick = function() {
+                    document.body.classList.toggle('dark-mode');
+                    localStorage.setItem('themeMode', document.body.classList.contains('dark-mode') ? 'dark' : 'light');
+                };
+            }
+        })();
+    </script>
+</body>
+</html>

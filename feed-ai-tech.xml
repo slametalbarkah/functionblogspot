@@ -5,113 +5,113 @@
     <link>https://slametalbarkah.github.io/functionblogspot/</link>
     <description>Curated English news feed for AI & Tech.</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 31 Dec 2026 15:42:29 +0700</lastBuildDate>
-    <pubDate>Thu, 31 Dec 2026 15:42:29 +0700</pubDate>
+    <lastBuildDate>Fri, 01 Jan 2027 04:00:20 +0700</lastBuildDate>
+    <pubDate>Fri, 01 Jan 2027 04:00:20 +0700</pubDate>
     
             <item>
-                <title>The First Home Robot Just Moved In Without a Human Puppeteer. Design the Trust Switch Before It Touches Your Kitchen.</title>
-                <link>https://slametalbarkah.github.io/functionblogspot/artikel/the-first-home-robot-just-moved-in-without-a-human-puppeteer-desi-1058.html</link>
-                <guid>https://slametalbarkah.github.io/functionblogspot/artikel/the-first-home-robot-just-moved-in-without-a-human-puppeteer-desi-1058.html</guid>
-                <pubDate>Thu, 31 Dec 2026 14:10:01 +0700</pubDate>
-                <description>Recent findings suggest that A robot moved into a real home this week. Nobody was steering it. It has been revealed that on 29 December, 1X delivered its first NEO home humanoids to friends and family of the team in the San Francisco Bay Area, two days before its own end-of-2026 ...</description>
+                <title>Tech Report: AI is coming up with math that even experts find strange</title>
+                <link>https://slametalbarkah.github.io/functionblogspot/artikel/tech-report-ai-is-coming-up-with-math-that-even-experts-find-stra-4867.html</link>
+                <guid>https://slametalbarkah.github.io/functionblogspot/artikel/tech-report-ai-is-coming-up-with-math-that-even-experts-find-stra-4867.html</guid>
+                <pubDate>Fri, 01 Jan 2027 02:27:58 +0700</pubDate>
+                <description>AI might actually be coming up with new ideas now. According to recent reports, as a new New York Times piece notes, OpenAI turned its AI agents loose this fall to go hunting for breakthroughs in math and computer science. Using a blend of the two that’s now being called “tensor ...</description>
             </item>
             <item>
-                <title>Notes from building a local spend-cap and idempotency proxy for AI agents</title>
-                <link>https://slametalbarkah.github.io/functionblogspot/artikel/notes-from-building-a-local-spend-cap-and-idempotency-proxy-for-a-1074.html</link>
-                <guid>https://slametalbarkah.github.io/functionblogspot/artikel/notes-from-building-a-local-spend-cap-and-idempotency-proxy-for-a-1074.html</guid>
-                <pubDate>Thu, 31 Dec 2026 14:08:47 +0700</pubDate>
-                <description>The goal wasn't to build an enterprise platform—just a lightweight, zero-dependency layer that runs on localhost (127.0.0.1:4310) without needing Postgres or Redis. While writing the tests and trying to break my own code, I ran into four specific bugs that took longer to sort out...</description>
+                <title>18 Prompt Injection Tests Your AI Agent Must Pass Before It Touches Payments</title>
+                <link>https://slametalbarkah.github.io/functionblogspot/artikel/18-prompt-injection-tests-your-ai-agent-must-pass-before-it-touch-4970.html</link>
+                <guid>https://slametalbarkah.github.io/functionblogspot/artikel/18-prompt-injection-tests-your-ai-agent-must-pass-before-it-touch-4970.html</guid>
+                <pubDate>Fri, 01 Jan 2027 02:18:56 +0700</pubDate>
+                <description>Sources indicate that your bot promised it. You pay it. Industry observers note that that is the uncomfortable lesson companies keep learning the hard way. When an AI agent can read untrusted text and take real actions — issue refunds, send email, call APIs, touch a database — a ...</description>
             </item>
             <item>
-                <title>Who is Alexandr Wang, the controversial 29-year-old leading Meta's AI ambitions?</title>
-                <link>https://slametalbarkah.github.io/functionblogspot/artikel/who-is-alexandr-wang-the-controversial-29-year-old-leading-metas--739.html</link>
-                <guid>https://slametalbarkah.github.io/functionblogspot/artikel/who-is-alexandr-wang-the-controversial-29-year-old-leading-metas--739.html</guid>
-                <pubDate>Thu, 31 Dec 2026 14:07:00 +0700</pubDate>
-                <description>Meta's AI chief Alexandr Wang has apologised for calling humans "stupid" and using a derogatory slur. Here's a look at the university dropout who is now leading Meta's push to develop superintelligent AI. Recent findings suggest that meta Chief AI Officer Alexandr Wang looks on d...</description>
+                <title>Agentic Design Patterns: From LLM Prompts to Reliable Systems</title>
+                <link>https://slametalbarkah.github.io/functionblogspot/artikel/agentic-design-patterns-from-llm-prompts-to-reliable-systems-4981.html</link>
+                <guid>https://slametalbarkah.github.io/functionblogspot/artikel/agentic-design-patterns-from-llm-prompts-to-reliable-systems-4981.html</guid>
+                <pubDate>Fri, 01 Jan 2027 02:18:16 +0700</pubDate>
+                <description>Industry observers note that an LLM can answer a question. An agent can complete a task. It has been revealed that that distinction is easy to miss because both interfaces often begin with a prompt. The important difference is what happens after the first model response. A chatbo...</description>
             </item>
             <item>
-                <title>Pet owners in China are throwing elaborate weddings for their dogs and burning funerary paper treats for their deceased pets, while some turn to less conventional companions like AI and even bricks.</title>
-                <link>https://slametalbarkah.github.io/functionblogspot/artikel/pet-owners-in-china-are-throwing-elaborate-weddings-for-their-dog-1723.html</link>
-                <guid>https://slametalbarkah.github.io/functionblogspot/artikel/pet-owners-in-china-are-throwing-elaborate-weddings-for-their-dog-1723.html</guid>
-                <pubDate>Thu, 31 Dec 2026 14:00:00 +0700</pubDate>
-                <description>The sight of a pomeranian in heart-shaped sunglasses or a ragdoll in a Christmas sweater might be run-of-the-mill for even the mildly chronically online. But the idea of keeping a household pet, let alone dressing it up, was far less common in China just a decade ago. Now, it’s f...</description>
+                <title>Dividing characters by 4 undercounts MCP tools on Claude: six shortcuts tested on 374 servers</title>
+                <link>https://slametalbarkah.github.io/functionblogspot/artikel/dividing-characters-by-4-undercounts-mcp-tools-on-claude-six-shor-4989.html</link>
+                <guid>https://slametalbarkah.github.io/functionblogspot/artikel/dividing-characters-by-4-undercounts-mcp-tools-on-claude-six-shor-4989.html</guid>
+                <pubDate>Fri, 01 Jan 2027 02:17:34 +0700</pubDate>
+                <description>MCP servers put their tool definitions in your context window, and the usual way to size them is characters divided by 4. I wanted to know how wrong that is on Claude, so I scored six shortcuts against exact counts for 374 public servers. Dividing by 4 came out low on all 374. Th...</description>
             </item>
             <item>
-                <title>Tech Report: AI to reshape Indias tech, GCC landscape in 2027 as focus shifts from experimentation to business outcomes: Industry leaders</title>
-                <link>https://slametalbarkah.github.io/functionblogspot/artikel/tech-report-ai-to-reshape-indias-tech-gcc-landscape-in-2027-as-fo-2673.html</link>
-                <guid>https://slametalbarkah.github.io/functionblogspot/artikel/tech-report-ai-to-reshape-indias-tech-gcc-landscape-in-2027-as-fo-2673.html</guid>
-                <pubDate>Thu, 31 Dec 2026 13:46:35 +0700</pubDate>
-                <description>Latest Delhi, December 31 (ANI): Artificial intelligence (AI) is expected to reshape India's technology industry and global capability centre (GCC) landscape in 2027, as businesses move beyond experimentation towards large-scale deployment, measurable outcomes and greater ownersh...</description>
+                <title>Sans AI Type Face Is AI Resistant</title>
+                <link>https://slametalbarkah.github.io/functionblogspot/artikel/sans-ai-type-face-is-ai-resistant-5422.html</link>
+                <guid>https://slametalbarkah.github.io/functionblogspot/artikel/sans-ai-type-face-is-ai-resistant-5422.html</guid>
+                <pubDate>Fri, 01 Jan 2027 02:08:05 +0700</pubDate>
+                <description>According to recent reports, AI is eating our brains — and everything else that makes humans the strange and mysterious creatures we are! As you read this, the US National Security Agency is warning everyone who will listen that artificial intelligence will soon be able to break ...</description>
             </item>
             <item>
-                <title>Landmine clearances five times faster after AI introduction, claims Halo</title>
-                <link>https://slametalbarkah.github.io/functionblogspot/artikel/landmine-clearances-five-times-faster-after-ai-introduction-claim-2864.html</link>
-                <guid>https://slametalbarkah.github.io/functionblogspot/artikel/landmine-clearances-five-times-faster-after-ai-introduction-claim-2864.html</guid>
-                <pubDate>Thu, 31 Dec 2026 13:31:04 +0700</pubDate>
-                <description>Explosives clearance experts are using AI to speed up their work, by filtering out false positives across vast fields of contaminated land. AI-powered drones which can locate and chart deadly explosives hidden beneath the ground have been used in Ukraine and Syria by the British ...</description>
+                <title>Latest Update: Meta’s AI chief apologizes for calling humans ‘so stupid’ and saying AI giants will hollow out the economy — apology comes after backlash from leaked audio</title>
+                <link>https://slametalbarkah.github.io/functionblogspot/artikel/latest-update-metas-ai-chief-apologizes-for-calling-humans-so-stu-4916.html</link>
+                <guid>https://slametalbarkah.github.io/functionblogspot/artikel/latest-update-metas-ai-chief-apologizes-for-calling-humans-so-stu-4916.html</guid>
+                <pubDate>Fri, 01 Jan 2027 02:07:12 +0700</pubDate>
+                <description>At an event last summer, Alexandr Wang, Meta's chief AI officer, used a slur to refer to humans in comparison to AI. "We're such re***ds," he mentioned. "Humans are so stupid. AI is definitely going to be better at building businesses than humans." The New York Times obtained lea...</description>
             </item>
             <item>
-                <title>Anthropic Jumped 13% Before Joining the Nasdaq-100, Then Fell 4.2% on Day One</title>
-                <link>https://slametalbarkah.github.io/functionblogspot/artikel/anthropic-jumped-13-before-joining-the-nasdaq-100-then-fell-42-on-3091.html</link>
-                <guid>https://slametalbarkah.github.io/functionblogspot/artikel/anthropic-jumped-13-before-joining-the-nasdaq-100-then-fell-42-on-3091.html</guid>
-                <pubDate>Thu, 31 Dec 2026 13:30:02 +0700</pubDate>
-                <description>By Neil Patel – Dec 31, 2026 at 1:30AM EST. 10 stocks we like better than Anthropic ›. Anthropic (ANT +2.02%) has only been a public tech giant since November, and it hasn't had many quiet days. The developer of the Claude artificial intelligence (AI) models raised $81.3 billion ...</description>
+                <title>Microsoft's AI-driven Knowledge Base is coming to SharePoint</title>
+                <link>https://slametalbarkah.github.io/functionblogspot/artikel/microsofts-ai-driven-knowledge-base-is-coming-to-sharepoint-5322.html</link>
+                <guid>https://slametalbarkah.github.io/functionblogspot/artikel/microsofts-ai-driven-knowledge-base-is-coming-to-sharepoint-5322.html</guid>
+                <pubDate>Fri, 01 Jan 2027 02:06:20 +0700</pubDate>
+                <description>Recent findings suggest that one problem with workspaces is that files and documents, conversations among multiple people, company resource pages, and more get scattered. Over time, the problem compounds until it becomes difficult to tell where information is and where it was sai...</description>
             </item>
             <item>
-                <title>Korea looks to put AI to work in everyday life, jobs in 2027</title>
-                <link>https://slametalbarkah.github.io/functionblogspot/artikel/korea-looks-to-put-ai-to-work-in-everyday-life-jobs-in-2027-826.html</link>
-                <guid>https://slametalbarkah.github.io/functionblogspot/artikel/korea-looks-to-put-ai-to-work-in-everyday-life-jobs-in-2027-826.html</guid>
-                <pubDate>Thu, 31 Dec 2026 13:28:03 +0700</pubDate>
-                <description>Artificial intelligence (AI) is set to play a bigger role in Koreans’ daily lives in the new year, as the government rolls out a range of initiatives designed to bring the technology into everything from grocery shopping to workplace safety and job training. Ten new AI services w...</description>
+                <title>Every new Democrat in the House has campaign money from people at Anthropic</title>
+                <link>https://slametalbarkah.github.io/functionblogspot/artikel/every-new-democrat-in-the-house-has-campaign-money-from-people-at-4967.html</link>
+                <guid>https://slametalbarkah.github.io/functionblogspot/artikel/every-new-democrat-in-the-house-has-campaign-money-from-people-at-4967.html</guid>
+                <pubDate>Fri, 01 Jan 2027 02:00:34 +0700</pubDate>
+                <description>On January 3, 2027 the latest House of Representatives meets. By the list of the Clerk of the House of December 17, 2026, 107 of its voting members have never been in the House before: 74 Democrats and 33 Republicans. All 74 new Democrats have gifts from people who name Anthropic...</description>
             </item>
             <item>
-                <title>Tell HN: Google took 2k Colab units from my AI Ultra account overnight</title>
-                <link>https://slametalbarkah.github.io/functionblogspot/artikel/tell-hn-google-took-2k-colab-units-from-my-ai-ultra-account-overn-3982.html</link>
-                <guid>https://slametalbarkah.github.io/functionblogspot/artikel/tell-hn-google-took-2k-colab-units-from-my-ai-ultra-account-overn-3982.html</guid>
-                <pubDate>Thu, 31 Dec 2026 13:25:56 +0700</pubDate>
-                <description>I had a dashboard of mentioned perks and was surprised to find when I woke up my Colab balance had dropped sharply. I was using T4s, sure, but nothing that warranted a 2k loss in CCUs (colab compute units)Found this, and apparently people have been on GH for days now asking about...</description>
+                <title>Wyoming, Virginia declare state of emergency following AI cyberattacks</title>
+                <link>https://slametalbarkah.github.io/functionblogspot/artikel/wyoming-virginia-declare-state-of-emergency-following-ai-cyberatt-4955.html</link>
+                <guid>https://slametalbarkah.github.io/functionblogspot/artikel/wyoming-virginia-declare-state-of-emergency-following-ai-cyberatt-4955.html</guid>
+                <pubDate>Fri, 01 Jan 2027 01:54:52 +0700</pubDate>
+                <description>Two states declared a state of emergency this week in light of ongoing cyberattacks targeting state systems. It has been revealed that wyoming Governor Mark Gordon issued the executive order on Monday (Dec. 28), following a series of cyberattacks over the month of December that c...</description>
             </item>
             <item>
-                <title>Lotte's upcoming growth engines yield tangible results across AI, bio, energy</title>
-                <link>https://slametalbarkah.github.io/functionblogspot/artikel/lottes-upcoming-growth-engines-yield-tangible-results-across-ai-b-835.html</link>
-                <guid>https://slametalbarkah.github.io/functionblogspot/artikel/lottes-upcoming-growth-engines-yield-tangible-results-across-ai-b-835.html</guid>
-                <pubDate>Thu, 31 Dec 2026 13:22:03 +0700</pubDate>
-                <description>Lotte Biologics' Songdo Bio Campus Plant 1 / Courtesy of Lotte Group. Lotte Group is accelerating the growth of its new businesses, translating strategic investments into tangible results at a faster pace. Across its immersive commerce, biologics, advanced materials and hydrogen ...</description>
+                <title>Palantir Stock Just Hit a Record High. Here's the Massive Software Stock I Think Has an Easier 2027 Ahead.</title>
+                <link>https://slametalbarkah.github.io/functionblogspot/artikel/palantir-stock-just-hit-a-record-high-heres-the-massive-software--5853.html</link>
+                <guid>https://slametalbarkah.github.io/functionblogspot/artikel/palantir-stock-just-hit-a-record-high-heres-the-massive-software--5853.html</guid>
+                <pubDate>Fri, 01 Jan 2027 01:47:01 +0700</pubDate>
+                <description>By Daniel Sparks – Dec 31, 2026 at 1:47PM EST. 10 stocks we like better than Palantir Technologies ›. Shares of software company Palantir Technologies (PLTR -1.71%) climbed above $216 on Wednesday, hitting a record high. Given how well the business has done this year, however, I'...</description>
             </item>
             <item>
-                <title>Xiaomi 18 Pro may be the first non-Pixel phone with Google AI summaries</title>
-                <link>https://slametalbarkah.github.io/functionblogspot/artikel/xiaomi-18-pro-may-be-the-first-non-pixel-phone-with-google-ai-sum-2683.html</link>
-                <guid>https://slametalbarkah.github.io/functionblogspot/artikel/xiaomi-18-pro-may-be-the-first-non-pixel-phone-with-google-ai-sum-2683.html</guid>
-                <pubDate>Thu, 31 Dec 2026 13:14:03 +0700</pubDate>
-                <description>Industry observers note that the Xiaomi 18 Pro could become the first non-Pixel smartphone to offer Google's AI-powered notification summaries, with the feature reportedly spotted in early HyperOS 4 builds. It is expected to use Google's on-device Gemini Nano model to condense le...</description>
+                <title>Is Nvidia Still the Best AI Stock to Own?</title>
+                <link>https://slametalbarkah.github.io/functionblogspot/artikel/is-nvidia-still-the-best-ai-stock-to-own-5862.html</link>
+                <guid>https://slametalbarkah.github.io/functionblogspot/artikel/is-nvidia-still-the-best-ai-stock-to-own-5862.html</guid>
+                <pubDate>Fri, 01 Jan 2027 01:35:02 +0700</pubDate>
+                <description>By Harsh Chauhan – Dec 31, 2026 at 1:35PM EST. This is a question that investors have probably been asking themselves lately, following the resignation and reinstatement of Nvidia (NVDA -1.78%) co-founder and CEO Jensen Huang over his alleged involvement with a Chinese business e...</description>
             </item>
             <item>
-                <title>Rackspace Lands AI Deals Worth About $610 Million</title>
-                <link>https://slametalbarkah.github.io/functionblogspot/artikel/rackspace-lands-ai-deals-worth-about-610-million-3100.html</link>
-                <guid>https://slametalbarkah.github.io/functionblogspot/artikel/rackspace-lands-ai-deals-worth-about-610-million-3100.html</guid>
-                <pubDate>Thu, 31 Dec 2026 13:05:56 +0700</pubDate>
-                <description>By The Motley Fool Team – Dec 31, 2026 at 1:05AM EST. 10 stocks we like better than Rackspace Technology ›. On its third quarter of 2026 earnings call, held on Nov. 10, 2026, Rackspace Technology (RXT -0.52%) raised its full-year 2026 revenue outlook to $2.51 billion to $2.56 bil...</description>
+                <title>Prediction: The 1 Energy Stock That SpaceX's AI Spending Will Make a Winner By 2030.</title>
+                <link>https://slametalbarkah.github.io/functionblogspot/artikel/prediction-the-1-energy-stock-that-spacexs-ai-spending-will-make--5861.html</link>
+                <guid>https://slametalbarkah.github.io/functionblogspot/artikel/prediction-the-1-energy-stock-that-spacexs-ai-spending-will-make--5861.html</guid>
+                <pubDate>Fri, 01 Jan 2027 01:35:02 +0700</pubDate>
+                <description>By Leo Sun – Dec 31, 2026 at 1:35PM EST. 10 stocks we like better than Bloom Energy ›. SpaceX's (SPCX +0.23%) SI (Super Intelligence) unit -- which houses xAI, Grok, X, Cursor, its other AI assets, and its cloud infrastructure services -- is its fastest-growing business. Most of ...</description>
             </item>
             <item>
-                <title>Chicane: Open-source deception proxy for AI attackers</title>
-                <link>https://slametalbarkah.github.io/functionblogspot/artikel/chicane-open-source-deception-proxy-for-ai-attackers-3325.html</link>
-                <guid>https://slametalbarkah.github.io/functionblogspot/artikel/chicane-open-source-deception-proxy-for-ai-attackers-3325.html</guid>
-                <pubDate>Thu, 31 Dec 2026 13:00:49 +0700</pubDate>
-                <description>It has been revealed that manifold Security’s Chicane is an open-source reverse proxy that sits in front of a web application and hands AI attack agents fake credentials, decoy APIs and false confirmations that their edits went through. Ordinary visitors reach the real applicatio...</description>
+                <title>Private Credit Finds Opportunity in AI Boom That Rattled It</title>
+                <link>https://slametalbarkah.github.io/functionblogspot/artikel/private-credit-finds-opportunity-in-ai-boom-that-rattled-it-5597.html</link>
+                <guid>https://slametalbarkah.github.io/functionblogspot/artikel/private-credit-finds-opportunity-in-ai-boom-that-rattled-it-5597.html</guid>
+                <pubDate>Fri, 01 Jan 2027 01:32:29 +0700</pubDate>
+                <description>(Bloomberg) -- A historically bad year for direct lending has private credit giants leaning into one of the very things that helped fuel the downturn: artificial intelligence. Publicly traded business development companies are headed for a second straight year of losses after dou...</description>
             </item>
             <item>
-                <title>AI in 2027: What experts and investment banks predict</title>
-                <link>https://slametalbarkah.github.io/functionblogspot/artikel/ai-in-2027-what-experts-and-investment-banks-predict-151.html</link>
-                <guid>https://slametalbarkah.github.io/functionblogspot/artikel/ai-in-2027-what-experts-and-investment-banks-predict-151.html</guid>
-                <pubDate>Thu, 31 Dec 2026 12:52:50 +0700</pubDate>
-                <description>From tech giants spending record sums to artificial intelligence (AI) agents going rogue and a number of the biggest stock market debuts in history, AI was one of the most talked-about topics of 2026. Industry observers note that so what comes next? Al Jazeera looked at predictio...</description>
+                <title>I asked Claude Code to build me a Minecraft mod and modpack, and I never had to touch a line of Java</title>
+                <link>https://slametalbarkah.github.io/functionblogspot/artikel/i-asked-claude-code-to-build-me-a-minecraft-mod-and-modpack-and-i-5332.html</link>
+                <guid>https://slametalbarkah.github.io/functionblogspot/artikel/i-asked-claude-code-to-build-me-a-minecraft-mod-and-modpack-and-i-5332.html</guid>
+                <pubDate>Fri, 01 Jan 2027 01:31:19 +0700</pubDate>
+                <description>Industry observers note that modding is a core part of any Minecraft experience in my opinion. The problem is, custom mods typically require knowing Java to be able to write. I wanted to make some custom mods for my own modpack, but had no desire to learn Java—so I decided to emp...</description>
             </item>
             <item>
-                <title>AI competition in 2027 to hinge on cybersecurity, intellectual property and computing access: Debjani Ghosh</title>
-                <link>https://slametalbarkah.github.io/functionblogspot/artikel/ai-competition-in-2027-to-hinge-on-cybersecurity-intellectual-pro-2695.html</link>
-                <guid>https://slametalbarkah.github.io/functionblogspot/artikel/ai-competition-in-2027-to-hinge-on-cybersecurity-intellectual-pro-2695.html</guid>
-                <pubDate>Thu, 31 Dec 2026 12:21:27 +0700</pubDate>
-                <description>Newly introduced Delhi [India], December 31 (ANI): Competition in the global artificial intelligence (AI) industry is expected to increasingly revolve around cybersecurity, intellectual property rights and access to computing power in 2027, moving beyond the traditional focus on ...</description>
+                <title>The AI graveyard: a running list of projects and startups that didn’t make it</title>
+                <link>https://slametalbarkah.github.io/functionblogspot/artikel/the-ai-graveyard-a-running-list-of-projects-and-startups-that-did-4870.html</link>
+                <guid>https://slametalbarkah.github.io/functionblogspot/artikel/the-ai-graveyard-a-running-list-of-projects-and-startups-that-did-4870.html</guid>
+                <pubDate>Fri, 01 Jan 2027 01:30:00 +0700</pubDate>
+                <description>It’s been a rough year for some AI startups. In October, chatbot platform Character.ai filed for bankruptcy just five years after its founding. Since then, OpenAI-backed note-taking app Mem has confirmed it will close in January. Vibe-coding startup Rocket set its shutdown for De...</description>
             </item>
 </channel>
 </rss>
