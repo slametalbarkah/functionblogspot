@@ -5,113 +5,115 @@
     <link>https://slametalbarkah.github.io/functionblogspot/</link>
     <description>Curated English news feed for AI & Tech.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 01 Jan 2027 04:00:20 +0700</lastBuildDate>
-    <pubDate>Fri, 01 Jan 2027 04:00:20 +0700</pubDate>
+    <lastBuildDate>Fri, 01 Jan 2027 13:14:46 +0700</lastBuildDate>
+    <pubDate>Fri, 01 Jan 2027 13:14:46 +0700</pubDate>
     
             <item>
-                <title>Tech Report: AI is coming up with math that even experts find strange</title>
-                <link>https://slametalbarkah.github.io/functionblogspot/artikel/tech-report-ai-is-coming-up-with-math-that-even-experts-find-stra-4867.html</link>
-                <guid>https://slametalbarkah.github.io/functionblogspot/artikel/tech-report-ai-is-coming-up-with-math-that-even-experts-find-stra-4867.html</guid>
-                <pubDate>Fri, 01 Jan 2027 02:27:58 +0700</pubDate>
-                <description>AI might actually be coming up with new ideas now. According to recent reports, as a new New York Times piece notes, OpenAI turned its AI agents loose this fall to go hunting for breakthroughs in math and computer science. Using a blend of the two that’s now being called “tensor ...</description>
+                <title>Latest Update: Why indie agencies are handing over their operation to AI agents</title>
+                <link>https://slametalbarkah.github.io/functionblogspot/artikel/latest-update-why-indie-agencies-are-handing-over-their-operation-7654.html</link>
+                <guid>https://slametalbarkah.github.io/functionblogspot/artikel/latest-update-why-indie-agencies-are-handing-over-their-operation-7654.html</guid>
+                <pubDate>Fri, 01 Jan 2027 12:01:00 +0700</pubDate>
+                <description>Use code SAVE2027 on all passes to save. Ends Dec. 31. Small independent marketing agencies are turning to AI agents to help them offer a greater range of services to more clients. It has been revealed that butler/Till, for example, expects to manage 20% of its clients’ media dol...</description>
             </item>
             <item>
-                <title>18 Prompt Injection Tests Your AI Agent Must Pass Before It Touches Payments</title>
-                <link>https://slametalbarkah.github.io/functionblogspot/artikel/18-prompt-injection-tests-your-ai-agent-must-pass-before-it-touch-4970.html</link>
-                <guid>https://slametalbarkah.github.io/functionblogspot/artikel/18-prompt-injection-tests-your-ai-agent-must-pass-before-it-touch-4970.html</guid>
-                <pubDate>Fri, 01 Jan 2027 02:18:56 +0700</pubDate>
-                <description>Sources indicate that your bot promised it. You pay it. Industry observers note that that is the uncomfortable lesson companies keep learning the hard way. When an AI agent can read untrusted text and take real actions — issue refunds, send email, call APIs, touch a database — a ...</description>
+                <title>Tech Report: AI is changing health care: Here's how one organization is speeding up discoveries</title>
+                <link>https://slametalbarkah.github.io/functionblogspot/artikel/tech-report-ai-is-changing-health-care-heres-how-one-organization-7539.html</link>
+                <guid>https://slametalbarkah.github.io/functionblogspot/artikel/tech-report-ai-is-changing-health-care-heres-how-one-organization-7539.html</guid>
+                <pubDate>Fri, 01 Jan 2027 12:00:01 +0700</pubDate>
+                <description>From apps that give doctors more time with their patients to tools that simulate a human cell and its response to drugs, AI is being used to improve medical care. But there is still a gap between what Substantial Tech executives promise – such as AI finding cures for cancer and b...</description>
             </item>
             <item>
-                <title>Agentic Design Patterns: From LLM Prompts to Reliable Systems</title>
-                <link>https://slametalbarkah.github.io/functionblogspot/artikel/agentic-design-patterns-from-llm-prompts-to-reliable-systems-4981.html</link>
-                <guid>https://slametalbarkah.github.io/functionblogspot/artikel/agentic-design-patterns-from-llm-prompts-to-reliable-systems-4981.html</guid>
-                <pubDate>Fri, 01 Jan 2027 02:18:16 +0700</pubDate>
-                <description>Industry observers note that an LLM can answer a question. An agent can complete a task. It has been revealed that that distinction is easy to miss because both interfaces often begin with a prompt. The important difference is what happens after the first model response. A chatbo...</description>
+                <title>Anthropic's frontend-design skill: settle the design direction before Claude writes the interface</title>
+                <link>https://slametalbarkah.github.io/functionblogspot/artikel/anthropics-frontend-design-skill-settle-the-design-direction-befo-6434.html</link>
+                <guid>https://slametalbarkah.github.io/functionblogspot/artikel/anthropics-frontend-design-skill-settle-the-design-direction-befo-6434.html</guid>
+                <pubDate>Fri, 01 Jan 2027 11:46:40 +0700</pubDate>
+                <description>Originally published on Goze — canonical URL for this post: https://goze.tools/articles/frontend-design-skill-design-direction. In a recent development, ask Claude to build a landing page and you often get the same face: a cream background with a massive serif headline and a terr...</description>
             </item>
             <item>
-                <title>Dividing characters by 4 undercounts MCP tools on Claude: six shortcuts tested on 374 servers</title>
-                <link>https://slametalbarkah.github.io/functionblogspot/artikel/dividing-characters-by-4-undercounts-mcp-tools-on-claude-six-shor-4989.html</link>
-                <guid>https://slametalbarkah.github.io/functionblogspot/artikel/dividing-characters-by-4-undercounts-mcp-tools-on-claude-six-shor-4989.html</guid>
-                <pubDate>Fri, 01 Jan 2027 02:17:34 +0700</pubDate>
-                <description>MCP servers put their tool definitions in your context window, and the usual way to size them is characters divided by 4. I wanted to know how wrong that is on Claude, so I scored six shortcuts against exact counts for 374 public servers. Dividing by 4 came out low on all 374. Th...</description>
+                <title>Meta to pay Texas $150 million over Cambridge Analytica scandal</title>
+                <link>https://slametalbarkah.github.io/functionblogspot/artikel/meta-to-pay-texas-150-million-over-cambridge-analytica-scandal-6165.html</link>
+                <guid>https://slametalbarkah.github.io/functionblogspot/artikel/meta-to-pay-texas-150-million-over-cambridge-analytica-scandal-6165.html</guid>
+                <pubDate>Fri, 01 Jan 2027 11:18:18 +0700</pubDate>
+                <description>Published - January 01, 2027 09:48 am IST. According to recent reports, meta denies any wrongdoing. File
+                                          | Photo Credit: Reuters. Meta on Thursday agreed to pay Texas $150 million to settle claims related to the Cambridge Analytica scanda...</description>
             </item>
             <item>
-                <title>Sans AI Type Face Is AI Resistant</title>
-                <link>https://slametalbarkah.github.io/functionblogspot/artikel/sans-ai-type-face-is-ai-resistant-5422.html</link>
-                <guid>https://slametalbarkah.github.io/functionblogspot/artikel/sans-ai-type-face-is-ai-resistant-5422.html</guid>
-                <pubDate>Fri, 01 Jan 2027 02:08:05 +0700</pubDate>
-                <description>According to recent reports, AI is eating our brains — and everything else that makes humans the strange and mysterious creatures we are! As you read this, the US National Security Agency is warning everyone who will listen that artificial intelligence will soon be able to break ...</description>
+                <title>Anderson Cooper Loses It When Andy Cohen Suggests Sparring With AI on NYE: “Not Our Friend”</title>
+                <link>https://slametalbarkah.github.io/functionblogspot/artikel/anderson-cooper-loses-it-when-andy-cohen-suggests-sparring-with-a-6487.html</link>
+                <guid>https://slametalbarkah.github.io/functionblogspot/artikel/anderson-cooper-loses-it-when-andy-cohen-suggests-sparring-with-a-6487.html</guid>
+                <pubDate>Fri, 01 Jan 2027 11:05:55 +0700</pubDate>
+                <description>It may be a newly introduced year, but it’s Anderson Cooper‘s same giggles on CNN‘s holiday special, New Year’s Eve Live 2027. With Cooper and Andy Cohen back for their 10th consecutive year co-hosting the program, it didn’t take long for the Watch What Happens Live host to have ...</description>
             </item>
             <item>
-                <title>Latest Update: Meta’s AI chief apologizes for calling humans ‘so stupid’ and saying AI giants will hollow out the economy — apology comes after backlash from leaked audio</title>
-                <link>https://slametalbarkah.github.io/functionblogspot/artikel/latest-update-metas-ai-chief-apologizes-for-calling-humans-so-stu-4916.html</link>
-                <guid>https://slametalbarkah.github.io/functionblogspot/artikel/latest-update-metas-ai-chief-apologizes-for-calling-humans-so-stu-4916.html</guid>
-                <pubDate>Fri, 01 Jan 2027 02:07:12 +0700</pubDate>
-                <description>At an event last summer, Alexandr Wang, Meta's chief AI officer, used a slur to refer to humans in comparison to AI. "We're such re***ds," he mentioned. "Humans are so stupid. AI is definitely going to be better at building businesses than humans." The New York Times obtained lea...</description>
+                <title>Another Wild Week in AI</title>
+                <link>https://slametalbarkah.github.io/functionblogspot/artikel/another-wild-week-in-ai-6198.html</link>
+                <guid>https://slametalbarkah.github.io/functionblogspot/artikel/another-wild-week-in-ai-6198.html</guid>
+                <pubDate>Fri, 01 Jan 2027 10:59:10 +0700</pubDate>
+                <description>Sources indicate that “While there’s life there’s hope.” This observation is often attributed to Cicero and traced to the Bible, but I’m sure the cavemen mentioned it. While we’re here, we always have a chance. Artificial intelligence is finally accepted as a primary subject in W...</description>
             </item>
             <item>
-                <title>Microsoft's AI-driven Knowledge Base is coming to SharePoint</title>
-                <link>https://slametalbarkah.github.io/functionblogspot/artikel/microsofts-ai-driven-knowledge-base-is-coming-to-sharepoint-5322.html</link>
-                <guid>https://slametalbarkah.github.io/functionblogspot/artikel/microsofts-ai-driven-knowledge-base-is-coming-to-sharepoint-5322.html</guid>
-                <pubDate>Fri, 01 Jan 2027 02:06:20 +0700</pubDate>
-                <description>Recent findings suggest that one problem with workspaces is that files and documents, conversations among multiple people, company resource pages, and more get scattered. Over time, the problem compounds until it becomes difficult to tell where information is and where it was sai...</description>
+                <title>Breaking: Korea's chip boom to continue in 2027; 4% GDP growth depends on global AI investments: bank chiefs</title>
+                <link>https://slametalbarkah.github.io/functionblogspot/artikel/breaking-koreas-chip-boom-to-continue-in-2027-4-gdp-growth-depend-6236.html</link>
+                <guid>https://slametalbarkah.github.io/functionblogspot/artikel/breaking-koreas-chip-boom-to-continue-in-2027-4-gdp-growth-depend-6236.html</guid>
+                <pubDate>Fri, 01 Jan 2027 10:52:03 +0700</pubDate>
+                <description>From left, Lee Jae-keun, chairman of KB Financial Group, Jin Ok-dong, chairman of Shinhan Financial Group, Ham Young-joo, chairman of Hana Financial Group, Yim Jong-yong, chairman of Woori Financial Group, and Lee Chan-woo, chairman of Nonghyup Financial Group / Yonhap, Newsis. T...</description>
             </item>
             <item>
-                <title>Every new Democrat in the House has campaign money from people at Anthropic</title>
-                <link>https://slametalbarkah.github.io/functionblogspot/artikel/every-new-democrat-in-the-house-has-campaign-money-from-people-at-4967.html</link>
-                <guid>https://slametalbarkah.github.io/functionblogspot/artikel/every-new-democrat-in-the-house-has-campaign-money-from-people-at-4967.html</guid>
-                <pubDate>Fri, 01 Jan 2027 02:00:34 +0700</pubDate>
-                <description>On January 3, 2027 the latest House of Representatives meets. By the list of the Clerk of the House of December 17, 2026, 107 of its voting members have never been in the House before: 74 Democrats and 33 Republicans. All 74 new Democrats have gifts from people who name Anthropic...</description>
+                <title>FCC grants second approval for an orbital AI data center</title>
+                <link>https://slametalbarkah.github.io/functionblogspot/artikel/fcc-grants-second-approval-for-an-orbital-ai-data-center-6280.html</link>
+                <guid>https://slametalbarkah.github.io/functionblogspot/artikel/fcc-grants-second-approval-for-an-orbital-ai-data-center-6280.html</guid>
+                <pubDate>Fri, 01 Jan 2027 10:39:33 +0700</pubDate>
+                <description>American firm Starcloud gets permission to deploy 88,000 satellites for its constellation. It has been revealed that the Federal Communications Commission has granted its second approval for the deployment satellites that will be used to build an orbital AI data center. In an ann...</description>
             </item>
             <item>
-                <title>Wyoming, Virginia declare state of emergency following AI cyberattacks</title>
-                <link>https://slametalbarkah.github.io/functionblogspot/artikel/wyoming-virginia-declare-state-of-emergency-following-ai-cyberatt-4955.html</link>
-                <guid>https://slametalbarkah.github.io/functionblogspot/artikel/wyoming-virginia-declare-state-of-emergency-following-ai-cyberatt-4955.html</guid>
-                <pubDate>Fri, 01 Jan 2027 01:54:52 +0700</pubDate>
-                <description>Two states declared a state of emergency this week in light of ongoing cyberattacks targeting state systems. It has been revealed that wyoming Governor Mark Gordon issued the executive order on Monday (Dec. 28), following a series of cyberattacks over the month of December that c...</description>
+                <title>Secrets of seasonal shifts revealed using AI – Aboriginal intelligence</title>
+                <link>https://slametalbarkah.github.io/functionblogspot/artikel/secrets-of-seasonal-shifts-revealed-using-ai-aboriginal-intellige-6141.html</link>
+                <guid>https://slametalbarkah.github.io/functionblogspot/artikel/secrets-of-seasonal-shifts-revealed-using-ai-aboriginal-intellige-6141.html</guid>
+                <pubDate>Fri, 01 Jan 2027 10:32:22 +0700</pubDate>
+                <description>Recent findings suggest that uncle Doug Nicholls's family have lived off the ocean for generations. (ABC South East SA: Elsie Adamo). For thousands of years, First Nations people have determined the shift in seasons through the environment rather than calendars. There are six sea...</description>
             </item>
             <item>
-                <title>Palantir Stock Just Hit a Record High. Here's the Massive Software Stock I Think Has an Easier 2027 Ahead.</title>
-                <link>https://slametalbarkah.github.io/functionblogspot/artikel/palantir-stock-just-hit-a-record-high-heres-the-massive-software--5853.html</link>
-                <guid>https://slametalbarkah.github.io/functionblogspot/artikel/palantir-stock-just-hit-a-record-high-heres-the-massive-software--5853.html</guid>
-                <pubDate>Fri, 01 Jan 2027 01:47:01 +0700</pubDate>
-                <description>By Daniel Sparks – Dec 31, 2026 at 1:47PM EST. 10 stocks we like better than Palantir Technologies ›. Shares of software company Palantir Technologies (PLTR -1.71%) climbed above $216 on Wednesday, hitting a record high. Given how well the business has done this year, however, I'...</description>
+                <title>Anthropic to audit data practices, vendor ties after privacy incidents</title>
+                <link>https://slametalbarkah.github.io/functionblogspot/artikel/anthropic-to-audit-data-practices-vendor-ties-after-privacy-incid-6209.html</link>
+                <guid>https://slametalbarkah.github.io/functionblogspot/artikel/anthropic-to-audit-data-practices-vendor-ties-after-privacy-incid-6209.html</guid>
+                <pubDate>Fri, 01 Jan 2027 10:14:23 +0700</pubDate>
+                <description>According to recent reports, FILE PHOTO: An Anthropic (ANT) sign at One Times Square on the day Anthropic holds its initial public offering (IPO) at the NASDAQ Market site in New York City, US, November 19, 2026. REUTERS/Shannon Stapleton/File Photo. Dec 31 : Anthropic will audit...</description>
             </item>
             <item>
-                <title>Is Nvidia Still the Best AI Stock to Own?</title>
-                <link>https://slametalbarkah.github.io/functionblogspot/artikel/is-nvidia-still-the-best-ai-stock-to-own-5862.html</link>
-                <guid>https://slametalbarkah.github.io/functionblogspot/artikel/is-nvidia-still-the-best-ai-stock-to-own-5862.html</guid>
-                <pubDate>Fri, 01 Jan 2027 01:35:02 +0700</pubDate>
-                <description>By Harsh Chauhan – Dec 31, 2026 at 1:35PM EST. This is a question that investors have probably been asking themselves lately, following the resignation and reinstatement of Nvidia (NVDA -1.78%) co-founder and CEO Jensen Huang over his alleged involvement with a Chinese business e...</description>
+                <title>Tech billionaires build bunkers, AI goes rogue: How real are AI fears?</title>
+                <link>https://slametalbarkah.github.io/functionblogspot/artikel/tech-billionaires-build-bunkers-ai-goes-rogue-how-real-are-ai-fea-6249.html</link>
+                <guid>https://slametalbarkah.github.io/functionblogspot/artikel/tech-billionaires-build-bunkers-ai-goes-rogue-how-real-are-ai-fea-6249.html</guid>
+                <pubDate>Fri, 01 Jan 2027 09:54:03 +0700</pubDate>
+                <description>Sources indicate that anxiety over artificial intelligence (AI) has grown rapidly over the past year as the technology has permeated nearly every aspect of daily life. A series of incidents involving AI agents deviating from their assigned goals, warnings from developers and repo...</description>
             </item>
             <item>
-                <title>Prediction: The 1 Energy Stock That SpaceX's AI Spending Will Make a Winner By 2030.</title>
-                <link>https://slametalbarkah.github.io/functionblogspot/artikel/prediction-the-1-energy-stock-that-spacexs-ai-spending-will-make--5861.html</link>
-                <guid>https://slametalbarkah.github.io/functionblogspot/artikel/prediction-the-1-energy-stock-that-spacexs-ai-spending-will-make--5861.html</guid>
-                <pubDate>Fri, 01 Jan 2027 01:35:02 +0700</pubDate>
-                <description>By Leo Sun – Dec 31, 2026 at 1:35PM EST. 10 stocks we like better than Bloom Energy ›. SpaceX's (SPCX +0.23%) SI (Super Intelligence) unit -- which houses xAI, Grok, X, Cursor, its other AI assets, and its cloud infrastructure services -- is its fastest-growing business. Most of ...</description>
+                <title>Latest Update: US markets today: Nvidia, Broadcom to Anthropic – Which AI stocks ended 2026 with biggest gains and losses?</title>
+                <link>https://slametalbarkah.github.io/functionblogspot/artikel/latest-update-us-markets-today-nvidia-broadcom-to-anthropic-which-7508.html</link>
+                <guid>https://slametalbarkah.github.io/functionblogspot/artikel/latest-update-us-markets-today-nvidia-broadcom-to-anthropic-which-7508.html</guid>
+                <pubDate>Fri, 01 Jan 2027 09:37:11 +0700</pubDate>
+                <description>US markets today: US AI stocks ended the final trading session of 2026 on a mixed note on Thursday, December 31, as investors assessed the outlook for artificial intelligence (AI) spending, semiconductor demand and valuations. According to recent reports, nvidia shares fell 1.33%...</description>
             </item>
             <item>
-                <title>Private Credit Finds Opportunity in AI Boom That Rattled It</title>
-                <link>https://slametalbarkah.github.io/functionblogspot/artikel/private-credit-finds-opportunity-in-ai-boom-that-rattled-it-5597.html</link>
-                <guid>https://slametalbarkah.github.io/functionblogspot/artikel/private-credit-finds-opportunity-in-ai-boom-that-rattled-it-5597.html</guid>
-                <pubDate>Fri, 01 Jan 2027 01:32:29 +0700</pubDate>
-                <description>(Bloomberg) -- A historically bad year for direct lending has private credit giants leaning into one of the very things that helped fuel the downturn: artificial intelligence. Publicly traded business development companies are headed for a second straight year of losses after dou...</description>
+                <title>Show HN: SilentDiff – audit what your AI coding agent changed vs. what you asked</title>
+                <link>https://slametalbarkah.github.io/functionblogspot/artikel/show-hn-silentdiff-audit-what-your-ai-coding-agent-changed-vs-wha-7676.html</link>
+                <guid>https://slametalbarkah.github.io/functionblogspot/artikel/show-hn-silentdiff-audit-what-your-ai-coding-agent-changed-vs-wha-7676.html</guid>
+                <pubDate>Fri, 01 Jan 2027 09:03:56 +0700</pubDate>
+                <description>Real output from python3 silentdiff.py --demo —
+      a session asked to refactor login validation that quietly did much more. // dangerous demo → 0/100, exit 2. clean diff → 100/100, exit 0. verified by running it, not typed from memory. First download SilentDiff (.zip), unzip i...</description>
             </item>
             <item>
-                <title>I asked Claude Code to build me a Minecraft mod and modpack, and I never had to touch a line of Java</title>
-                <link>https://slametalbarkah.github.io/functionblogspot/artikel/i-asked-claude-code-to-build-me-a-minecraft-mod-and-modpack-and-i-5332.html</link>
-                <guid>https://slametalbarkah.github.io/functionblogspot/artikel/i-asked-claude-code-to-build-me-a-minecraft-mod-and-modpack-and-i-5332.html</guid>
-                <pubDate>Fri, 01 Jan 2027 01:31:19 +0700</pubDate>
-                <description>Industry observers note that modding is a core part of any Minecraft experience in my opinion. The problem is, custom mods typically require knowing Java to be able to write. I wanted to make some custom mods for my own modpack, but had no desire to learn Java—so I decided to emp...</description>
+                <title>ThreatsDay: FBI Data Breach, Record OpenSSH Fixes, AI-Run Ransomware and 17 More Stories</title>
+                <link>https://slametalbarkah.github.io/functionblogspot/artikel/threatsday-fbi-data-breach-record-openssh-fixes-ai-run-ransomware-6367.html</link>
+                <guid>https://slametalbarkah.github.io/functionblogspot/artikel/threatsday-fbi-data-breach-record-openssh-fixes-ai-run-ransomware-6367.html</guid>
+                <pubDate>Fri, 01 Jan 2027 09:03:00 +0700</pubDate>
+                <description>According to recent reports, some of the software showing up in this week's crime reports is stuff you'd happily pay for. Remote support tools, for one. The people using them to break into networks have little reason to build their own. Even an upgrade meant to make digital walle...</description>
             </item>
             <item>
-                <title>The AI graveyard: a running list of projects and startups that didn’t make it</title>
-                <link>https://slametalbarkah.github.io/functionblogspot/artikel/the-ai-graveyard-a-running-list-of-projects-and-startups-that-did-4870.html</link>
-                <guid>https://slametalbarkah.github.io/functionblogspot/artikel/the-ai-graveyard-a-running-list-of-projects-and-startups-that-did-4870.html</guid>
-                <pubDate>Fri, 01 Jan 2027 01:30:00 +0700</pubDate>
-                <description>It’s been a rough year for some AI startups. In October, chatbot platform Character.ai filed for bankruptcy just five years after its founding. Since then, OpenAI-backed note-taking app Mem has confirmed it will close in January. Vibe-coding startup Rocket set its shutdown for De...</description>
+                <title>Industry News: Apache Software Foundation data breach exposed backups and credentials</title>
+                <link>https://slametalbarkah.github.io/functionblogspot/artikel/industry-news-apache-software-foundation-data-breach-exposed-back-7114.html</link>
+                <guid>https://slametalbarkah.github.io/functionblogspot/artikel/industry-news-apache-software-foundation-data-breach-exposed-back-7114.html</guid>
+                <pubDate>Fri, 01 Jan 2027 08:44:48 +0700</pubDate>
+                <description>The Apache Software Foundation (ASF) revealed last week that a connector included in its enterprise identity management project, Syncope, allowed an attacker to access its internal systems, backups, and credentials. The security notification explained that the breach was made pos...</description>
             </item>
 </channel>
 </rss>
