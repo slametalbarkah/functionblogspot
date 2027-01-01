@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="content-language" content="en">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tech Report: File descriptors with strings attached</title>
+    <meta name="description" content="The actual feature is less amusing of course, but far more useful. It has been revealed that the actual use-case here seems pretty interesting, but for the">
+    <meta name="keywords" content="tech, file, descriptors, strings, attached">
+    <link rel="canonical" href="https://slametalbarkah.github.io/functionblogspot/artikel/tech-report-file-descriptors-with-strings-attached-9564.html">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:title" content="Tech Report: File descriptors with strings attached">
+    <meta property="og:description" content="The actual feature is less amusing of course, but far more useful. It has been revealed that the actual use-case here seems pretty interesting, but for the">
+    <meta property="og:image" content="https://via.placeholder.com/350x180/2563eb/ffffff?text=Global+News+Desk">
+    <meta property="og:url" content="https://slametalbarkah.github.io/functionblogspot/artikel/tech-report-file-descriptors-with-strings-attached-9564.html">
+    <meta property="og:type" content="article">
+    <meta property="og:updated_time" content="2027-01-01T22:02:32+07:00">
+    <meta name="pubdate" content="2026-12-30T09:08:21+07:00">
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "Tech Report: File descriptors with strings attached", "image": ["https://via.placeholder.com/350x180/2563eb/ffffff?text=Global+News+Desk"], "datePublished": "2026-12-30T09:08:21+07:00", "dateModified": "2027-01-01T22:02:32+07:00", "inLanguage": "en", "author": {"@type": "Person", "name": "Global News Desk Editor"}, "publisher": {"@type": "NewsMediaOrganization", "name": "Global News Desk", "logo": {"@type": "ImageObject", "url": "https://slametalbarkah.github.io/functionblogspot/favicon.ico"}}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://slametalbarkah.github.io/functionblogspot/artikel/tech-report-file-descriptors-with-strings-attached-9564.html"}}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://slametalbarkah.github.io/functionblogspot/"}, {"@type": "ListItem", "position": 2, "name": "General", "item": "https://slametalbarkah.github.io/functionblogspot/category-general.html"}, {"@type": "ListItem", "position": 3, "name": "Tech Report: File descriptors with strings attached", "item": "https://slametalbarkah.github.io/functionblogspot/artikel/tech-report-file-descriptors-with-strings-attached-9564.html"}]}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is the main update regarding Tech Report: File descriptors with strings attached?", "acceptedAnswer": {"@type": "Answer", "text": "The actual feature is less amusing of course, but far more useful."}}, {"@type": "Question", "name": "What are the key details about Tech Report: File descriptors with strings attached?", "acceptedAnswer": {"@type": "Answer", "text": "It has been revealed that the actual use-case here seems pretty interesting, but for the simple case of adding string-markers to files I've had fun in the past doing that with \"setfattr\" - for example adding a attribute \"hash\" containing the sha1 hash of a file contents. I never came up with a kille"}}]}</script>
+    <meta property="article:section" content="General">
+    <meta property="article:published_time" content="2026-12-30T09:08:21+07:00">
+    <meta property="article:modified_time" content="2027-01-01T22:02:32+07:00">
+    <style>
+        :root {
+            --primary: #2563eb;
+            --bg-color: #f8fafc;
+            --card-bg: #ffffff;
+            --text-main: #1e293b;
+            --text-muted: #64748b;
+            --border: #e2e8f0;
+            --badge-bg: #eff6ff;
+            --badge-text: #1d4ed8;
+        }
+        body.dark-mode {
+            --bg-color: #0f172a;
+            --card-bg: #1e293b;
+            --text-main: #f1f5f9;
+            --text-muted: #94a3b8;
+            --border: #334155;
+            --badge-bg: #1e3a8a;
+            --badge-text: #93c5fd;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            margin: 0;
+            padding: 20px;
+            line-height: 1.8;
+        }
+        .article-wrapper {
+            max-width: 840px;
+            margin: 0 auto;
+            background: var(--card-bg);
+            padding: 32px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+        }
+        .top-nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding-bottom: 16px;
+            margin-bottom: 20px;
+            border-bottom: 1px solid var(--border);
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+        .back-link {
+            text-decoration: none;
+            color: var(--primary);
+            font-weight: 700;
+            font-size: 14px;
+        }
+        .cat-badge {
+            background: var(--badge-bg);
+            color: var(--badge-text);
+            font-size: 12px;
+            font-weight: 700;
+            padding: 4px 10px;
+            border-radius: 6px;
+            text-decoration: none;
+        }
+        h1 {
+            font-size: 28px;
+            line-height: 1.35;
+            margin: 10px 0 14px 0;
+        }
+        .meta-line {
+            font-size: 13px;
+            color: var(--text-muted);
+            margin-bottom: 20px;
+        }
+        .ctrl-btn {
+            background: var(--bg-color);
+            color: var(--text-main);
+            border: 1px solid var(--border);
+            padding: 6px 12px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 12px;
+            font-weight: 600;
+        }
+        @media (max-width: 600px) {
+            body { padding: 0; }
+            .article-wrapper { border-radius: 0; padding: 20px; }
+            h1 { font-size: 22px; }
+        }
+    </style>
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+    <link rel="dns-prefetch" href="https://cdnjs.cloudflare.com">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <meta http-equiv="X-Content-Type-Options" content="nosniff">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Tech Report: File descriptors with strings attached">
+    <meta name="twitter:description" content="The actual feature is less amusing of course, but far more useful. It has been revealed that the actual use-case here seems pretty interesting, but for the">
+    <meta name="twitter:image" content="https://via.placeholder.com/350x180/2563eb/ffffff?text=Global+News+Desk">
+</head>
+<body>
+    <div class="article-wrapper">
+        <div class="top-nav">
+            <a href="../index.html" class="back-link">&larr; Back to Portal Home</a>
+            <div style="display:flex; gap:8px; align-items:center; flex-wrap:wrap;">
+                <a href="../category-general.html" class="cat-badge">General</a>
+                <span class="cat-badge" style="background:#fef3c7; color:#d97706;">⚖️ Neutral</span>
+                <button class="ctrl-btn" onclick="document.body.classList.toggle('dark-mode')">🌙 Dark Mode</button>
+            </div>
+        </div>
+        <h1>Tech Report: File descriptors with strings attached</h1>
+        <div class="meta-line">🌐 Source: <strong>Lwn</strong> &bull; 📅 <time datetime="2026-12-30T09:08:21+07:00">30 Dec 2026, 09:08 (2 days ago)</time> &bull; ⏱️ 5 min read (1041 words, 📚 Deep Dive, 🟡 Moderate)</div>
+        <div style="display:flex; gap:8px; flex-wrap:wrap; margin-bottom:18px;">
+            <a href="https://api.whatsapp.com/send?text=Tech Report: File descriptors with strings attached%20https://slametalbarkah.github.io/functionblogspot/artikel/tech-report-file-descriptors-with-strings-attached-9564.html" target="_blank" rel="noopener" style="background:#25d366; color:#fff; padding:6px 12px; border-radius:6px; font-size:12px; font-weight:700; text-decoration:none;">💬 WhatsApp</a>
+            <a href="https://twitter.com/intent/tweet?text=Tech Report: File descriptors with strings attached&url=https://slametalbarkah.github.io/functionblogspot/artikel/tech-report-file-descriptors-with-strings-attached-9564.html" target="_blank" rel="noopener" style="background:#0f172a; color:#fff; padding:6px 12px; border-radius:6px; font-size:12px; font-weight:700; text-decoration:none;">✖ Share on X</a>
+            <button class="ctrl-btn" onclick="navigator.clipboard.writeText(window.location.href).then(() => { this.innerText='✅ Copied!'; setTimeout(() => this.innerText='🔗 Copy Link', 1800); })">🔗 Copy Link</button>
+        </div>
+        
+        <div class="tldr-box" style="background: rgba(37, 99, 235, 0.08); border-left: 4px solid #2563eb; padding: 14px 18px; border-radius: 8px; margin: 18px 0;">
+            <div style="font-weight: 700; margin-bottom: 8px; color: #2563eb; font-size: 14px;">💡 Key Takeaways</div>
+            <ul style="margin: 0; padding-left: 18px; font-size: 14px; line-height: 1.6;"><li style='margin-bottom:6px;'>The actual feature is less amusing of course, but far more useful.</li><li style='margin-bottom:6px;'>It has been revealed that the actual use-case here seems pretty interesting, but for the simple case of adding string-markers to files I've had fun in the past doing that with "setfattr" - for example adding a attribute "hash" containing the sha1 hash of a file contents.</li><li style='margin-bottom:6px;'>According to recent reports, I never came up with a killer-use case for it, but if it were possible to add metadata to files in a way that survived copies across filesystems, etc, it would be useful.</li></ul>
+        </div>
+        
+        
+        <div style="display:flex; flex-wrap:wrap; align-items:center; gap:8px; margin:12px 0 18px 0; padding:10px 14px; border:1px solid var(--border, #e2e8f0); border-radius:8px; font-size:13px;">
+            <strong style="color:var(--text-muted, #64748b);">📑 Quick Jump:</strong>
+            <a href="#sec-start-9564"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">1. Overview</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-mid-9564"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">2. Key Details</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-end-9564"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">3. Closing Notes</a>
+        </div>
+        
+<div style="text-align:center; margin-bottom:20px;"><img decoding="async" alt="Tech Report: File descriptors with strings attached" loading="lazy" src="https://via.placeholder.com/350x180/2563eb/ffffff?text=Global+News+Desk" style="max-width:100%; height:auto; border-radius:8px;"/></div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+<div class="article-body" style="line-height: 1.8;">
+<p id="sec-start-9564">The actual feature is less amusing of course, but far more useful.</p>
+<p>It has been revealed that the actual use-case here seems pretty interesting, but for the simple case of adding string-markers to files I've had fun in the past doing that with "setfattr" - for example adding a attribute "hash" containing the sha1 hash of a file contents. I never came up with a killer-use case for it, but if it were possible to add metadata to files in a way that survived copies across filesystems, etc, it would be useful. I guess Mac OS has streams, and Windows has alternative data-streams. Sometimes those kinda things work, but they're not so portable or obvious to owners.</p>
+<p>According to recent reports, I never came up with a killer-use case for it, but if it were possible to add metadata to files in a way that survived copies across filesystems, etc, it would be useful. I guess Mac OS has streams, and Windows has alternative data-streams. Sometimes those kinda things work, but they're not so portable or obvious to users.</p>
+<p>Yeah, I was wondering why protected-namespace xattrs weren't used for this, as they seem like a pretty good fit at first glance.</p>
+<p>cap_rights_limit(2) and, more generally, rights(4).</p>
+<p>According to recent reports, linux is asymptotically approaching Capsicum, but haphazardly and seemingly by accident. It would be interesting if people sat down with others experienced with Capsicum to pick their brains--what did they do right, what would they change, and perhaps most importantly wrt what are the biggest pain points with refactoring userland software.</p>
+<p>I've been trying to popularize the Capsicum model among Lua programmers, and it was painful to use Linux APIs to emulate a model closer to Capsicum (although it's doable): https://blog.emilua.org/2025/01/12/software-sandboxing-basics/.</p>
+<p>I'd prefer to have the same API that FreeBSD already offers (cap_rights_limit) rather than F_OFD_SEAL_THIS and F_OFD_SEAL_THAT. There's room to implement Linuxisms within FreeBSD APIs if that's what Linux developers want to go for.</p>
+<p id="sec-mid-9564">Anyways, once we abstract the low-level APIs away, that's the kind of high-level APIs that can be delivered to scripting languages such as Lua (or Python/Javascript/Scheme/...): https://docs.emilua.org/api/0.12/tutorial/sandboxes.html.</p>
+<p>It has been revealed that this is bad practice in general, and I cannot imagine that this scales well. There’s a reason why firewalls use DENY ALL by default, why we specify who can access files (and not who cannot), etc. With an allowlist it’d be much easier to review what a child really needs, and audit and allow only that.</p>
+<p>With an allowlist it’d be much easier to review what a child really needs, and audit and allow only that.</p>
+<p>Sources indicate that imagine that the author of this patchset hadn't realised that the equivalent of F_OFD_SEAL_ADDR as documented in the article might be desirable, and so had not included it, and the recipient of a fd could still connect() or shutdown(). Later, in Linux 8.0, they realised that this is desired functionality and added the ability to set F_OFD_SEAL_ADDR. Adding that restriction would be a breaking change if program A sends a fd to program B, and program B needs to be able to shutdown(). (Or choose any other restriction from the article if you don't think this one is a realistic scenario.)
+
+With a denylist, existing programs are not as restrictive as they might have been, but they continue to work: program A didn't add F_OFD_SEAL_ADDR because it hadn't yet been invented when program A was compiled, so that restriction isn't applied, and program B can still shutdown(). (If the author of program A *wants* to make it more restrictive, they can add F_OFD_SEAL_ADDR in a upcoming release, but then they will most likely also have to figure out a transition strategy to get it into distributions with a suitably updated program B.)
+
+With an allowlist, the combination of programs A and B stops working after a kernel upgrade: program A couldn't possibly pass F_OFD_UNSEAL_ADDR because it hadn't yet been invented when program A was compiled, so program B can no longer do its job until programs A and/or B are updated. This is exactly the sort of "break user-space" situation that kernel developers are so keen on avoiding. I assume this reasoning is also why unshare(2) and clone(2) don't have a CLONE_NEWEVERYTHING that unshares every possible namespace.</p>
+<p>Sources indicate that with a denylist, existing programs are not as restrictive as they might have been, but they continue to work: program A didn't add F_OFD_SEAL_ADDR because it hadn't yet been invented when program A was compiled, so that restriction isn't applied, and program B can still shutdown(). (If the author of program A *wants* to make it more restrictive, they can add F_OFD_SEAL_ADDR in a new release, but then they will most likely also have to figure out a transition plan to get it into distributions with a suitably updated program B.)
+
+With an allowlist, the combination of programs A and B stops working after a kernel upgrade: program A couldn't possibly pass F_OFD_UNSEAL_ADDR because it hadn't yet been invented when program A was compiled, so program B can no longer do its job until programs A and/or B are updated. This is exactly the sort of "break user-space" situation that kernel developers are so keen on avoiding. I assume this reasoning is also why unshare(2) and clone(2) don't have a CLONE_NEWEVERYTHING that unshares every possible namespace.</p>
+<p>With an allowlist, the combination of programs A and B stops working after a kernel upgrade: program A couldn't possibly pass F_OFD_UNSEAL_ADDR because it hadn't yet been invented when program A was compiled, so program B can no longer do its job until programs A and/or B are updated. This is exactly the sort of "break user-space" situation that kernel developers are so keen on avoiding. I assume this reasoning is also why unshare(2) and clone(2) don't have a CLONE_NEWEVERYTHING that unshares every possible namespace.</p>
+<p>I assume this reasoning is also why unshare(2) and clone(2) don't have a CLONE_NEWEVERYTHING that unshares every possible namespace.</p>
+<p id="sec-end-9564">Recent findings suggest that its not like the situation is novel…seccomp policies throw wrenches all the time until they're updated to allow new syscalls. What is the meaningful difference between the situations to warrant not granting permissions here rather than revoking?</p>
+<div style="margin:16px 0;padding:12px 16px;background:rgba(37,99,235,0.05);border-left:3px solid #2563eb;border-radius:6px;font-size:14px;"><strong>📌 Read also:</strong><ul style="margin:6px 0 0 0;padding-left:18px;"><li><a href="tech-report-ecp-issues-final-warning-after-437-lawmakers-includin-7920.html" style="color:var(--primary,#2563eb);font-weight:600;text-decoration:none;">Tech Report: ECP issues final warning after 437 lawmakers, including ministers, miss deadline to file asset statements</a></li><li><a href="tech-report-windows-file-history-may-be-lying-about-your-backups-7163.html" style="color:var(--primary,#2563eb);font-weight:600;text-decoration:none;">Tech Report: Windows File History may be lying about your backups</a></li></ul></div>
+<p style="margin-top: 25px;">
+<a href="https://lwn.net/SubscriberLink/1114754/fc455c25ce466a37/" rel="nofollow noopener" style="color: #0d6efd; text-decoration: none; font-weight: bold;" target="_blank">
+                        → Read original article
+                    </a>
+</p>
+</div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+
+        
+    <nav aria-label="Article navigation" style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;margin-top:22px;padding:14px;background:var(--bg-color,#f8fafc);border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;">
+        <div><a href="latest-update-glibc-cbrt-is-not-monotonic-9586.html" style="color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">&larr; Newer: #9586. Latest Update: Glibc cbrt is not monotonic</a></div>
+        <div><a href="breaking-changer-stablecoin-wallet-launches-industry-first-wallet-8813.html" style="color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">Older: #8813. Breaking: Changer+ Stablecoin Wallet Launches Industry- &rarr;</a></div>
+    </nav>
+    
+        
+    <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
+        <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
+        
+        <a href="tech-report-ecp-issues-final-warning-after-437-lawmakers-includin-7920.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #7920. Tech Report: ECP issues final warning after 437 lawmakers, including ministers, miss deadline to file asset statements
+        </a>
+        
+        <a href="tech-report-windows-file-history-may-be-lying-about-your-backups-7163.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #7163. Tech Report: Windows File History may be lying about your backups
+        </a>
+        
+        <a href="tech-report-ben-cotton-reviewing-open-source-trends-in-2026-9608.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #9608. Tech Report: Ben Cotton: Reviewing open source trends in 2026
+        </a>
+        
+        <a href="tech-report-tufazip-learning-to-compress-a-billion-bytes-of-wikip-9599.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #9599. Tech Report: tufazip: Learning to Compress a Billion Bytes of Wikipedia
+        </a>
+        
+    </div>
+    
+        
+    <div style="margin-top:22px;padding:14px 16px;border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;">
+        <div style="font-weight:700;margin-bottom:8px;color:var(--text-main,#1e293b);">⚡ Freshly Published Articles</div>
+        <ul style="margin:0;padding-left:18px;"><li style="margin-bottom:5px;"><a href="smallest-unprovable-generalized-collatz-conjecture-9555.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #9555. Smallest unprovable generalized Collatz conjecture?</a></li><li style="margin-bottom:5px;"><a href="lebanon-says-24-soldiers-security-personnel-wounded-by-protesters-9609.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #9609. Lebanon says 24 soldiers, security personnel, wounded by protesters</a></li><li style="margin-bottom:5px;"><a href="prime-videos-8-part-sci-fi-masterpiece-is-like-if-denis-villeneuv-8380.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #8380. Prime Video&#x27;s 8-Part Sci-Fi Masterpiece Is Like If Denis Villeneuve &amp; Ridley Scott Made A TV Show</a></li><li style="margin-bottom:5px;"><a href="the-feature-that-helped-tornado-cash-users-beat-us-sanctions-now--8772.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #8772. The feature that helped Tornado Cash users beat US sanctions now leaves them to move their own money</a></li><li style="margin-bottom:5px;"><a href="deepinder-goyals-lat-aerospace-tests-blown-wing-aircraft-that-tak-8533.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #8533. Deepinder Goyal’s LAT Aerospace tests ‘blown wing’ aircraft that takes off in under 10 metres</a></li><li style="margin-bottom:5px;"><a href="up-teen-escapes-alleged-gang-rape-in-tamil-nadu-identifies-2-accu-8578.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #8578. UP teen escapes alleged gang rape in Tamil Nadu, identifies 2 accused through pics</a></li><li style="margin-bottom:5px;"><a href="did-putin-undergo-cosmetic-surgery-or-get-cheek-fillers-russian-p-8522.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #8522. Did Putin undergo cosmetic surgery or get cheek fillers? Russian president’s New Year appearance sparks buzz</a></li><li style="margin-bottom:5px;"><a href="chris-evans-opens-up-about-his-christmas-traditions-8579.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #8579. Chris Evans opens up about his Christmas traditions</a></li><li style="margin-bottom:5px;"><a href="sip-happens-how-to-make-it-through-dry-january-in-stride-plus-pro-8149.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #8149. Sip happens: How to make it through Dry January in stride, plus products to help</a></li><li style="margin-bottom:5px;"><a href="andy-cohen-brutally-trashes-ryan-seacrests-new-years-eve-2027-bro-8158.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #8158. Andy Cohen brutally trashes Ryan Seacrest’s New Year’s Eve 2027 broadcast in shock rant: ‘It’s dead over there’</a></li><li style="margin-bottom:5px;"><a href="practising-what-they-preach-health-influencers-share-top-wellbein-8489.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #8489. Practising what they preach: Health influencers share top wellbeing tips for 2027</a></li><li style="margin-bottom:5px;"><a href="industry-news-who-is-surobhi-das-iim-graduate-and-former-zomato-e-8543.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #8543. Industry News: Who is Surobhi Das? IIM graduate and former Zomato employee building aircraft with Deepinder Goyal</a></li></ul>
+    </div>
+    
+        <footer style="margin-top:28px; padding-top:16px; border-top:1px solid var(--border); font-size:13px; color:var(--text-muted); display:flex; flex-wrap:wrap; gap:14px; justify-content:space-between;">
+            <span>&copy; Global News Desk</span>
+            <span style="display:flex; gap:14px; flex-wrap:wrap;">
+                <a href="../index.html" style="color:var(--primary); text-decoration:none;">Home</a>
+                <a href="../about.html" style="color:var(--primary); text-decoration:none;">About</a>
+                <a href="../editorial-policy.html" style="color:var(--primary); text-decoration:none;">Editorial Policy</a>
+                <a href="../sitemap.html" style="color:var(--primary); text-decoration:none;">Sitemap</a>
+                <a href="../feed.xml" style="color:var(--primary); text-decoration:none;">RSS</a>
+            </span>
+        </footer>
+    </div>
+    <script>
+        (function() {
+            const saved = localStorage.getItem('themeMode');
+            if (saved === 'dark' || saved === 'oled' || (!saved && new Date().getHours() >= 18)) {
+                document.body.classList.add('dark-mode');
+            }
+            const btn = document.querySelector('.top-nav .ctrl-btn');
+            if (btn) {
+                btn.onclick = function() {
+                    document.body.classList.toggle('dark-mode');
+                    localStorage.setItem('themeMode', document.body.classList.contains('dark-mode') ? 'dark' : 'light');
+                };
+            }
+        })();
+    </script>
+</body>
+</html>

@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="content-language" content="en">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Four worked examples of WASM acceleration</title>
+    <meta name="description" content="Industry observers note that four functions that were too slow: where each started, what changed, and where it finished. Three are from tosijs-3d, and did ">
+    <meta name="keywords" content="four, worked, examples, wasm, acceleration">
+    <link rel="canonical" href="https://slametalbarkah.github.io/functionblogspot/artikel/four-worked-examples-of-wasm-acceleration-8030.html">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:title" content="Four worked examples of WASM acceleration">
+    <meta property="og:description" content="Industry observers note that four functions that were too slow: where each started, what changed, and where it finished. Three are from tosijs-3d, and did ">
+    <meta property="og:image" content="https://via.placeholder.com/350x180/2563eb/ffffff?text=Global+News+Desk">
+    <meta property="og:url" content="https://slametalbarkah.github.io/functionblogspot/artikel/four-worked-examples-of-wasm-acceleration-8030.html">
+    <meta property="og:type" content="article">
+    <meta property="og:updated_time" content="2027-01-01T21:19:10+07:00">
+    <meta name="pubdate" content="2027-01-01T16:49:18+07:00">
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "Four worked examples of WASM acceleration", "image": ["https://via.placeholder.com/350x180/2563eb/ffffff?text=Global+News+Desk"], "datePublished": "2027-01-01T16:49:18+07:00", "dateModified": "2027-01-01T21:19:10+07:00", "inLanguage": "en", "author": {"@type": "Person", "name": "Global News Desk Editor"}, "publisher": {"@type": "NewsMediaOrganization", "name": "Global News Desk", "logo": {"@type": "ImageObject", "url": "https://slametalbarkah.github.io/functionblogspot/favicon.ico"}}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://slametalbarkah.github.io/functionblogspot/artikel/four-worked-examples-of-wasm-acceleration-8030.html"}}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://slametalbarkah.github.io/functionblogspot/"}, {"@type": "ListItem", "position": 2, "name": "General", "item": "https://slametalbarkah.github.io/functionblogspot/category-general.html"}, {"@type": "ListItem", "position": 3, "name": "Four worked examples of WASM acceleration", "item": "https://slametalbarkah.github.io/functionblogspot/artikel/four-worked-examples-of-wasm-acceleration-8030.html"}]}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is the main update regarding Four worked examples of WASM acceleration?", "acceptedAnswer": {"@type": "Answer", "text": "Industry observers note that four functions that were too slow: where each started, what changed, and where it finished. Three are from\ntosijs-3d, and did their work while somebody waited. The last one is small enough to run here."}}, {"@type": "Question", "name": "What are the key details about Four worked examples of WASM acceleration?", "acceptedAnswer": {"@type": "Answer", "text": "It has been revealed that in all four, most of the gain came from rethinking the JavaScript. A kernel then speeds up what is left. Sometimes that\nis too little to be worth it, and the kernel has done its job by making somebody look. Making it faster is how we go about it in general."}}]}</script>
+    <meta property="article:section" content="General">
+    <meta property="article:published_time" content="2027-01-01T16:49:18+07:00">
+    <meta property="article:modified_time" content="2027-01-01T21:19:10+07:00">
+    <style>
+        :root {
+            --primary: #2563eb;
+            --bg-color: #f8fafc;
+            --card-bg: #ffffff;
+            --text-main: #1e293b;
+            --text-muted: #64748b;
+            --border: #e2e8f0;
+            --badge-bg: #eff6ff;
+            --badge-text: #1d4ed8;
+        }
+        body.dark-mode {
+            --bg-color: #0f172a;
+            --card-bg: #1e293b;
+            --text-main: #f1f5f9;
+            --text-muted: #94a3b8;
+            --border: #334155;
+            --badge-bg: #1e3a8a;
+            --badge-text: #93c5fd;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            margin: 0;
+            padding: 20px;
+            line-height: 1.8;
+        }
+        .article-wrapper {
+            max-width: 840px;
+            margin: 0 auto;
+            background: var(--card-bg);
+            padding: 32px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+        }
+        .top-nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding-bottom: 16px;
+            margin-bottom: 20px;
+            border-bottom: 1px solid var(--border);
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+        .back-link {
+            text-decoration: none;
+            color: var(--primary);
+            font-weight: 700;
+            font-size: 14px;
+        }
+        .cat-badge {
+            background: var(--badge-bg);
+            color: var(--badge-text);
+            font-size: 12px;
+            font-weight: 700;
+            padding: 4px 10px;
+            border-radius: 6px;
+            text-decoration: none;
+        }
+        h1 {
+            font-size: 28px;
+            line-height: 1.35;
+            margin: 10px 0 14px 0;
+        }
+        .meta-line {
+            font-size: 13px;
+            color: var(--text-muted);
+            margin-bottom: 20px;
+        }
+        .ctrl-btn {
+            background: var(--bg-color);
+            color: var(--text-main);
+            border: 1px solid var(--border);
+            padding: 6px 12px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 12px;
+            font-weight: 600;
+        }
+        @media (max-width: 600px) {
+            body { padding: 0; }
+            .article-wrapper { border-radius: 0; padding: 20px; }
+            h1 { font-size: 22px; }
+        }
+    </style>
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+    <link rel="dns-prefetch" href="https://cdnjs.cloudflare.com">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <meta http-equiv="X-Content-Type-Options" content="nosniff">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Four worked examples of WASM acceleration">
+    <meta name="twitter:description" content="Industry observers note that four functions that were too slow: where each started, what changed, and where it finished. Three are from tosijs-3d, and did ">
+    <meta name="twitter:image" content="https://via.placeholder.com/350x180/2563eb/ffffff?text=Global+News+Desk">
+</head>
+<body>
+    <div class="article-wrapper">
+        <div class="top-nav">
+            <a href="../index.html" class="back-link">&larr; Back to Portal Home</a>
+            <div style="display:flex; gap:8px; align-items:center; flex-wrap:wrap;">
+                <a href="../category-general.html" class="cat-badge">General</a>
+                <span class="cat-badge" style="background:#fef3c7; color:#d97706;">⚖️ Neutral</span>
+                <button class="ctrl-btn" onclick="document.body.classList.toggle('dark-mode')">🌙 Dark Mode</button>
+            </div>
+        </div>
+        <h1>Four worked examples of WASM acceleration</h1>
+        <div class="meta-line">🌐 Source: <strong>Tosijs</strong> &bull; 📅 <time datetime="2027-01-01T16:49:18+07:00">01 Jan 2027, 16:49 (5 hours ago)</time> &bull; ⏱️ 7 min read (1481 words, 📚 Deep Dive, 🟢 Easy)</div>
+        <div style="display:flex; gap:8px; flex-wrap:wrap; margin-bottom:18px;">
+            <a href="https://api.whatsapp.com/send?text=Four worked examples of WASM acceleration%20https://slametalbarkah.github.io/functionblogspot/artikel/four-worked-examples-of-wasm-acceleration-8030.html" target="_blank" rel="noopener" style="background:#25d366; color:#fff; padding:6px 12px; border-radius:6px; font-size:12px; font-weight:700; text-decoration:none;">💬 WhatsApp</a>
+            <a href="https://twitter.com/intent/tweet?text=Four worked examples of WASM acceleration&url=https://slametalbarkah.github.io/functionblogspot/artikel/four-worked-examples-of-wasm-acceleration-8030.html" target="_blank" rel="noopener" style="background:#0f172a; color:#fff; padding:6px 12px; border-radius:6px; font-size:12px; font-weight:700; text-decoration:none;">✖ Share on X</a>
+            <button class="ctrl-btn" onclick="navigator.clipboard.writeText(window.location.href).then(() => { this.innerText='✅ Copied!'; setTimeout(() => this.innerText='🔗 Copy Link', 1800); })">🔗 Copy Link</button>
+        </div>
+        
+        <div class="tldr-box" style="background: rgba(37, 99, 235, 0.08); border-left: 4px solid #2563eb; padding: 14px 18px; border-radius: 8px; margin: 18px 0;">
+            <div style="font-weight: 700; margin-bottom: 8px; color: #2563eb; font-size: 14px;">💡 Key Takeaways</div>
+            <ul style="margin: 0; padding-left: 18px; font-size: 14px; line-height: 1.6;"><li style='margin-bottom:6px;'>Industry observers note that four functions that were too slow: where each started, what changed, and where it finished.</li><li style='margin-bottom:6px;'>It has been revealed that in all four, most of the gain came from rethinking the JavaScript.</li><li style='margin-bottom:6px;'>A character's skin follows its bones.</li></ul>
+        </div>
+        
+        
+        <div style="display:flex; flex-wrap:wrap; align-items:center; gap:8px; margin:12px 0 18px 0; padding:10px 14px; border:1px solid var(--border, #e2e8f0); border-radius:8px; font-size:13px;">
+            <strong style="color:var(--text-muted, #64748b);">📑 Quick Jump:</strong>
+            <a href="#sec-start-8030"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">1. Overview</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-mid-8030"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">2. Key Details</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-end-8030"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">3. Closing Notes</a>
+        </div>
+        
+<div style="text-align:center; margin-bottom:20px;"><img decoding="async" alt="Four worked examples of WASM acceleration" loading="lazy" src="https://via.placeholder.com/350x180/2563eb/ffffff?text=Global+News+Desk" style="max-width:100%; height:auto; border-radius:8px;"/></div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+<div class="article-body" style="line-height: 1.8;">
+<p id="sec-start-8030">Industry observers note that four functions that were too slow: where each started, what changed, and where it finished. Three are from
+tosijs-3d, and did their work while somebody waited. The last one is small enough to run here.</p>
+<p>It has been revealed that in all four, most of the gain came from rethinking the JavaScript. A kernel then speeds up what is left. Sometimes that
+is too little to be worth it, and the kernel has done its job by making somebody look. Making it faster is how we go about it in general.</p>
+<p>A character's skin follows its bones. How much each bone pulls on each point is worked out as if the bones were hot and the
+warmth spread through the skin.</p>
+<p>Sources indicate that where it started. For each of 52 bones, the function solved a system of 5,208 equations by getting closer step by step. That took 447 to 490 ms, and the page froze while it ran.</p>
+<p>The kernel. Those steps are multiplying and adding over long arrays, which suits SIMD. Four bones at a time, in singles, took
+20 ms: 22 times faster. It looked like the perfect demo.</p>
+<p>Industry observers note that then came the rethink. Every bone has the same matrix, and only the right-hand side differs. So the
+matrix can be factored once, and after that each bone takes very little arithmetic. In plain JavaScript that took 14 ms, and
+it is exact, where the kernel stopped when it was near enough.</p>
+<p>tosijs-3d wrote of the kernel that its numbers were "a fair measurement of the wrong algorithm".</p>
+<p>Recent findings suggest that and again. We later gave the original function to an agent with nothing but the goal. It found the same idea by itself and
+went further: each bone is solved only near its borders with other bones, and half the lines of sight are never
+tested, because nothing used them. The whole function, with the test of which skin each bone can see,
+against tosijs-3d's version of the day:.</p>
+<p>It has been revealed that what to take from it: the kernel was not wasted. It set the mark that the JavaScript had to beat, and working a function out
+for WebAssembly makes you look at what it really does.</p>
+<p>A garment made in another program is tied to a body: for each of its points, find the nearest triangle of the skin.</p>
+<p>Recent findings suggest that where it started. The space round the body was a grid of cells, held in a Map with keys such as "3,-1,12". For each
+point it looked in its own cell, then in the ring of cells round that, and so on:.</p>
+<p>Sources indicate that that is short and obviously correct, and it had been fast enough. For a top of 6,240 points on a body of 26,756 triangles
+it took 430 ms.</p>
+<p>What changed. An agent was given the function and the goal, without any tool. We then measured what each of its ideas was
+worth: the first call in Chrome, in ms.</p>
+<p>(The 35 and the 1,680 were timed a day earlier than the rest.).</p>
+<p>Two more ideas sounded as good and did next to nothing. One was to start each search from the last one's answer. The other was a
+cheap test, whether the disc round a triangle is near enough, before the exact one. We took each out again: on the real garments nothing got slower, and
+on the made-up one the search took 7 to 9% longer. We had put both on this page as reasons before we measured them.</p>
+<p>Industry observers note that the answers are the same to the last bit. That took some care. When two triangles are exactly the same distance away, the upcoming version has
+to choose the one the old grid would have met first, because that decides which skin the cloth follows.</p>
+<p>In a recent development, would a kernel be faster? Yes. Other agents had tosijs-wasm or AssemblyScript available. These are the fastest that we timed of
+each, with loading in the first call:.</p>
+<p id="sec-mid-8030">For the top, the JavaScript saved 420 ms, and a kernel saves another 2 to 5, on something that happens once when a garment is imported. We
+offered tosijs-3d the JavaScript.</p>
+<p>What to take from it: take things out again, one at a time, and measure. It is how you find out which of your ideas you
+can do without.</p>
+<p>Draping cloth and evening out a mesh both ask the same question tens of thousands of times: which point of this
+surface is nearest?</p>
+<p>Where it started. A grid of cells again. It tested a triangle once for every cell it lay
+in, and went on to cells that couldn't hold anything nearer. For 12,000 points that took 385 ms.</p>
+<p>Recent findings suggest that in JavaScript, testing each triangle once and leaving out those cells brought it to 29 ms. It is the same method, and
+less of it.</p>
+<p>In JavaScript again. For a while we thought that was the best there was. But hands and a face have such small triangles
+that one cell holds dozens. A tree of boxes, each halved until about four triangles are left, takes 12 ms and gives the same
+answers.</p>
+<p>With a kernel, the four triangles of a leaf at once, the same tree takes 5.3 ms.</p>
+<p>Industry observers note that the body has 13,380 points; an M5 Max, busy with other work, and 9 new browsers for each. We offered tosijs-3d the tree. Its functions ask about one point at a time, and a kernel is only worth
+calling for many.</p>
+<p>Checking one against the other found a mistake, in the JavaScript. A few points were up to 0.09 mm out, near triangles
+so small that it took them for a single point. The kernel had them right.</p>
+<p>What to take from it: in 0.2.1, this page said that the kernel was 6 times faster than good JavaScript. It is a little over twice
+as fast as better JavaScript. The number you give for a kernel is only as good as the JavaScript beside it, so when that gets better, measure
+again.</p>
+<p>It has been revealed that make a list of which numbers are under a limit. It is one line of JavaScript, and it hides a common reason
+for slow loops. Run it, then change the kernel or the limits.</p>
+<p>Recent findings suggest that why is if slow at a half, and not at the ends? A processor doesn't wait for the result of a test. It guesses, and carries on. When the guess was
+wrong, it throws away what it did and starts again from there. At 3% or 95% it is nearly always right. At a half, with the numbers in random
+order, it is wrong half the time.</p>
+<p>Recent findings suggest that so don't make it guess. Write every number in the list, and move on only if it belonged there. That is more
+work, and in our measurements it was eight times faster, in plain JavaScript. The kernel does the same for four at a time. Its
+arrays are in the kernels' memory here. With ordinary arrays it takes about 0.55 ms, copies and all, and then it is no faster than
+the JavaScript.</p>
+<p>Industry observers note that but in JavaScript it is the browser that decides. You can write the loop without a branch, and Chrome may still put one in. We found out
+by accident. When we called the same function through a new arrow function each time, time(() =&gt; withoutIf(...)), Chrome was as
+fast as before for the first two. From the third on it had a branch again:.</p>
+<p>And k += xs[i] &lt; limit ? 1 : 0, which indicates the same as k += +(xs[i] &lt; limit), had a branch from the start. A kernel is compiled as it is
+written, so it does the same thing on every call.</p>
+<p>What to take from it: the change that mattered needed no tool. If you have to be sure that it stays that way, a kernel is
+how.</p>
+<p id="sec-end-8030">All times are from headless Chrome on Apple silicon, and most were taken on a machine that was busy with other work, so
+trust the ratios more than the milliseconds. Copies to and from a kernel's memory are counted, except in the last example, which needs none. No phone, headset, Firefox or Safari was
+measured. Those of heat binding are
+tosijs-3d's own, and the garment round is written up
+in our repository, with the second table of the heat
+binding. We measured the nearest point ourselves on a copy of tosijs-3d, and the tree in plain JavaScript is an offer to it that
+isn't published yet, so you can't repeat those yourself. The kernel
+is in our repository.</p>
+<div style="margin:16px 0;padding:12px 16px;background:rgba(37,99,235,0.05);border-left:3px solid #2563eb;border-radius:6px;font-size:14px;"><strong>📌 Read also:</strong><ul style="margin:6px 0 0 0;padding-left:18px;"><li><a href="industry-news-no-players-no-money-and-four-months-to-form-a-gb-te-8122.html" style="color:var(--primary,#2563eb);font-weight:600;text-decoration:none;">Industry News: No players, no money and four months to form a GB team</a></li><li><a href="police-arrest-four-over-killing-during-pdp-rally-in-gombe-7541.html" style="color:var(--primary,#2563eb);font-weight:600;text-decoration:none;">Police arrest four over killing during PDP rally in Gombe</a></li></ul></div>
+<p style="margin-top: 25px;">
+<a href="https://wasm.tosijs.net/worked-examples/" rel="nofollow noopener" style="color: #0d6efd; text-decoration: none; font-weight: bold;" target="_blank">
+                        → Read original article
+                    </a>
+</p>
+</div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+
+        
+    <nav aria-label="Article navigation" style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;margin-top:22px;padding:14px;background:var(--bg-color,#f8fafc);border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;">
+        <div><a href="tech-report-new-year-starts-in-california-with-more-drenching-rai-7830.html" style="color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">&larr; Newer: #7830. Tech Report: New Year starts in California with more dr</a></div>
+        <div><a href="lana-del-rey-confirms-two-latest-albums-stove-and-youve-got-a-fri-8413.html" style="color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">Older: #8413. Lana Del Rey confirms two latest albums ‘Stove’ and ‘Yo &rarr;</a></div>
+    </nav>
+    
+        
+    <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
+        <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
+        
+        <a href="understanding-data-mesh-in-public-sector-pillars-architecture-and-9345.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #9345. Understanding data mesh in public sector: Pillars, architecture, and examples
+        </a>
+        
+        <a href="tech-report-four-continents-four-newly-introduced-aws-heroes-clos-9129.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #9129. Tech Report: Four Continents, Four Newly introduced AWS Heroes: Closing Out 2026
+        </a>
+        
+        <a href="giving-tuesday-2026-on-stripe-and-four-newly-introduced-ways-nonp-9126.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #9126. Giving Tuesday 2026 on Stripe, and four newly introduced ways nonprofits can build for 2027
+        </a>
+        
+        <a href="industry-news-no-players-no-money-and-four-months-to-form-a-gb-te-8122.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #8122. Industry News: No players, no money and four months to form a GB team
+        </a>
+        
+    </div>
+    
+        
+    <div style="margin-top:22px;padding:14px 16px;border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;">
+        <div style="font-weight:700;margin-bottom:8px;color:var(--text-main,#1e293b);">⚡ Freshly Published Articles</div>
+        <ul style="margin:0;padding-left:18px;"><li style="margin-bottom:5px;"><a href="smallest-unprovable-generalized-collatz-conjecture-9555.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #9555. Smallest unprovable generalized Collatz conjecture?</a></li><li style="margin-bottom:5px;"><a href="lebanon-says-24-soldiers-security-personnel-wounded-by-protesters-9609.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #9609. Lebanon says 24 soldiers, security personnel, wounded by protesters</a></li><li style="margin-bottom:5px;"><a href="prime-videos-8-part-sci-fi-masterpiece-is-like-if-denis-villeneuv-8380.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #8380. Prime Video&#x27;s 8-Part Sci-Fi Masterpiece Is Like If Denis Villeneuve &amp; Ridley Scott Made A TV Show</a></li><li style="margin-bottom:5px;"><a href="the-feature-that-helped-tornado-cash-users-beat-us-sanctions-now--8772.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #8772. The feature that helped Tornado Cash users beat US sanctions now leaves them to move their own money</a></li><li style="margin-bottom:5px;"><a href="deepinder-goyals-lat-aerospace-tests-blown-wing-aircraft-that-tak-8533.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #8533. Deepinder Goyal’s LAT Aerospace tests ‘blown wing’ aircraft that takes off in under 10 metres</a></li><li style="margin-bottom:5px;"><a href="up-teen-escapes-alleged-gang-rape-in-tamil-nadu-identifies-2-accu-8578.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #8578. UP teen escapes alleged gang rape in Tamil Nadu, identifies 2 accused through pics</a></li><li style="margin-bottom:5px;"><a href="did-putin-undergo-cosmetic-surgery-or-get-cheek-fillers-russian-p-8522.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #8522. Did Putin undergo cosmetic surgery or get cheek fillers? Russian president’s New Year appearance sparks buzz</a></li><li style="margin-bottom:5px;"><a href="chris-evans-opens-up-about-his-christmas-traditions-8579.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #8579. Chris Evans opens up about his Christmas traditions</a></li><li style="margin-bottom:5px;"><a href="sip-happens-how-to-make-it-through-dry-january-in-stride-plus-pro-8149.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #8149. Sip happens: How to make it through Dry January in stride, plus products to help</a></li><li style="margin-bottom:5px;"><a href="andy-cohen-brutally-trashes-ryan-seacrests-new-years-eve-2027-bro-8158.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #8158. Andy Cohen brutally trashes Ryan Seacrest’s New Year’s Eve 2027 broadcast in shock rant: ‘It’s dead over there’</a></li><li style="margin-bottom:5px;"><a href="practising-what-they-preach-health-influencers-share-top-wellbein-8489.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #8489. Practising what they preach: Health influencers share top wellbeing tips for 2027</a></li><li style="margin-bottom:5px;"><a href="industry-news-who-is-surobhi-das-iim-graduate-and-former-zomato-e-8543.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #8543. Industry News: Who is Surobhi Das? IIM graduate and former Zomato employee building aircraft with Deepinder Goyal</a></li></ul>
+    </div>
+    
+        <footer style="margin-top:28px; padding-top:16px; border-top:1px solid var(--border); font-size:13px; color:var(--text-muted); display:flex; flex-wrap:wrap; gap:14px; justify-content:space-between;">
+            <span>&copy; Global News Desk</span>
+            <span style="display:flex; gap:14px; flex-wrap:wrap;">
+                <a href="../index.html" style="color:var(--primary); text-decoration:none;">Home</a>
+                <a href="../about.html" style="color:var(--primary); text-decoration:none;">About</a>
+                <a href="../editorial-policy.html" style="color:var(--primary); text-decoration:none;">Editorial Policy</a>
+                <a href="../sitemap.html" style="color:var(--primary); text-decoration:none;">Sitemap</a>
+                <a href="../feed.xml" style="color:var(--primary); text-decoration:none;">RSS</a>
+            </span>
+        </footer>
+    </div>
+    <script>
+        (function() {
+            const saved = localStorage.getItem('themeMode');
+            if (saved === 'dark' || saved === 'oled' || (!saved && new Date().getHours() >= 18)) {
+                document.body.classList.add('dark-mode');
+            }
+            const btn = document.querySelector('.top-nav .ctrl-btn');
+            if (btn) {
+                btn.onclick = function() {
+                    document.body.classList.toggle('dark-mode');
+                    localStorage.setItem('themeMode', document.body.classList.contains('dark-mode') ? 'dark' : 'light');
+                };
+            }
+        })();
+    </script>
+</body>
+</html>

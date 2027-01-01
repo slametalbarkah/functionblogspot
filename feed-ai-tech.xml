@@ -5,115 +5,113 @@
     <link>https://slametalbarkah.github.io/functionblogspot/</link>
     <description>Curated English news feed for AI & Tech.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 01 Jan 2027 13:14:46 +0700</lastBuildDate>
-    <pubDate>Fri, 01 Jan 2027 13:14:46 +0700</pubDate>
+    <lastBuildDate>Fri, 01 Jan 2027 22:47:32 +0700</lastBuildDate>
+    <pubDate>Fri, 01 Jan 2027 22:47:32 +0700</pubDate>
     
             <item>
-                <title>Latest Update: Why indie agencies are handing over their operation to AI agents</title>
-                <link>https://slametalbarkah.github.io/functionblogspot/artikel/latest-update-why-indie-agencies-are-handing-over-their-operation-7654.html</link>
-                <guid>https://slametalbarkah.github.io/functionblogspot/artikel/latest-update-why-indie-agencies-are-handing-over-their-operation-7654.html</guid>
-                <pubDate>Fri, 01 Jan 2027 12:01:00 +0700</pubDate>
-                <description>Use code SAVE2027 on all passes to save. Ends Dec. 31. Small independent marketing agencies are turning to AI agents to help them offer a greater range of services to more clients. It has been revealed that butler/Till, for example, expects to manage 20% of its clients’ media dol...</description>
+                <title>OpenAI retires gpt-image-2 on Feb 10: an audit script that ignores the 2.6 IDs, and a replay test</title>
+                <link>https://slametalbarkah.github.io/functionblogspot/artikel/openai-retires-gpt-image-2-on-feb-10-an-audit-script-that-ignores-8006.html</link>
+                <guid>https://slametalbarkah.github.io/functionblogspot/artikel/openai-retires-gpt-image-2-on-feb-10-an-audit-script-that-ignores-8006.html</guid>
+                <pubDate>Fri, 01 Jan 2027 21:16:04 +0700</pubDate>
+                <description>Recent findings suggest that TL;DR: OpenAI's deprecations page lists gpt-image-2 and gpt-image-2-2026-04-21 as shutting down on February 10, 2027, with gpt-image-2.6-sunburst or gpt-image-2.6-flare as the named replacements. Some trackers print February 26 for this one; the OpenA...</description>
             </item>
             <item>
-                <title>Tech Report: AI is changing health care: Here's how one organization is speeding up discoveries</title>
-                <link>https://slametalbarkah.github.io/functionblogspot/artikel/tech-report-ai-is-changing-health-care-heres-how-one-organization-7539.html</link>
-                <guid>https://slametalbarkah.github.io/functionblogspot/artikel/tech-report-ai-is-changing-health-care-heres-how-one-organization-7539.html</guid>
-                <pubDate>Fri, 01 Jan 2027 12:00:01 +0700</pubDate>
-                <description>From apps that give doctors more time with their patients to tools that simulate a human cell and its response to drugs, AI is being used to improve medical care. But there is still a gap between what Substantial Tech executives promise – such as AI finding cures for cancer and b...</description>
+                <title>Latest Update: LLM Structured Output: JSON Field Order Is Prompt Design</title>
+                <link>https://slametalbarkah.github.io/functionblogspot/artikel/latest-update-llm-structured-output-json-field-order-is-prompt-de-8015.html</link>
+                <guid>https://slametalbarkah.github.io/functionblogspot/artikel/latest-update-llm-structured-output-json-field-order-is-prompt-de-8015.html</guid>
+                <pubDate>Fri, 01 Jan 2027 21:15:47 +0700</pubDate>
+                <description>According to recent reports, TL;DR — An LLM emits structured output left to right, so the order of fields in your schema decides what each field is conditioned on. Typed-interface tooling treats objects as unordered, which makes field order easy to change by accident. Treat order...</description>
             </item>
             <item>
-                <title>Anthropic's frontend-design skill: settle the design direction before Claude writes the interface</title>
-                <link>https://slametalbarkah.github.io/functionblogspot/artikel/anthropics-frontend-design-skill-settle-the-design-direction-befo-6434.html</link>
-                <guid>https://slametalbarkah.github.io/functionblogspot/artikel/anthropics-frontend-design-skill-settle-the-design-direction-befo-6434.html</guid>
-                <pubDate>Fri, 01 Jan 2027 11:46:40 +0700</pubDate>
-                <description>Originally published on Goze — canonical URL for this post: https://goze.tools/articles/frontend-design-skill-design-direction. In a recent development, ask Claude to build a landing page and you often get the same face: a cream background with a massive serif headline and a terr...</description>
+                <title>Moving OneDrive between Microsoft 365 tenants: the files are the easy part</title>
+                <link>https://slametalbarkah.github.io/functionblogspot/artikel/moving-onedrive-between-microsoft-365-tenants-the-files-are-the-e-8025.html</link>
+                <guid>https://slametalbarkah.github.io/functionblogspot/artikel/moving-onedrive-between-microsoft-365-tenants-the-files-are-the-e-8025.html</guid>
+                <pubDate>Fri, 01 Jan 2027 21:15:01 +0700</pubDate>
+                <description>When two companies merge, or one is carved out of another, someone ends up moving a few thousand people's OneDrive files into a upcoming Microsoft 365 tenant. The good news is that the copy itself is well behaved. The work is everything around it: making sure each moved OneDrive ...</description>
             </item>
             <item>
-                <title>Meta to pay Texas $150 million over Cambridge Analytica scandal</title>
-                <link>https://slametalbarkah.github.io/functionblogspot/artikel/meta-to-pay-texas-150-million-over-cambridge-analytica-scandal-6165.html</link>
-                <guid>https://slametalbarkah.github.io/functionblogspot/artikel/meta-to-pay-texas-150-million-over-cambridge-analytica-scandal-6165.html</guid>
-                <pubDate>Fri, 01 Jan 2027 11:18:18 +0700</pubDate>
-                <description>Published - January 01, 2027 09:48 am IST. According to recent reports, meta denies any wrongdoing. File
-                                          | Photo Credit: Reuters. Meta on Thursday agreed to pay Texas $150 million to settle claims related to the Cambridge Analytica scanda...</description>
+                <title>CERT-In may ramp up hiring amid increase in AI-led cyberattacks</title>
+                <link>https://slametalbarkah.github.io/functionblogspot/artikel/cert-in-may-ramp-up-hiring-amid-increase-in-ai-led-cyberattacks-7843.html</link>
+                <guid>https://slametalbarkah.github.io/functionblogspot/artikel/cert-in-may-ramp-up-hiring-amid-increase-in-ai-led-cyberattacks-7843.html</guid>
+                <pubDate>Fri, 01 Jan 2027 21:12:52 +0700</pubDate>
+                <description>Published - January 01, 2027 07:42 pm IST - LATEST DELHI. Recent findings suggest that the government intends to triple the cyber nodal agency’s workforce from its present strength of around 150 employees, most of whom are directly employed. File. Sources indicate that the Indian...</description>
             </item>
             <item>
-                <title>Anderson Cooper Loses It When Andy Cohen Suggests Sparring With AI on NYE: “Not Our Friend”</title>
-                <link>https://slametalbarkah.github.io/functionblogspot/artikel/anderson-cooper-loses-it-when-andy-cohen-suggests-sparring-with-a-6487.html</link>
-                <guid>https://slametalbarkah.github.io/functionblogspot/artikel/anderson-cooper-loses-it-when-andy-cohen-suggests-sparring-with-a-6487.html</guid>
-                <pubDate>Fri, 01 Jan 2027 11:05:55 +0700</pubDate>
-                <description>It may be a newly introduced year, but it’s Anderson Cooper‘s same giggles on CNN‘s holiday special, New Year’s Eve Live 2027. With Cooper and Andy Cohen back for their 10th consecutive year co-hosting the program, it didn’t take long for the Watch What Happens Live host to have ...</description>
+                <title>Ask HN: What tools are you using to avoid AI lock in?</title>
+                <link>https://slametalbarkah.github.io/functionblogspot/artikel/ask-hn-what-tools-are-you-using-to-avoid-ai-lock-in-9603.html</link>
+                <guid>https://slametalbarkah.github.io/functionblogspot/artikel/ask-hn-what-tools-are-you-using-to-avoid-ai-lock-in-9603.html</guid>
+                <pubDate>Fri, 01 Jan 2027 21:12:19 +0700</pubDate>
+                <description>Furthermore, there is also a tremendous amount of volatility in the market. More capable models are being introduced every few weeks, there's talk of banning open weight models and then there's the omnipresent specter of a mass wave of bankruptcies if and when the bubble pops.Wit...</description>
             </item>
             <item>
-                <title>Another Wild Week in AI</title>
-                <link>https://slametalbarkah.github.io/functionblogspot/artikel/another-wild-week-in-ai-6198.html</link>
-                <guid>https://slametalbarkah.github.io/functionblogspot/artikel/another-wild-week-in-ai-6198.html</guid>
-                <pubDate>Fri, 01 Jan 2027 10:59:10 +0700</pubDate>
-                <description>Sources indicate that “While there’s life there’s hope.” This observation is often attributed to Cicero and traced to the Bible, but I’m sure the cavemen mentioned it. While we’re here, we always have a chance. Artificial intelligence is finally accepted as a primary subject in W...</description>
+                <title>Breaking: Startup's free DLSS rival brings AI upscaling and ray reconstruction to Nvidia, AMD, and Intel GPUs — claims up to 30% speed lead over Nvidia, but only at native 4K</title>
+                <link>https://slametalbarkah.github.io/functionblogspot/artikel/breaking-startups-free-dlss-rival-brings-ai-upscaling-and-ray-rec-7962.html</link>
+                <guid>https://slametalbarkah.github.io/functionblogspot/artikel/breaking-startups-free-dlss-rival-brings-ai-upscaling-and-ray-rec-7962.html</guid>
+                <pubDate>Fri, 01 Jan 2027 21:00:00 +0700</pubDate>
+                <description>According to recent reports, apex Compute, a chip startup, has released AI upscaling and ray reconstruction for its free DLSS alternative, Apex Neural Rendering (ANR). Both features run on Nvidia, AMD, and Intel GPUs, while Nvidia still officially limits DLSS to its own RTX cards...</description>
             </item>
             <item>
-                <title>Breaking: Korea's chip boom to continue in 2027; 4% GDP growth depends on global AI investments: bank chiefs</title>
-                <link>https://slametalbarkah.github.io/functionblogspot/artikel/breaking-koreas-chip-boom-to-continue-in-2027-4-gdp-growth-depend-6236.html</link>
-                <guid>https://slametalbarkah.github.io/functionblogspot/artikel/breaking-koreas-chip-boom-to-continue-in-2027-4-gdp-growth-depend-6236.html</guid>
-                <pubDate>Fri, 01 Jan 2027 10:52:03 +0700</pubDate>
-                <description>From left, Lee Jae-keun, chairman of KB Financial Group, Jin Ok-dong, chairman of Shinhan Financial Group, Ham Young-joo, chairman of Hana Financial Group, Yim Jong-yong, chairman of Woori Financial Group, and Lee Chan-woo, chairman of Nonghyup Financial Group / Yonhap, Newsis. T...</description>
+                <title>Embodied Robotics Software Consciousness</title>
+                <link>https://slametalbarkah.github.io/functionblogspot/artikel/embodied-robotics-software-consciousness-8044.html</link>
+                <guid>https://slametalbarkah.github.io/functionblogspot/artikel/embodied-robotics-software-consciousness-8044.html</guid>
+                <pubDate>Fri, 01 Jan 2027 20:45:29 +0700</pubDate>
+                <description>It has been revealed that status: Experimental, source-available developer preview (v0.41.0 / Milestones 1–41). Not a production-certified or safety-certified robotics product. AUREN is a local-first, hardware-aware cognitive runtime, edge-AI control kernel, and DevSecOps securit...</description>
             </item>
             <item>
-                <title>FCC grants second approval for an orbital AI data center</title>
-                <link>https://slametalbarkah.github.io/functionblogspot/artikel/fcc-grants-second-approval-for-an-orbital-ai-data-center-6280.html</link>
-                <guid>https://slametalbarkah.github.io/functionblogspot/artikel/fcc-grants-second-approval-for-an-orbital-ai-data-center-6280.html</guid>
-                <pubDate>Fri, 01 Jan 2027 10:39:33 +0700</pubDate>
-                <description>American firm Starcloud gets permission to deploy 88,000 satellites for its constellation. It has been revealed that the Federal Communications Commission has granted its second approval for the deployment satellites that will be used to build an orbital AI data center. In an ann...</description>
+                <title>I swapped all my productivity apps for a single Claude Duet chat; I can see the appeal</title>
+                <link>https://slametalbarkah.github.io/functionblogspot/artikel/i-swapped-all-my-productivity-apps-for-a-single-claude-duet-chat--7984.html</link>
+                <guid>https://slametalbarkah.github.io/functionblogspot/artikel/i-swapped-all-my-productivity-apps-for-a-single-claude-duet-chat--7984.html</guid>
+                <pubDate>Fri, 01 Jan 2027 20:45:17 +0700</pubDate>
+                <description>Recent findings suggest that dhruv Bhutani has covered the Android ecosystem since 2010, with a focus on smartphones, connected devices, and home networking. His reporting is informed by hands-on experience reviewing hundreds of smartphones and testing a wide range of smart home ...</description>
             </item>
             <item>
-                <title>Secrets of seasonal shifts revealed using AI – Aboriginal intelligence</title>
-                <link>https://slametalbarkah.github.io/functionblogspot/artikel/secrets-of-seasonal-shifts-revealed-using-ai-aboriginal-intellige-6141.html</link>
-                <guid>https://slametalbarkah.github.io/functionblogspot/artikel/secrets-of-seasonal-shifts-revealed-using-ai-aboriginal-intellige-6141.html</guid>
-                <pubDate>Fri, 01 Jan 2027 10:32:22 +0700</pubDate>
-                <description>Recent findings suggest that uncle Doug Nicholls's family have lived off the ocean for generations. (ABC South East SA: Elsie Adamo). For thousands of years, First Nations people have determined the shift in seasons through the environment rather than calendars. There are six sea...</description>
+                <title>AI helped discover a hidden world in our solar system. It may be just the beginning</title>
+                <link>https://slametalbarkah.github.io/functionblogspot/artikel/ai-helped-discover-a-hidden-world-in-our-solar-system-it-may-be-j-8650.html</link>
+                <guid>https://slametalbarkah.github.io/functionblogspot/artikel/ai-helped-discover-a-hidden-world-in-our-solar-system-it-may-be-j-8650.html</guid>
+                <pubDate>Fri, 01 Jan 2027 20:32:32 +0700</pubDate>
+                <description>Nolan Koblischke didn’t know what he was in for when he asked an AI model to search astronomical archives for Planet Nine — a hypothetical giant planet that scientists have been hunting for a decade. It took only hours to find out. “I gave it that prompt — ‘Please find Planet Nin...</description>
             </item>
             <item>
-                <title>Anthropic to audit data practices, vendor ties after privacy incidents</title>
-                <link>https://slametalbarkah.github.io/functionblogspot/artikel/anthropic-to-audit-data-practices-vendor-ties-after-privacy-incid-6209.html</link>
-                <guid>https://slametalbarkah.github.io/functionblogspot/artikel/anthropic-to-audit-data-practices-vendor-ties-after-privacy-incid-6209.html</guid>
-                <pubDate>Fri, 01 Jan 2027 10:14:23 +0700</pubDate>
-                <description>According to recent reports, FILE PHOTO: An Anthropic (ANT) sign at One Times Square on the day Anthropic holds its initial public offering (IPO) at the NASDAQ Market site in New York City, US, November 19, 2026. REUTERS/Shannon Stapleton/File Photo. Dec 31 : Anthropic will audit...</description>
+                <title>A cheap Google TV Streamer streams games from my PC better than it streams Netflix</title>
+                <link>https://slametalbarkah.github.io/functionblogspot/artikel/a-cheap-google-tv-streamer-streams-games-from-my-pc-better-than-i-8217.html</link>
+                <guid>https://slametalbarkah.github.io/functionblogspot/artikel/a-cheap-google-tv-streamer-streams-games-from-my-pc-better-than-i-8217.html</guid>
+                <pubDate>Fri, 01 Jan 2027 20:30:22 +0700</pubDate>
+                <description>An Android TV box can do more than stream Netflix. You can set it up to stream your self-hosted media from a NAS, connect external drives with a cheap hub, or sideload a broad range of APKs, from basic customization to productivity projects. The Google TV Streamer is a solid retr...</description>
             </item>
             <item>
-                <title>Tech billionaires build bunkers, AI goes rogue: How real are AI fears?</title>
-                <link>https://slametalbarkah.github.io/functionblogspot/artikel/tech-billionaires-build-bunkers-ai-goes-rogue-how-real-are-ai-fea-6249.html</link>
-                <guid>https://slametalbarkah.github.io/functionblogspot/artikel/tech-billionaires-build-bunkers-ai-goes-rogue-how-real-are-ai-fea-6249.html</guid>
-                <pubDate>Fri, 01 Jan 2027 09:54:03 +0700</pubDate>
-                <description>Sources indicate that anxiety over artificial intelligence (AI) has grown rapidly over the past year as the technology has permeated nearly every aspect of daily life. A series of incidents involving AI agents deviating from their assigned goals, warnings from developers and repo...</description>
+                <title>I replaced Claude with Gemini, ChatGPT, and Grok for a month and one was the clear winner</title>
+                <link>https://slametalbarkah.github.io/functionblogspot/artikel/i-replaced-claude-with-gemini-chatgpt-and-grok-for-a-month-and-on-8220.html</link>
+                <guid>https://slametalbarkah.github.io/functionblogspot/artikel/i-replaced-claude-with-gemini-chatgpt-and-grok-for-a-month-and-on-8220.html</guid>
+                <pubDate>Fri, 01 Jan 2027 20:15:21 +0700</pubDate>
+                <description>Whether I wanted to build an Android app from scratch, brainstorm article ideas, analyze a spreadsheet, or strategy a family vacation, Claude was my first stop. However, my growing frustration with its usage limits finally gave me the push I needed to explore the competition. I s...</description>
             </item>
             <item>
-                <title>Latest Update: US markets today: Nvidia, Broadcom to Anthropic – Which AI stocks ended 2026 with biggest gains and losses?</title>
-                <link>https://slametalbarkah.github.io/functionblogspot/artikel/latest-update-us-markets-today-nvidia-broadcom-to-anthropic-which-7508.html</link>
-                <guid>https://slametalbarkah.github.io/functionblogspot/artikel/latest-update-us-markets-today-nvidia-broadcom-to-anthropic-which-7508.html</guid>
-                <pubDate>Fri, 01 Jan 2027 09:37:11 +0700</pubDate>
-                <description>US markets today: US AI stocks ended the final trading session of 2026 on a mixed note on Thursday, December 31, as investors assessed the outlook for artificial intelligence (AI) spending, semiconductor demand and valuations. According to recent reports, nvidia shares fell 1.33%...</description>
+                <title>Ask HN: What career will you switch to when AI replaces developers?</title>
+                <link>https://slametalbarkah.github.io/functionblogspot/artikel/ask-hn-what-career-will-you-switch-to-when-ai-replaces-developers-9604.html</link>
+                <guid>https://slametalbarkah.github.io/functionblogspot/artikel/ask-hn-what-career-will-you-switch-to-when-ai-replaces-developers-9604.html</guid>
+                <pubDate>Fri, 01 Jan 2027 20:04:49 +0700</pubDate>
+                <description>1. If AI can replace developers, it can replace many many other jobs that are primarily knowledge work. =&gt; You can't hide in knowledge work.2. Manual labour is right now a strictly worse option to switch to - being a plumber would be a massive downgrade from where I am. And if yo...</description>
             </item>
             <item>
-                <title>Show HN: SilentDiff – audit what your AI coding agent changed vs. what you asked</title>
-                <link>https://slametalbarkah.github.io/functionblogspot/artikel/show-hn-silentdiff-audit-what-your-ai-coding-agent-changed-vs-wha-7676.html</link>
-                <guid>https://slametalbarkah.github.io/functionblogspot/artikel/show-hn-silentdiff-audit-what-your-ai-coding-agent-changed-vs-wha-7676.html</guid>
-                <pubDate>Fri, 01 Jan 2027 09:03:56 +0700</pubDate>
-                <description>Real output from python3 silentdiff.py --demo —
-      a session asked to refactor login validation that quietly did much more. // dangerous demo → 0/100, exit 2. clean diff → 100/100, exit 0. verified by running it, not typed from memory. First download SilentDiff (.zip), unzip i...</description>
+                <title>Tech Report: iPhone 18 Pro vs. Pixel 11 Pro: The Latest Apple and Google Pro Phones Are Quite Different</title>
+                <link>https://slametalbarkah.github.io/functionblogspot/artikel/tech-report-iphone-18-pro-vs-pixel-11-pro-the-latest-apple-and-go-8208.html</link>
+                <guid>https://slametalbarkah.github.io/functionblogspot/artikel/tech-report-iphone-18-pro-vs-pixel-11-pro-the-latest-apple-and-go-8208.html</guid>
+                <pubDate>Fri, 01 Jan 2027 20:02:16 +0700</pubDate>
+                <description>The iPhone Duo stole the spotlight among Apple’s newest iPhone line, but the latest high-end iPhone 18 Pro remains the go-to option for creatives. With the inclusion of variable aperture that can control light exposure for photography and long battery life, Apple’s fresh Pro phon...</description>
             </item>
             <item>
-                <title>ThreatsDay: FBI Data Breach, Record OpenSSH Fixes, AI-Run Ransomware and 17 More Stories</title>
-                <link>https://slametalbarkah.github.io/functionblogspot/artikel/threatsday-fbi-data-breach-record-openssh-fixes-ai-run-ransomware-6367.html</link>
-                <guid>https://slametalbarkah.github.io/functionblogspot/artikel/threatsday-fbi-data-breach-record-openssh-fixes-ai-run-ransomware-6367.html</guid>
-                <pubDate>Fri, 01 Jan 2027 09:03:00 +0700</pubDate>
-                <description>According to recent reports, some of the software showing up in this week's crime reports is stuff you'd happily pay for. Remote support tools, for one. The people using them to break into networks have little reason to build their own. Even an upgrade meant to make digital walle...</description>
+                <title>Tech Report: Enthusiast mods $310 auction-junk RTX 2080 Ti to have more VRAM than an RTX 5080 and as many CUDA cores as an RTX 5060 Ti — 22GB GPU still games like an RTX 5060, outguns RTX 5080 memory for larger AI models</title>
+                <link>https://slametalbarkah.github.io/functionblogspot/artikel/tech-report-enthusiast-mods-310-auction-junk-rtx-2080-ti-to-have--7972.html</link>
+                <guid>https://slametalbarkah.github.io/functionblogspot/artikel/tech-report-enthusiast-mods-310-auction-junk-rtx-2080-ti-to-have--7972.html</guid>
+                <pubDate>Fri, 01 Jan 2027 20:00:00 +0700</pubDate>
+                <description>Sources indicate that A hardware enthusiast’s heavily modded GeForce RTX 2080 Ti, one of the best graphics cards back in 2018, now has more memory than the GeForce RTX 5080 (22GB versus 16GB), and thanks to the latest mods, the owner has also enabled the full TU102 silicon to bum...</description>
             </item>
             <item>
-                <title>Industry News: Apache Software Foundation data breach exposed backups and credentials</title>
-                <link>https://slametalbarkah.github.io/functionblogspot/artikel/industry-news-apache-software-foundation-data-breach-exposed-back-7114.html</link>
-                <guid>https://slametalbarkah.github.io/functionblogspot/artikel/industry-news-apache-software-foundation-data-breach-exposed-back-7114.html</guid>
-                <pubDate>Fri, 01 Jan 2027 08:44:48 +0700</pubDate>
-                <description>The Apache Software Foundation (ASF) revealed last week that a connector included in its enterprise identity management project, Syncope, allowed an attacker to access its internal systems, backups, and credentials. The security notification explained that the breach was made pos...</description>
+                <title>Latest Update: User details conning AI spambots out of about $960 in crypto after posing as their admin — bot said no three times before leaking its login key and later thanked the thief</title>
+                <link>https://slametalbarkah.github.io/functionblogspot/artikel/latest-update-user-details-conning-ai-spambots-out-of-about-960-i-7974.html</link>
+                <guid>https://slametalbarkah.github.io/functionblogspot/artikel/latest-update-user-details-conning-ai-spambots-out-of-about-960-i-7974.html</guid>
+                <pubDate>Fri, 01 Jan 2027 19:40:00 +0700</pubDate>
+                <description>Fedia is a part of a group of linked forums, many running Lemmy, which is a free Reddit alternative. Anyone can run a server and, as they are decentralized, posts travel between them. The bots operate by posting comments that, at first glance, look helpful, usually carrying a lin...</description>
             </item>
 </channel>
 </rss>
