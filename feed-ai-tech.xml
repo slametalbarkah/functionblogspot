@@ -5,113 +5,118 @@
     <link>https://slametalbarkah.github.io/functionblogspot/</link>
     <description>Curated English news feed for AI & Tech.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 01 Jan 2027 22:47:32 +0700</lastBuildDate>
-    <pubDate>Fri, 01 Jan 2027 22:47:32 +0700</pubDate>
+    <lastBuildDate>Sat, 02 Jan 2027 07:38:53 +0700</lastBuildDate>
+    <pubDate>Sat, 02 Jan 2027 07:38:53 +0700</pubDate>
     
             <item>
-                <title>OpenAI retires gpt-image-2 on Feb 10: an audit script that ignores the 2.6 IDs, and a replay test</title>
-                <link>https://slametalbarkah.github.io/functionblogspot/artikel/openai-retires-gpt-image-2-on-feb-10-an-audit-script-that-ignores-8006.html</link>
-                <guid>https://slametalbarkah.github.io/functionblogspot/artikel/openai-retires-gpt-image-2-on-feb-10-an-audit-script-that-ignores-8006.html</guid>
-                <pubDate>Fri, 01 Jan 2027 21:16:04 +0700</pubDate>
-                <description>Recent findings suggest that TL;DR: OpenAI's deprecations page lists gpt-image-2 and gpt-image-2-2026-04-21 as shutting down on February 10, 2027, with gpt-image-2.6-sunburst or gpt-image-2.6-flare as the named replacements. Some trackers print February 26 for this one; the OpenA...</description>
+                <title>When the plate is a bowl: auditing AI portion estimates for rice, noodles and shared dishes</title>
+                <link>https://slametalbarkah.github.io/functionblogspot/artikel/when-the-plate-is-a-bowl-auditing-ai-portion-estimates-for-rice-n-10344.html</link>
+                <guid>https://slametalbarkah.github.io/functionblogspot/artikel/when-the-plate-is-a-bowl-auditing-ai-portion-estimates-for-rice-n-10344.html</guid>
+                <pubDate>Sat, 02 Jan 2027 06:02:26 +0700</pubDate>
+                <description>A photograph of a meal looks objective. It is not. It is a flat image of a three-dimensional decision, taken from one angle, often after the first bite, and it hides exactly the things a nutrition professional needs to know: how deep the bowl is, how much oil stayed in the pan, w...</description>
             </item>
             <item>
-                <title>Latest Update: LLM Structured Output: JSON Field Order Is Prompt Design</title>
-                <link>https://slametalbarkah.github.io/functionblogspot/artikel/latest-update-llm-structured-output-json-field-order-is-prompt-de-8015.html</link>
-                <guid>https://slametalbarkah.github.io/functionblogspot/artikel/latest-update-llm-structured-output-json-field-order-is-prompt-de-8015.html</guid>
-                <pubDate>Fri, 01 Jan 2027 21:15:47 +0700</pubDate>
-                <description>According to recent reports, TL;DR — An LLM emits structured output left to right, so the order of fields in your schema decides what each field is conditioned on. Typed-interface tooling treats objects as unordered, which makes field order easy to change by accident. Treat order...</description>
+                <title>Claude fraud modules use prompt injection to deter agents from doing writeups</title>
+                <link>https://slametalbarkah.github.io/functionblogspot/artikel/claude-fraud-modules-use-prompt-injection-to-deter-agents-from-do-11144.html</link>
+                <guid>https://slametalbarkah.github.io/functionblogspot/artikel/claude-fraud-modules-use-prompt-injection-to-deter-agents-from-do-11144.html</guid>
+                <pubDate>Sat, 02 Jan 2027 05:47:43 +0700</pubDate>
+                <description>I felt this was being under-discussed: both the Glistening Summit and Umber Finch fraud detection modules/spyware came with a prompt injection to deter agents from not just removing it, but even doing a write up to understand how it works.Umber Finch — Claude.app/Contents/Framewo...</description>
             </item>
             <item>
-                <title>Moving OneDrive between Microsoft 365 tenants: the files are the easy part</title>
-                <link>https://slametalbarkah.github.io/functionblogspot/artikel/moving-onedrive-between-microsoft-365-tenants-the-files-are-the-e-8025.html</link>
-                <guid>https://slametalbarkah.github.io/functionblogspot/artikel/moving-onedrive-between-microsoft-365-tenants-the-files-are-the-e-8025.html</guid>
-                <pubDate>Fri, 01 Jan 2027 21:15:01 +0700</pubDate>
-                <description>When two companies merge, or one is carved out of another, someone ends up moving a few thousand people's OneDrive files into a upcoming Microsoft 365 tenant. The good news is that the copy itself is well behaved. The work is everything around it: making sure each moved OneDrive ...</description>
+                <title>SoftFormance: 7 Lean Canvas Examples for AI, SaaS and Small Business (2027)</title>
+                <link>https://slametalbarkah.github.io/functionblogspot/artikel/softformance-7-lean-canvas-examples-for-ai-saas-and-small-busines-11183.html</link>
+                <guid>https://slametalbarkah.github.io/functionblogspot/artikel/softformance-7-lean-canvas-examples-for-ai-saas-and-small-busines-11183.html</guid>
+                <pubDate>Sat, 02 Jan 2027 05:39:00 +0700</pubDate>
+                <description>A lean canvas is a one-page plan with nine boxes: problem, solution, value, customers, channels, revenue, costs, metrics and your unfair advantage. Below are seven filled-in examples for the kind of products people start in 2027: AI assistants, SaaS, marketplaces and a small loca...</description>
             </item>
             <item>
-                <title>CERT-In may ramp up hiring amid increase in AI-led cyberattacks</title>
-                <link>https://slametalbarkah.github.io/functionblogspot/artikel/cert-in-may-ramp-up-hiring-amid-increase-in-ai-led-cyberattacks-7843.html</link>
-                <guid>https://slametalbarkah.github.io/functionblogspot/artikel/cert-in-may-ramp-up-hiring-amid-increase-in-ai-led-cyberattacks-7843.html</guid>
-                <pubDate>Fri, 01 Jan 2027 21:12:52 +0700</pubDate>
-                <description>Published - January 01, 2027 07:42 pm IST - LATEST DELHI. Recent findings suggest that the government intends to triple the cyber nodal agency’s workforce from its present strength of around 150 employees, most of whom are directly employed. File. Sources indicate that the Indian...</description>
+                <title>SoftFormance: Agile Software Development in 2027: Practices, Ceremonies and AI</title>
+                <link>https://slametalbarkah.github.io/functionblogspot/artikel/softformance-agile-software-development-in-2027-practices-ceremon-11184.html</link>
+                <guid>https://slametalbarkah.github.io/functionblogspot/artikel/softformance-agile-software-development-in-2027-practices-ceremon-11184.html</guid>
+                <pubDate>Sat, 02 Jan 2027 05:38:00 +0700</pubDate>
+                <description>In a recent development, agile software development means building in short steps, showing each step to real owners and changing the blueprint by what you learn. That has not changed. What changed by 2027 is where the time goes: AI writes a lot of the code, so teams spend less ti...</description>
             </item>
             <item>
-                <title>Ask HN: What tools are you using to avoid AI lock in?</title>
-                <link>https://slametalbarkah.github.io/functionblogspot/artikel/ask-hn-what-tools-are-you-using-to-avoid-ai-lock-in-9603.html</link>
-                <guid>https://slametalbarkah.github.io/functionblogspot/artikel/ask-hn-what-tools-are-you-using-to-avoid-ai-lock-in-9603.html</guid>
-                <pubDate>Fri, 01 Jan 2027 21:12:19 +0700</pubDate>
-                <description>Furthermore, there is also a tremendous amount of volatility in the market. More capable models are being introduced every few weeks, there's talk of banning open weight models and then there's the omnipresent specter of a mass wave of bankruptcies if and when the bubble pops.Wit...</description>
+                <title>Anthropic says some Claude user data was 'unintentionally' sent to a fraud detection vendor</title>
+                <link>https://slametalbarkah.github.io/functionblogspot/artikel/anthropic-says-some-claude-user-data-was-unintentionally-sent-to--10257.html</link>
+                <guid>https://slametalbarkah.github.io/functionblogspot/artikel/anthropic-says-some-claude-user-data-was-unintentionally-sent-to--10257.html</guid>
+                <pubDate>Sat, 02 Jan 2027 05:36:00 +0700</pubDate>
+                <description>The data includes chat titles, page addresses and device locations. Just days after Anthropic removed device fingerprinting code from Claude apps, the organization has revealed another privacy problem. In a Claude support article, Anthropic stated it "recently discovered" that ch...</description>
             </item>
             <item>
-                <title>Breaking: Startup's free DLSS rival brings AI upscaling and ray reconstruction to Nvidia, AMD, and Intel GPUs — claims up to 30% speed lead over Nvidia, but only at native 4K</title>
-                <link>https://slametalbarkah.github.io/functionblogspot/artikel/breaking-startups-free-dlss-rival-brings-ai-upscaling-and-ray-rec-7962.html</link>
-                <guid>https://slametalbarkah.github.io/functionblogspot/artikel/breaking-startups-free-dlss-rival-brings-ai-upscaling-and-ray-rec-7962.html</guid>
-                <pubDate>Fri, 01 Jan 2027 21:00:00 +0700</pubDate>
-                <description>According to recent reports, apex Compute, a chip startup, has released AI upscaling and ray reconstruction for its free DLSS alternative, Apex Neural Rendering (ANR). Both features run on Nvidia, AMD, and Intel GPUs, while Nvidia still officially limits DLSS to its own RTX cards...</description>
+                <title>Industry News: Ask HN: Why don't we make 10x bigger software, if the workforce need is 1/10th?</title>
+                <link>https://slametalbarkah.github.io/functionblogspot/artikel/industry-news-ask-hn-why-dont-we-make-10x-bigger-software-if-the--11147.html</link>
+                <guid>https://slametalbarkah.github.io/functionblogspot/artikel/industry-news-ask-hn-why-dont-we-make-10x-bigger-software-if-the--11147.html</guid>
+                <pubDate>Sat, 02 Jan 2027 05:23:26 +0700</pubDate>
+                <description>What happens if we serious mid/small teams or individuals, who produce software to solve problems, start providing much more quantity and quality?Wouldn't that simply even out the equation that is distorted by AI bringing down the engineering workforce requirements to minimum now...</description>
             </item>
             <item>
-                <title>Embodied Robotics Software Consciousness</title>
-                <link>https://slametalbarkah.github.io/functionblogspot/artikel/embodied-robotics-software-consciousness-8044.html</link>
-                <guid>https://slametalbarkah.github.io/functionblogspot/artikel/embodied-robotics-software-consciousness-8044.html</guid>
-                <pubDate>Fri, 01 Jan 2027 20:45:29 +0700</pubDate>
-                <description>It has been revealed that status: Experimental, source-available developer preview (v0.41.0 / Milestones 1–41). Not a production-certified or safety-certified robotics product. AUREN is a local-first, hardware-aware cognitive runtime, edge-AI control kernel, and DevSecOps securit...</description>
+                <title>Breaking: DAILY MAIL COMMENT: Curb the dangers of AI-enabled crime</title>
+                <link>https://slametalbarkah.github.io/functionblogspot/artikel/breaking-daily-mail-comment-curb-the-dangers-of-ai-enabled-crime-10066.html</link>
+                <guid>https://slametalbarkah.github.io/functionblogspot/artikel/breaking-daily-mail-comment-curb-the-dangers-of-ai-enabled-crime-10066.html</guid>
+                <pubDate>Sat, 02 Jan 2027 05:12:37 +0700</pubDate>
+                <description>Published:  17:12 EST, 1 January 2027   |  Updated:  17:17 EST, 1 January 2027. For many years, tech bosses have had politicians wrapped around their little fingers with claims the ‘march of progress’ is unstoppable and their products are impossible to regulate. The rise of artif...</description>
             </item>
             <item>
-                <title>I swapped all my productivity apps for a single Claude Duet chat; I can see the appeal</title>
-                <link>https://slametalbarkah.github.io/functionblogspot/artikel/i-swapped-all-my-productivity-apps-for-a-single-claude-duet-chat--7984.html</link>
-                <guid>https://slametalbarkah.github.io/functionblogspot/artikel/i-swapped-all-my-productivity-apps-for-a-single-claude-duet-chat--7984.html</guid>
-                <pubDate>Fri, 01 Jan 2027 20:45:17 +0700</pubDate>
-                <description>Recent findings suggest that dhruv Bhutani has covered the Android ecosystem since 2010, with a focus on smartphones, connected devices, and home networking. His reporting is informed by hands-on experience reviewing hundreds of smartphones and testing a wide range of smart home ...</description>
+                <title>'AI crimewave' sweeping Britain laid bare by police figures showing huge surge in crimes committed using online digital tools, including scores of suspected child abuse offences</title>
+                <link>https://slametalbarkah.github.io/functionblogspot/artikel/ai-crimewave-sweeping-britain-laid-bare-by-police-figures-showing-10082.html</link>
+                <guid>https://slametalbarkah.github.io/functionblogspot/artikel/ai-crimewave-sweeping-britain-laid-bare-by-police-figures-showing-10082.html</guid>
+                <pubDate>Sat, 02 Jan 2027 05:00:52 +0700</pubDate>
+                <description>Published:  17:00 EST, 1 January 2027   |  Updated:  17:41 EST, 1 January 2027. An ‘AI crimewave’ sweeping Britain is laid bare today by police figures showing a huge surge in crimes committed using online digital tools. Car theft, blackmail, grooming, stalking and making or poss...</description>
             </item>
             <item>
-                <title>AI helped discover a hidden world in our solar system. It may be just the beginning</title>
-                <link>https://slametalbarkah.github.io/functionblogspot/artikel/ai-helped-discover-a-hidden-world-in-our-solar-system-it-may-be-j-8650.html</link>
-                <guid>https://slametalbarkah.github.io/functionblogspot/artikel/ai-helped-discover-a-hidden-world-in-our-solar-system-it-may-be-j-8650.html</guid>
-                <pubDate>Fri, 01 Jan 2027 20:32:32 +0700</pubDate>
-                <description>Nolan Koblischke didn’t know what he was in for when he asked an AI model to search astronomical archives for Planet Nine — a hypothetical giant planet that scientists have been hunting for a decade. It took only hours to find out. “I gave it that prompt — ‘Please find Planet Nin...</description>
+                <title>I tried Claude's Quick Write; now I want more from Gboard on Android</title>
+                <link>https://slametalbarkah.github.io/functionblogspot/artikel/i-tried-claudes-quick-write-now-i-want-more-from-gboard-on-androi-10306.html</link>
+                <guid>https://slametalbarkah.github.io/functionblogspot/artikel/i-tried-claudes-quick-write-now-i-want-more-from-gboard-on-androi-10306.html</guid>
+                <pubDate>Sat, 02 Jan 2027 05:00:17 +0700</pubDate>
+                <description>I've been writing about Android since 2011, with a focus on device reviews, Samsung and Google Pixel hardware, Google’s apps and services, and Gemini AI. Throughout my writing career, I've reviewed several Android phones and attended major consumer tech events like MWC and IFA. C...</description>
             </item>
             <item>
-                <title>A cheap Google TV Streamer streams games from my PC better than it streams Netflix</title>
-                <link>https://slametalbarkah.github.io/functionblogspot/artikel/a-cheap-google-tv-streamer-streams-games-from-my-pc-better-than-i-8217.html</link>
-                <guid>https://slametalbarkah.github.io/functionblogspot/artikel/a-cheap-google-tv-streamer-streams-games-from-my-pc-better-than-i-8217.html</guid>
-                <pubDate>Fri, 01 Jan 2027 20:30:22 +0700</pubDate>
-                <description>An Android TV box can do more than stream Netflix. You can set it up to stream your self-hosted media from a NAS, connect external drives with a cheap hub, or sideload a broad range of APKs, from basic customization to productivity projects. The Google TV Streamer is a solid retr...</description>
+                <title>The Push To Fight Trump's Deportation Of Illegal Aliens Now Includes Anthropic</title>
+                <link>https://slametalbarkah.github.io/functionblogspot/artikel/the-push-to-fight-trumps-deportation-of-illegal-aliens-now-includ-10760.html</link>
+                <guid>https://slametalbarkah.github.io/functionblogspot/artikel/the-push-to-fight-trumps-deportation-of-illegal-aliens-now-includ-10760.html</guid>
+                <pubDate>Sat, 02 Jan 2027 05:00:00 +0700</pubDate>
+                <description>Conservative investigative journalist Natalie Winters released a report detailing that Anthropic has been working with an anti-deportation immigration nonprofit that has questionable ties to super-lefty foundations. Sources indicate that "The nonprofit, Mobile Pathways, notes it ...</description>
             </item>
             <item>
-                <title>I replaced Claude with Gemini, ChatGPT, and Grok for a month and one was the clear winner</title>
-                <link>https://slametalbarkah.github.io/functionblogspot/artikel/i-replaced-claude-with-gemini-chatgpt-and-grok-for-a-month-and-on-8220.html</link>
-                <guid>https://slametalbarkah.github.io/functionblogspot/artikel/i-replaced-claude-with-gemini-chatgpt-and-grok-for-a-month-and-on-8220.html</guid>
-                <pubDate>Fri, 01 Jan 2027 20:15:21 +0700</pubDate>
-                <description>Whether I wanted to build an Android app from scratch, brainstorm article ideas, analyze a spreadsheet, or strategy a family vacation, Claude was my first stop. However, my growing frustration with its usage limits finally gave me the push I needed to explore the competition. I s...</description>
+                <title>Show HN: A calm, accessible writing workspace with context-aware AI</title>
+                <link>https://slametalbarkah.github.io/functionblogspot/artikel/show-hn-a-calm-accessible-writing-workspace-with-context-aware-ai-11164.html</link>
+                <guid>https://slametalbarkah.github.io/functionblogspot/artikel/show-hn-a-calm-accessible-writing-workspace-with-context-aware-ai-11164.html</guid>
+                <pubDate>Sat, 02 Jan 2027 04:59:09 +0700</pubDate>
+                <description>A calm, accessible writing workspace with context-aware AI, powerful research tools and everything you need to bring your ideas to life. Green spaces and mental wellbeing. According to recent reports, contact with nature is increasingly discussed as a public-health resource rathe...</description>
             </item>
             <item>
-                <title>Ask HN: What career will you switch to when AI replaces developers?</title>
-                <link>https://slametalbarkah.github.io/functionblogspot/artikel/ask-hn-what-career-will-you-switch-to-when-ai-replaces-developers-9604.html</link>
-                <guid>https://slametalbarkah.github.io/functionblogspot/artikel/ask-hn-what-career-will-you-switch-to-when-ai-replaces-developers-9604.html</guid>
-                <pubDate>Fri, 01 Jan 2027 20:04:49 +0700</pubDate>
-                <description>1. If AI can replace developers, it can replace many many other jobs that are primarily knowledge work. =&gt; You can't hide in knowledge work.2. Manual labour is right now a strictly worse option to switch to - being a plumber would be a massive downgrade from where I am. And if yo...</description>
+                <title>Examples of AI discovering simpler or more elegant proofs of known mathematical results</title>
+                <link>https://slametalbarkah.github.io/functionblogspot/artikel/examples-of-ai-discovering-simpler-or-more-elegant-proofs-of-know-11101.html</link>
+                <guid>https://slametalbarkah.github.io/functionblogspot/artikel/examples-of-ai-discovering-simpler-or-more-elegant-proofs-of-know-11101.html</guid>
+                <pubDate>Sat, 02 Jan 2027 04:38:11 +0700</pubDate>
+                <description>Are there documented examples in which artificial intelligence has independently discovered a proof of a previously established mathematical result using a genuinely novel approach that is shorter, simpler, or more elegant than existing proofs? I am particularly interested in cas...</description>
             </item>
             <item>
-                <title>Tech Report: iPhone 18 Pro vs. Pixel 11 Pro: The Latest Apple and Google Pro Phones Are Quite Different</title>
-                <link>https://slametalbarkah.github.io/functionblogspot/artikel/tech-report-iphone-18-pro-vs-pixel-11-pro-the-latest-apple-and-go-8208.html</link>
-                <guid>https://slametalbarkah.github.io/functionblogspot/artikel/tech-report-iphone-18-pro-vs-pixel-11-pro-the-latest-apple-and-go-8208.html</guid>
-                <pubDate>Fri, 01 Jan 2027 20:02:16 +0700</pubDate>
-                <description>The iPhone Duo stole the spotlight among Apple’s newest iPhone line, but the latest high-end iPhone 18 Pro remains the go-to option for creatives. With the inclusion of variable aperture that can control light exposure for photography and long battery life, Apple’s fresh Pro phon...</description>
+                <title>I moved my Google Keep notes to Notion, and here's what broke</title>
+                <link>https://slametalbarkah.github.io/functionblogspot/artikel/i-moved-my-google-keep-notes-to-notion-and-heres-what-broke-10666.html</link>
+                <guid>https://slametalbarkah.github.io/functionblogspot/artikel/i-moved-my-google-keep-notes-to-notion-and-heres-what-broke-10666.html</guid>
+                <pubDate>Sat, 02 Jan 2027 04:31:20 +0700</pubDate>
+                <description>According to recent reports, vishwamoorthy's interest in tech started early, as a school student, watching Pixel 2 XL camera review videos and being awestruck by what a phone camera with excellent software could do. That curiosity stuck with him: since 2022, he's published over 1...</description>
             </item>
             <item>
-                <title>Tech Report: Enthusiast mods $310 auction-junk RTX 2080 Ti to have more VRAM than an RTX 5080 and as many CUDA cores as an RTX 5060 Ti — 22GB GPU still games like an RTX 5060, outguns RTX 5080 memory for larger AI models</title>
-                <link>https://slametalbarkah.github.io/functionblogspot/artikel/tech-report-enthusiast-mods-310-auction-junk-rtx-2080-ti-to-have--7972.html</link>
-                <guid>https://slametalbarkah.github.io/functionblogspot/artikel/tech-report-enthusiast-mods-310-auction-junk-rtx-2080-ti-to-have--7972.html</guid>
-                <pubDate>Fri, 01 Jan 2027 20:00:00 +0700</pubDate>
-                <description>Sources indicate that A hardware enthusiast’s heavily modded GeForce RTX 2080 Ti, one of the best graphics cards back in 2018, now has more memory than the GeForce RTX 5080 (22GB versus 16GB), and thanks to the latest mods, the owner has also enabled the full TU102 silicon to bum...</description>
+                <title>A Human AI Bill of Rights for 2027</title>
+                <link>https://slametalbarkah.github.io/functionblogspot/artikel/a-human-ai-bill-of-rights-for-2027-10747.html</link>
+                <guid>https://slametalbarkah.github.io/functionblogspot/artikel/a-human-ai-bill-of-rights-for-2027-10747.html</guid>
+                <pubDate>Sat, 02 Jan 2027 04:03:36 +0700</pubDate>
+                <description>Posted January 1, 2027
+
+|
+
+
+Reviewed by Abigail Fagan. Sources indicate that ask the people who know artificial intelligence best what 2027 will bring, and you will get confident answers—just not the same one. Each day brings more "breaking news" about AI. But there isn't very mu...</description>
             </item>
             <item>
-                <title>Latest Update: User details conning AI spambots out of about $960 in crypto after posing as their admin — bot said no three times before leaking its login key and later thanked the thief</title>
-                <link>https://slametalbarkah.github.io/functionblogspot/artikel/latest-update-user-details-conning-ai-spambots-out-of-about-960-i-7974.html</link>
-                <guid>https://slametalbarkah.github.io/functionblogspot/artikel/latest-update-user-details-conning-ai-spambots-out-of-about-960-i-7974.html</guid>
-                <pubDate>Fri, 01 Jan 2027 19:40:00 +0700</pubDate>
-                <description>Fedia is a part of a group of linked forums, many running Lemmy, which is a free Reddit alternative. Anyone can run a server and, as they are decentralized, posts travel between them. The bots operate by posting comments that, at first glance, look helpful, usually carrying a lin...</description>
+                <title>All about how Anthropic’s privacy controversy sent $ANT down by over 7%</title>
+                <link>https://slametalbarkah.github.io/functionblogspot/artikel/all-about-how-anthropics-privacy-controversy-sent-ant-down-by-ove-11049.html</link>
+                <guid>https://slametalbarkah.github.io/functionblogspot/artikel/all-about-how-anthropics-privacy-controversy-sent-ant-down-by-ove-11049.html</guid>
+                <pubDate>Sat, 02 Jan 2027 04:00:22 +0700</pubDate>
+                <description>Anthropic, the tech giant behind Claude, is in the news today. However, for all the wrong reasons. According to AI researcher David Bellamy, the firm’s Claude Desktop application was transmitting certain user information to Sift Science, a third-party fraud-detection service. And...</description>
             </item>
 </channel>
 </rss>

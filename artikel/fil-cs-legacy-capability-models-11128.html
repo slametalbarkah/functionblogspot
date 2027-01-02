@@ -1,0 +1,444 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="content-language" content="en">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fil-C's Legacy Capability Models</title>
+    <meta name="description" content="Fil-C is now on its fourth capability model, called InvisiCaps. The last three capability models were quite innovative, but did not meet Fil-C's goals of f">
+    <meta name="keywords" content="legacy, capability, models">
+    <link rel="canonical" href="https://slametalbarkah.github.io/functionblogspot/artikel/fil-cs-legacy-capability-models-11128.html">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:title" content="Fil-C's Legacy Capability Models">
+    <meta property="og:description" content="Fil-C is now on its fourth capability model, called InvisiCaps. The last three capability models were quite innovative, but did not meet Fil-C's goals of f">
+    <meta property="og:image" content="https://fil-c.org/fil-c-card.png">
+    <meta property="og:url" content="https://slametalbarkah.github.io/functionblogspot/artikel/fil-cs-legacy-capability-models-11128.html">
+    <meta property="og:type" content="article">
+    <meta property="og:updated_time" content="2027-01-02T06:53:12+07:00">
+    <meta name="pubdate" content="2027-01-02T03:03:12+07:00">
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "Fil-C's Legacy Capability Models", "image": ["https://fil-c.org/fil-c-card.png"], "datePublished": "2027-01-02T03:03:12+07:00", "dateModified": "2027-01-02T06:53:12+07:00", "inLanguage": "en", "author": {"@type": "Person", "name": "Global News Desk Editor"}, "publisher": {"@type": "NewsMediaOrganization", "name": "Global News Desk", "logo": {"@type": "ImageObject", "url": "https://slametalbarkah.github.io/functionblogspot/favicon.ico"}}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://slametalbarkah.github.io/functionblogspot/artikel/fil-cs-legacy-capability-models-11128.html"}}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://slametalbarkah.github.io/functionblogspot/"}, {"@type": "ListItem", "position": 2, "name": "General", "item": "https://slametalbarkah.github.io/functionblogspot/category-general.html"}, {"@type": "ListItem", "position": 3, "name": "Fil-C's Legacy Capability Models", "item": "https://slametalbarkah.github.io/functionblogspot/artikel/fil-cs-legacy-capability-models-11128.html"}]}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is the main update regarding Fil-C's Legacy Capability Models?", "acceptedAnswer": {"@type": "Answer", "text": "Fil-C is now on its fourth capability model, called InvisiCaps. The last three\ncapability models were quite innovative, but did not meet Fil-C's goals of fanatical compatibility. They also performed worse than InvisiCaps."}}, {"@type": "Question", "name": "What are the key details about Fil-C's Legacy Capability Models?", "acceptedAnswer": {"@type": "Answer", "text": "This document describes how those abandoned capability models worked. This ought to be a fun read for\nanyone who is interested in understanding the whole space of capability models for making C/C++ memory\nsafe. It also helps to underscore the fact that there are likely countless ways to make C memor"}}]}</script>
+    <meta property="article:section" content="General">
+    <meta property="article:published_time" content="2027-01-02T03:03:12+07:00">
+    <meta property="article:modified_time" content="2027-01-02T06:53:12+07:00">
+    <style>
+        :root {
+            --primary: #2563eb;
+            --bg-color: #f8fafc;
+            --card-bg: #ffffff;
+            --text-main: #1e293b;
+            --text-muted: #64748b;
+            --border: #e2e8f0;
+            --badge-bg: #eff6ff;
+            --badge-text: #1d4ed8;
+        }
+        body.dark-mode {
+            --bg-color: #0f172a;
+            --card-bg: #1e293b;
+            --text-main: #f1f5f9;
+            --text-muted: #94a3b8;
+            --border: #334155;
+            --badge-bg: #1e3a8a;
+            --badge-text: #93c5fd;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            margin: 0;
+            padding: 20px;
+            line-height: 1.8;
+        }
+        .article-wrapper {
+            max-width: 840px;
+            margin: 0 auto;
+            background: var(--card-bg);
+            padding: 32px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+        }
+        .top-nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding-bottom: 16px;
+            margin-bottom: 20px;
+            border-bottom: 1px solid var(--border);
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+        .back-link {
+            text-decoration: none;
+            color: var(--primary);
+            font-weight: 700;
+            font-size: 14px;
+        }
+        .cat-badge {
+            background: var(--badge-bg);
+            color: var(--badge-text);
+            font-size: 12px;
+            font-weight: 700;
+            padding: 4px 10px;
+            border-radius: 6px;
+            text-decoration: none;
+        }
+        h1 {
+            font-size: 28px;
+            line-height: 1.35;
+            margin: 10px 0 14px 0;
+        }
+        .meta-line {
+            font-size: 13px;
+            color: var(--text-muted);
+            margin-bottom: 20px;
+        }
+        .ctrl-btn {
+            background: var(--bg-color);
+            color: var(--text-main);
+            border: 1px solid var(--border);
+            padding: 6px 12px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 12px;
+            font-weight: 600;
+        }
+        @media (max-width: 600px) {
+            body { padding: 0; }
+            .article-wrapper { border-radius: 0; padding: 20px; }
+            h1 { font-size: 22px; }
+        }
+    </style>
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+    <link rel="dns-prefetch" href="https://cdnjs.cloudflare.com">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <meta http-equiv="X-Content-Type-Options" content="nosniff">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Fil-C's Legacy Capability Models">
+    <meta name="twitter:description" content="Fil-C is now on its fourth capability model, called InvisiCaps. The last three capability models were quite innovative, but did not meet Fil-C's goals of f">
+    <meta name="twitter:image" content="https://fil-c.org/fil-c-card.png">
+</head>
+<body>
+    <div class="article-wrapper">
+        <div class="top-nav">
+            <a href="../index.html" class="back-link">&larr; Back to Portal Home</a>
+            <div style="display:flex; gap:8px; align-items:center; flex-wrap:wrap;">
+                <a href="../category-general.html" class="cat-badge">General</a>
+                <span class="cat-badge" style="background:#fef3c7; color:#d97706;">⚖️ Neutral</span>
+                <button class="ctrl-btn" onclick="document.body.classList.toggle('dark-mode')">🌙 Dark Mode</button>
+            </div>
+        </div>
+        <h1>Fil-C's Legacy Capability Models</h1>
+        <div class="meta-line">🌐 Source: <strong>Fil-c</strong> &bull; 📅 <time datetime="2027-01-02T03:03:12+07:00">02 Jan 2027, 03:03 (4 hours ago)</time> &bull; ⏱️ 15 min read (2991 words, 📚 Deep Dive, 🟡 Moderate)</div>
+        <div style="display:flex; gap:8px; flex-wrap:wrap; margin-bottom:18px;">
+            <a href="https://api.whatsapp.com/send?text=Fil-C's Legacy Capability Models%20https://slametalbarkah.github.io/functionblogspot/artikel/fil-cs-legacy-capability-models-11128.html" target="_blank" rel="noopener" style="background:#25d366; color:#fff; padding:6px 12px; border-radius:6px; font-size:12px; font-weight:700; text-decoration:none;">💬 WhatsApp</a>
+            <a href="https://twitter.com/intent/tweet?text=Fil-C's Legacy Capability Models&url=https://slametalbarkah.github.io/functionblogspot/artikel/fil-cs-legacy-capability-models-11128.html" target="_blank" rel="noopener" style="background:#0f172a; color:#fff; padding:6px 12px; border-radius:6px; font-size:12px; font-weight:700; text-decoration:none;">✖ Share on X</a>
+            <button class="ctrl-btn" onclick="navigator.clipboard.writeText(window.location.href).then(() => { this.innerText='✅ Copied!'; setTimeout(() => this.innerText='🔗 Copy Link', 1800); })">🔗 Copy Link</button>
+        </div>
+        
+        <div class="tldr-box" style="background: rgba(37, 99, 235, 0.08); border-left: 4px solid #2563eb; padding: 14px 18px; border-radius: 8px; margin: 18px 0;">
+            <div style="font-weight: 700; margin-bottom: 8px; color: #2563eb; font-size: 14px;">💡 Key Takeaways</div>
+            <ul style="margin: 0; padding-left: 18px; font-size: 14px; line-height: 1.6;"><li style='margin-bottom:6px;'>Fil-C is now on its fourth capability model, called InvisiCaps.</li><li style='margin-bottom:6px;'>This document describes how those abandoned capability models worked.</li><li style='margin-bottom:6px;'>Fil-C's first capability model was PLUT (Pointer * Lower * Upper * Type).</li></ul>
+        </div>
+        
+        
+        <div style="display:flex; flex-wrap:wrap; align-items:center; gap:8px; margin:12px 0 18px 0; padding:10px 14px; border:1px solid var(--border, #e2e8f0); border-radius:8px; font-size:13px;">
+            <strong style="color:var(--text-muted, #64748b);">📑 Quick Jump:</strong>
+            <a href="#sec-start-11128"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">1. Overview</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-mid-11128"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">2. Key Details</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-end-11128"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">3. Closing Notes</a>
+        </div>
+        
+<div style="text-align:center; margin-bottom:20px;"><img decoding="async" alt="Fil-C's Legacy Capability Models" loading="lazy" src="https://fil-c.org/fil-c-card.png" style="max-width:100%; height:auto; border-radius:8px;"/></div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+<div class="article-body" style="line-height: 1.8;">
+<p id="sec-start-11128">Fil-C is now on its fourth capability model, called InvisiCaps. The last three
+capability models were quite innovative, but did not meet Fil-C's goals of fanatical compatibility. They also performed worse than InvisiCaps.</p>
+<p>This document describes how those abandoned capability models worked. This ought to be a fun read for
+anyone who is interested in understanding the whole space of capability models for making C/C++ memory
+safe. It also helps to underscore the fact that there are likely countless ways to make C memory
+safe that have yet to be discovered!</p>
+<p>Fil-C's first capability model was PLUT (Pointer * Lower * Upper * Type). PLUTs were replaced
+with SideCaps (Sidecar plus Capability) because PLUTs were not safe under races. SideCaps were
+then replaced by MonoCaps (Monotonic Capabilities) because SideCaps were way too slow and
+required knowing the type at allocation time. Finally, MonoCaps were replaced with InvisiCaps
+because MonoCaps could not handle pointer-integer unions that morphed between pointers and integers. Each of these capability models came with other constraints (PLUTs and SideCaps used isoheaps while
+MonoCaps and InvisiCaps used GC; PLUTs and SideCaps supported subobject capabilities while MonoCaps
+and InvisiCaps dropped that feature). Each of these capability transitions also resulted in a
+speed-up, except the PLUT-to-SideCap transition, which was an enormous regression.</p>
+<p>After reviewing all of these capability models, this document concludes with some thoughts about
+what alternative capability models might be possible.</p>
+<p>In a recent development, I first started working on Fil-C in November 2023 as an experiment to see if I could surgically add
+memory safety to clang by leveraging the fact that the LLVM IR that clang generates is remarkably
+well-behaved with respect to pointers. So, my initial implementation was
+incredibly simple:.</p>
+<p>Industry observers note that the capability model was as simple as it could possibly be. Pointers became 256-bit and carried four
+components:.</p>
+<p>The type was an object that could be pointed at from userland (using ztype*). In the simplest form,
+this object described a pattern of pointer fields. For example, you could have a 64-byte type that
+indicated that the first 32 bytes were primitive values and the second 32 bytes were pointers. This
+could be used as the type field of any pointer that pointed at memory that was a multiple of 64 bytes
+in size. If the pointer's size (i.e. difference between upper and lower) was 64 bytes, then this
+simply means that the first 32 bytes after the lower bound was primitive, and then the next 32 bytes
+are a pointer. But say that the pointer's size was bigger - like maybe 256 bytes. In that case, the
+fact that it had this 64 byte type means that the pointer points at a repeating pattern of 32
+primitive bytes followed by 32 pointer bytes.</p>
+<p>Types could also represent flexible arrays - to match this C idiom:.</p>
+<p>Where we would allocate struct flex using:.</p>
+<p>This would be represented using a type object that has two types inside it:.</p>
+<p>If a pointer's type was a flex type, then we could deduce the flexible array's length by subtracting
+the base type's size from the pointer's size, and then dividing that by the trailing array member's
+size.</p>
+<p>Industry observers note that PLUTs provide memory safety assuming that any location in memory that ever contained a PLUT will
+forever contain a PLUT. Ditto for primitive data. Hence why PLUTs were paired with isoheaps. Isoheaps
+were strictly chosen based on allocation type, and Fil-C in this early Deluge version required calls
+to malloc to be replaced with calls to a latest zalloc API that took a type as an argument. (More
+precisely: malloc would allocate primitive data, so the type was the primitive type, and attempts to
+store pointers to such memory would always trap.) Every memory access not only checked bounds, but
+also checked if the type of the access (either primitive or pointer) matched the type of that word in
+memory, as determined by the pointer's type, and the pointer's "offset" within that type.</p>
+<p>This capability model had some major shortcomings:.</p>
+<p>According to recent reports, the most severe of these constraints was the lack of thread safety. Pretty much every interesting
+piece of software uses threads somehow. Hence, once I had an initial proof-of-concept of Fil-C with
+PLUTs, I started investigating how to add thread-safety to the capability model.</p>
+<p>It has been revealed that is it possible to make PLUTs memory-safe under races without resorting to locking? YES! Shockingly, it's possible to do this with just 128-bit atomics. I'm a huge fan of lock-free
+algorithms, and I especially like to play with wacky implementations of transactional memory and
+multi-CAS (multi-word compare-and-swap). But I'm pretty sure I've never done anything quite as
+diabolical as SideCaps. Hopefully you'll enjoy reading this section as much as I enjoyed implementing
+SideCaps. The craziness of the algorithm sparks enough joy to make you almost forget that SideCaps
+make C 200x slower, require 256 bits per pointer, 128-bit atomics, knowing the type of the allocation
+at allocation time, and turning unions into panics.</p>
+<p>Sources indicate that the problem is we want to store and load 256 bits of data atomically using just 128-bit atomics, and
+that data has many interdependencies. The lower bound and the upper bound cannot be allowed to tear,
+since if we tear a pointer with bounds like [16, 32) and [48, 64) we might get a pointer with
+[16, 64) as the bounds, which unsoundly gives us access to two objects at once and the [32, 48)
+region in between that we weren't supposed to have access to. The lower bound and upper bound are both
+dependent on the type and cannot be torn from it, since that might result in us being able to
+reinterpret a pointer as primitive data or vice-versa, which would then allow an adversarial program
+to turn the pointer's capability meta-data (the lower, upper, and type) into whatever they like.</p>
+<p>We have 128-bit atomics. So, we need to store 174 bits of data inside two 128-bit atomic words in such
+a way that if we load those two words, we can:.</p>
+<p>What if we only cared about the kinds of pointers where we could index them positively - i.e. ptr -
+42 would always result in a pointer that behaved as if it was out-of-bounds even if ptr was a
+pointer to the inside of an object? That would be useful enough for most people of C. It would almost
+certainly be enough for any ptr that was used atomically or deliberately raced on. We only need 48
++ 48 + 30 = 126 bits, which fits in a 128-bit atomic word with two bits to spare.</p>
+<p>It has been revealed that in other words, if we wanted to, we could build a 128-bit capability system that just simply disallows
+negative indexing of pointers. You can have a pointer to the base of an object, you can positively
+index it to get to fields and array elements, but you can't do the reverse. That's almost good enough!</p>
+<p>Just to make it clear, this 128-bit capability word contains:.</p>
+<p>But we can do even better. We'll use the remaining two bits, plus a sidecar word to create a 256-bit
+capability model with full thread-safety and negative indexing support so long as the sidecar and
+capability don't tear under races.</p>
+<p>Let's momentarily ignore the following nasty situations:.</p>
+<p>If we assume this, then we could have a 128-bit sidecar word that contains:.</p>
+<p>And there you have it, a 256-bit thread-safe pointer representation, if you ignore the nasty
+situations (which we'll return to):.</p>
+<p>We use 128-bit atomics to store/load the capability, and 128-bit atomics to store/load the sidecar.</p>
+<p>Upon loading a capability and sidecar, we:.</p>
+<p id="sec-mid-11128">This works great, so long as we don't see flex objects, pointers that box integers, or out-of-bounds
+pointers. Let's dwell a bit on why it works before considering the nasty situations. Fil-C with
+SideCaps uses an isoheaped design, where the type is picked at allocation time, and once a range in
+memory is used for an allocation of some type, that range in memory will only ever be reused for
+allocations of exactly the same type.</p>
+<p>According to recent reports, if we never vended any subobject capabilities and obeyed strict size-segregated isoheap rules, then
+if a capability and sidecar just had the same pointer, then it would have to be the case that the
+upper and lower bounds were from the same object. The only way to violate that rule was out-of-bounds
+pointers (which we'll get to), violations of isoheaps (which are impossible - Fil-C with SideCaps
+didn't provide any other allocator), or subobject capabilities.</p>
+<p>Recent findings suggest that subobject capabilities break the simple "pointer matches" rule because the type might then mismatch. For example, you could have started with an allocation that had a primitive array inside it, and then
+created a subobject capability just into the primitive array. In that case, the pointer matching could
+result in us ascribing the primitive type to a pointer that had either the upper or lower bound
+encompassing something beyond that primitive array. Hence why the sidecar also carries the type,
+and we require the type to also match. Ignoring the nasty situations that we'll get to, the
+worst case of a race is:.</p>
+<p>Now let's consider the nasty situations that we ignored so far:.</p>
+<p>It has been revealed that the first two cases are handled by using the two extra bits in the capability and sidecar. The two extra capability bits encode the following enumeration:.</p>
+<p>The sidecar bits encode a different enumeration:.</p>
+<p>Pointers used to just box integers are encoded using the type set to 0. In that case, the bits in
+the capability that would have been used for encoding the pointer and upper bounds are used to encode
+the full 64-bit integer.</p>
+<p>Putting this together, the full capability-sidecar test to determine if the sidecar is trusted is:.</p>
+<p>Yeah. Boy, did it work. You can see the lobste.rs
+discussion, where various
+Internet Experts (TM) rightly point out that "200x slowdown is clearly not practical".</p>
+<p>According to recent reports, if the performance problem was the only issue then I might have tried to stick with SideCaps. But the
+main reason to dislike SideCaps is that they required knowing the allocation type at allocation time,
+just like with PLUTs. This meant that substantial changes to C code needed to be made to adapt it to
+Fil-C. It also made C++ support difficult, because of how C++ defines overloading of the new
+operator.</p>
+<p>The biggest problem with PLUTs and SideCaps is that if you were allocating a data-structure that could
+possibly have pointers, you had to replace malloc calls:.</p>
+<p>with calls to some other API, like:.</p>
+<p>This meant hundreds of code changes in OpenSSL, curl, and OpenSSH. It also meant that porting larger
+software was impractical and sometimes impossible. For example, it was super hard to adapt any memory
+allocation where the allocation site had no knowledge of what type the allocation was going to have. This was common anytime someone built a custom object model in C, which is extremely common - even
+curl and OpenSSL do it.</p>
+<p>In a recent development, sideCaps and PLUTs were GC-free; they relied on isoheaps instead. The main downside of isoheaps is
+that the allocator must know the type of the allocation, because the use-after-free safety of isoheaps
+depends on each virtual address forever having the same type. Hence, when allocating memory, you have
+to provide the type of the allocation and then there is no opportunity for that type to ever change
+after the object is allocated.</p>
+<p>Recent findings suggest that monoCaps, or monotonic capabilities, are the capability model I came up with to deal with this
+glitch. The idea is simple:.</p>
+<p>The pointer representation is a tuple of 64-bit untrusted pointer integer value (intval in
+InvisiCap jargon) and a trusted object pointer.</p>
+<p>MonoCaps did not support subobject capabilities, but could be straightforwardly modified to support
+them. Not supporting subobject capabilities makes the implementation simple, and so therefore more
+likely to be correct. The only downside of not supporting subobject capabilities is that intraobject
+overflows between primitive data are allowed. This is a fine trade-off because that's not the
+bug that the attacker is trying to exploit. Attackers are only interested in intraobject overflows if
+this leads to pointer-integer type confusion, since what they're after is control over memory. Intraobject overflows that do not lead to pointer-integer type confusion are only useful if the
+primitive data into which the index overflows is extremely valuable. It's more likely that the
+attacker will find a non-memory-safety logic bug in your program than that they'll find an
+intra-object primitive array overflow that gives control over some super valuable primitive field.</p>
+<p>Sources indicate that the initial implementation of MonoCaps was on my M1 Mac, so it leveraged the fact that 128-bit atomics
+on Apple Silicon are free. Hence, there was no possibility of the MonoCap intval tearing from the
+object pointer. However, when I ported Fil-C to x86_64, I decided to switch to allowing tearing
+between the pointer intval and object pointer. This is a safe choice because the tearing is not
+exploitable. If the program races on a pointer, the outcome is either that it gets lucky (no tear) and
+everything works, or that there is a tear and then accesses to the pointer panic. However, if you
+marked a pointer volatile, std::atomic, or _Atomic, then Fil-C used 128-bit atomics for the
+MonoCap accesses (which is more expensive, but prevents tearing).</p>
+<p>MonoCaps were a memory win (128-bit pointers instead of 256-bit pointers), a win for programs that use
+pointer atomics (no chance of a raced-on pointer losing its precise lower bounds), a performance win
+(overhead dropped to about 10x on average, instead of 200x), and most importantly, an enormous
+compatibility win (you could just malloc an object and use it without ever telling Fil-C the type).</p>
+<p>MonoCaps pioneered Fil-C's current approach to use-after-free: calling free() disables the
+capability in place, and the GC redirects pointers to freed capabilities to the global free singleton. Hence, a pointer that used to point at an object that has since been freed will always panic on
+access, regardless of whether the GC runs or not, and regardless of how much heap grooming happens.</p>
+<p>According to recent reports, unfortunately, MonoCaps did not achieve the level of compatibility that I wanted. Many C/C++ programs
+want to ping-pong between a memory location having a pointer and an integer, either because they're
+using unions or because they're just treating pointers as integers and storing stuff at
+carefully-calculated offsets from the base of the allocation. For example, to get SQLite to work in
+MonoCaps, I had to change various unions in SQLite to structs, greatly increasing memory usage
+along the way (that change was necessary because SQLite would use the pointer case of the union, and
+then within the same allocation, switch to using the integer case, and vice-versa - a clear violation
+of the "monotonic" type property; on the other hand changing the union to a struct meant that the
+different type cases became separate fields). Eventually, I found it hard to keep converting programs
+to MonoCaps. Some programs don't even use the union construct in the language but just perform wacky
+pointer accesses using different types.</p>
+<p>Also, MonoCaps changed sizeof(void*), which required a lot of changes. Lots of programs expect that
+on x86_64, sizeof(void*) is 8.</p>
+<p>In a recent development, hence why I came up with InvisiCaps. InvisiCaps solve the compatibility problems of
+MonoCaps. InvisiCaps are also faster, since they do not require every memory access to do a type
+check. Primitive memory accesses are much faster in InvisiCaps than in MonoCaps for that reason. Unfortunately, InvisiCaps do use more memory (whereas MonoCaps require 1 byte for each 16 bytes of
+payload, InvisiCaps may in the worst case require 8 bytes for each 8 bytes of payload, due to the
+auxiliary allocation).</p>
+<p>The document already hinted at the possibility of other capability models:.</p>
+<p>It has been revealed that perhaps the largest opportunity for an alternative capability model is InvisiCaps without GC. GC ended
+up being part of Fil-C because of MonoCaps, which strongly require GC to enable freed object words
+to transition back to the unset type. The GC allows that by proving that the memory is not
+referenced by anyone anymore, so nobody will notice the violation of monotonicity. InvisiCaps have no
+such requirement. InvisiCaps inherited GC mostly because it was already part of the Fil-C runtime at
+the time when I did the MonoCaps-to-InvisiCaps rewrite.</p>
+<p>Here's how InvisiCaps could work without GC: establish one heap that holds just the object payloads
+and their headers, and ensure that memory reuse within that heap obeys segregated storage law (i.e. memory reuse never results in the beginning of an object later becoming the middle of an object, or
+vice-versa). Then create a separate heap for the auxiliary allocations, and a third heap for the
+atomic boxes. The auxiliary allocation heap does not have to obey segregated storage law. The atomic
+box heap only needs to support one type. This arrangement of heaps is enough to support memory-safe
+use-after-free. The difference from current InvisiCaps is that using a freed object would not be a
+panic. Instead, accessing freed memory would work, but would never lead to a pointer-integer type
+confusion.</p>
+<p id="sec-end-11128">Industry observers note that there are likely countless other capability models. This document describes 8 models (PLUTs, SideCaps,
+MonoCaps, InvisiCaps, SideCaps without the sidecar, MonoCaps with subobject capabilities, InvisiCaps
+with subobject capabilities, and InvisiCaps without GC). If I was able to think of this many
+capability models since November 2023, I'm sure others can think of even more variants. And maybe one
+of those variants achieves lower overhead than InvisiCaps! Maybe there's a way to achieve parity with
+Yolo-C while maintaining fanatical compatibility and comprehensive memory safety!</p>
+<div style="margin:16px 0;padding:12px 16px;background:rgba(37,99,235,0.05);border-left:3px solid #2563eb;border-radius:6px;font-size:14px;"><strong>📌 Read also:</strong><ul style="margin:6px 0 0 0;padding-left:18px;"><li><a href="i-benchmarked-an-8-gb-rtx-3060-ti-with-coding-agents-where-local--8029.html" style="color:var(--primary,#2563eb);font-weight:600;text-decoration:none;">I Benchmarked an 8 GB RTX 3060 Ti With Coding Agents: Where Local Models Cut 97% of Tokens (and Where They Fail)</a></li><li><a href="tech-report-enthusiast-mods-310-auction-junk-rtx-2080-ti-to-have--7972.html" style="color:var(--primary,#2563eb);font-weight:600;text-decoration:none;">Tech Report: Enthusiast mods $310 auction-junk RTX 2080 Ti to have more VRAM than an RTX 5080 and as many CUDA cores as an RTX 5060 Ti — 22GB GPU still games like an RTX 5060, outguns RTX 5080 memory for larger AI models</a></li></ul></div>
+<p style="margin-top: 25px;">
+<a href="https://fil-c.org/legacy_capability_models" rel="nofollow noopener" style="color: #0d6efd; text-decoration: none; font-weight: bold;" target="_blank">
+                        → Read original article
+                    </a>
+</p>
+</div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+
+        
+    <nav aria-label="Article navigation" style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;margin-top:22px;padding:14px;background:var(--bg-color,#f8fafc);border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;">
+        <div><a href="murder-of-9-year-old-roma-girl-shocks-hungary-9749.html" style="color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">&larr; Newer: #9749. Murder of 9-year-old Roma girl shocks Hungary</a></div>
+        <div><a href="historical-submarine-engine-and-circus-tank-hidden-beneath-sydney-10930.html" style="color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">Older: #10930. Historical submarine engine and circus tank hidden bene &rarr;</a></div>
+    </nav>
+    
+        
+    <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
+        <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
+        
+        <a href="best-corvette-models-for-2027-ranked-from-sweet-spot-to-absolute--10811.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #10811. Best Corvette Models For 2027 Ranked: From Sweet Spot To Absolute Excess
+        </a>
+        
+        <a href="google-notes-hacker-stole-code-of-2-gemini-ai-models-in-data-brea-10156.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #10156. Google notes hacker stole code of 2 Gemini AI models in data breach
+        </a>
+        
+        <a href="breaking-donated-ultrasound-a-family-legacy-in-action-for-adelaid-10063.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #10063. Breaking: Donated ultrasound a family legacy in action for Adelaide wildlife
+        </a>
+        
+        <a href="latest-update-microsoft-president-says-ai-models-converse-using-l-8981.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #8981. Latest Update: Microsoft president says AI models converse using "language" humans don't understand
+        </a>
+        
+    </div>
+    
+        
+    <div style="margin-top:22px;padding:14px 16px;border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;">
+        <div style="font-weight:700;margin-bottom:8px;color:var(--text-main,#1e293b);">⚡ Freshly Published Articles</div>
+        <ul style="margin:0;padding-left:18px;"><li style="margin-bottom:5px;"><a href="celebration-and-fear-collide-on-cubas-revolutionary-anniversary-11223.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #11223. Celebration and fear collide on Cuba’s revolutionary anniversary</a></li><li style="margin-bottom:5px;"><a href="is-costco-a-buy-below-1100-11066.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #11066. Is Costco a Buy Below $1,100?</a></li><li style="margin-bottom:5px;"><a href="invesco-qqqs-unluckiest-buyers-waited-almost-15-years-to-break-ev-11064.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #11064. Invesco QQQ&#x27;s Unluckiest Buyers Waited Almost 15 Years to Break Even. Here&#x27;s What $100 a Month Starting the Same Day Is Worth Now.</a></li><li style="margin-bottom:5px;"><a href="leeds-united-boss-daniel-farke-delivers-dominic-calvert-lewin-ass-10903.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #10903. Leeds United boss Daniel Farke delivers Dominic Calvert-Lewin assessment after exploits against Everton</a></li><li style="margin-bottom:5px;"><a href="lakers-legend-fuels-scary-rumors-amid-350m-contract-uncertainty-10571.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #10571. Lakers legend fuels ‘scary’ rumors amid $350M contract uncertainty</a></li><li style="margin-bottom:5px;"><a href="the-10-greatest-middle-earth-villains-that-arent-sauron-10822.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #10822. The 10 Greatest Middle-earth Villains That Aren&#x27;t Sauron</a></li><li style="margin-bottom:5px;"><a href="tech-report-mamdani-made-a-vow-to-jewish-new-yorkers-now-we-know--10584.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #10584. Tech Report: Mamdani made a vow to Jewish New Yorkers — now we know it was empty</a></li><li style="margin-bottom:5px;"><a href="kendra-scott-makes-major-life-change-after-sudden-end-to-zac-brow-10586.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #10586. Kendra Scott makes major life change after sudden end to Zac Brown marriage</a></li><li style="margin-bottom:5px;"><a href="california-man-buried-in-mudslide-that-destroyed-his-home-is-pict-10589.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #10589. California man buried in mudslide that destroyed his home is pictured — as his heroic acts are revealed</a></li><li style="margin-bottom:5px;"><a href="tech-report-lions-dan-campbell-gets-honest-about-facing-bears-qb--10606.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #10606. Tech Report: Lions’ Dan Campbell Gets Honest About Facing Bears QB Caleb Williams</a></li><li style="margin-bottom:5px;"><a href="harry-potter-season-1-review-removed-from-rotten-tomatoes-after-m-10823.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #10823. Harry Potter Season 1 Review Removed From Rotten Tomatoes After Major Critic Controversy</a></li><li style="margin-bottom:5px;"><a href="lizzo-reveals-major-relationship-change-in-year-end-confession-10975.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #10975. Lizzo reveals major relationship change in year-end confession</a></li></ul>
+    </div>
+    
+        <footer style="margin-top:28px; padding-top:16px; border-top:1px solid var(--border); font-size:13px; color:var(--text-muted); display:flex; flex-wrap:wrap; gap:14px; justify-content:space-between;">
+            <span>&copy; Global News Desk</span>
+            <span style="display:flex; gap:14px; flex-wrap:wrap;">
+                <a href="../index.html" style="color:var(--primary); text-decoration:none;">Home</a>
+                <a href="../about.html" style="color:var(--primary); text-decoration:none;">About</a>
+                <a href="../editorial-policy.html" style="color:var(--primary); text-decoration:none;">Editorial Policy</a>
+                <a href="../sitemap.html" style="color:var(--primary); text-decoration:none;">Sitemap</a>
+                <a href="../feed.xml" style="color:var(--primary); text-decoration:none;">RSS</a>
+            </span>
+        </footer>
+    </div>
+    <script>
+        (function() {
+            const saved = localStorage.getItem('themeMode');
+            if (saved === 'dark' || saved === 'oled' || (!saved && new Date().getHours() >= 18)) {
+                document.body.classList.add('dark-mode');
+            }
+            const btn = document.querySelector('.top-nav .ctrl-btn');
+            if (btn) {
+                btn.onclick = function() {
+                    document.body.classList.toggle('dark-mode');
+                    localStorage.setItem('themeMode', document.body.classList.contains('dark-mode') ? 'dark' : 'light');
+                };
+            }
+        })();
+    </script>
+</body>
+</html>

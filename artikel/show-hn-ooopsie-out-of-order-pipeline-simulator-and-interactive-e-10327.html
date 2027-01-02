@@ -1,0 +1,663 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="content-language" content="en">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Show HN: OoOpsie – Out-of-order pipeline simulator and interactive explorer</title>
+    <meta name="description" content="It’s a whole simulator, so it’s about two megabytes. It needs JavaScript, too, and that’s turned off here. According to recent reports, modern processors d">
+    <meta name="keywords" content="show, ooopsie, order, pipeline, simulator, interactive">
+    <link rel="canonical" href="https://slametalbarkah.github.io/functionblogspot/artikel/show-hn-ooopsie-out-of-order-pipeline-simulator-and-interactive-e-10327.html">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:title" content="Show HN: OoOpsie – Out-of-order pipeline simulator and interactive explorer">
+    <meta property="og:description" content="It’s a whole simulator, so it’s about two megabytes. It needs JavaScript, too, and that’s turned off here. According to recent reports, modern processors d">
+    <meta property="og:image" content="https://ooopsie.dev/preview.png">
+    <meta property="og:url" content="https://slametalbarkah.github.io/functionblogspot/artikel/show-hn-ooopsie-out-of-order-pipeline-simulator-and-interactive-e-10327.html">
+    <meta property="og:type" content="article">
+    <meta property="og:updated_time" content="2027-01-02T06:11:59+07:00">
+    <meta name="pubdate" content="2027-01-01T20:29:19+07:00">
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "Show HN: OoOpsie – Out-of-order pipeline simulator and interactive explorer", "image": ["https://ooopsie.dev/preview.png"], "datePublished": "2027-01-01T20:29:19+07:00", "dateModified": "2027-01-02T06:11:59+07:00", "inLanguage": "en", "author": {"@type": "Person", "name": "Global News Desk Editor"}, "publisher": {"@type": "NewsMediaOrganization", "name": "Global News Desk", "logo": {"@type": "ImageObject", "url": "https://slametalbarkah.github.io/functionblogspot/favicon.ico"}}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://slametalbarkah.github.io/functionblogspot/artikel/show-hn-ooopsie-out-of-order-pipeline-simulator-and-interactive-e-10327.html"}}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://slametalbarkah.github.io/functionblogspot/"}, {"@type": "ListItem", "position": 2, "name": "General", "item": "https://slametalbarkah.github.io/functionblogspot/category-general.html"}, {"@type": "ListItem", "position": 3, "name": "Show HN: OoOpsie – Out-of-order pipeline simulator and interactive explorer", "item": "https://slametalbarkah.github.io/functionblogspot/artikel/show-hn-ooopsie-out-of-order-pipeline-simulator-and-interactive-e-10327.html"}]}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is the main update regarding Show HN: OoOpsie – Out-of-order pipeline simulator and interactive explorer?", "acceptedAnswer": {"@type": "Answer", "text": "According to recent reports, modern processors don’t run your program one instruction at a time, in order. They work on lots at\n        once, start whichever is ready first, and when they get to an “if” they guess which way it’ll go and\n        carry on regardless. OoOpsie lets you step through all "}}, {"@type": "Question", "name": "What are the key details about Show HN: OoOpsie – Out-of-order pipeline simulator and interactive explorer?", "acceptedAnswer": {"@type": "Answer", "text": "Sources indicate that only here for one part of it, such as caches or branch prediction? Learn about one thing at a time."}}]}</script>
+    <meta property="article:section" content="General">
+    <meta property="article:published_time" content="2027-01-01T20:29:19+07:00">
+    <meta property="article:modified_time" content="2027-01-02T06:11:59+07:00">
+    <style>
+        :root {
+            --primary: #2563eb;
+            --bg-color: #f8fafc;
+            --card-bg: #ffffff;
+            --text-main: #1e293b;
+            --text-muted: #64748b;
+            --border: #e2e8f0;
+            --badge-bg: #eff6ff;
+            --badge-text: #1d4ed8;
+        }
+        body.dark-mode {
+            --bg-color: #0f172a;
+            --card-bg: #1e293b;
+            --text-main: #f1f5f9;
+            --text-muted: #94a3b8;
+            --border: #334155;
+            --badge-bg: #1e3a8a;
+            --badge-text: #93c5fd;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            margin: 0;
+            padding: 20px;
+            line-height: 1.8;
+        }
+        .article-wrapper {
+            max-width: 840px;
+            margin: 0 auto;
+            background: var(--card-bg);
+            padding: 32px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+        }
+        .top-nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding-bottom: 16px;
+            margin-bottom: 20px;
+            border-bottom: 1px solid var(--border);
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+        .back-link {
+            text-decoration: none;
+            color: var(--primary);
+            font-weight: 700;
+            font-size: 14px;
+        }
+        .cat-badge {
+            background: var(--badge-bg);
+            color: var(--badge-text);
+            font-size: 12px;
+            font-weight: 700;
+            padding: 4px 10px;
+            border-radius: 6px;
+            text-decoration: none;
+        }
+        h1 {
+            font-size: 28px;
+            line-height: 1.35;
+            margin: 10px 0 14px 0;
+        }
+        .meta-line {
+            font-size: 13px;
+            color: var(--text-muted);
+            margin-bottom: 20px;
+        }
+        .ctrl-btn {
+            background: var(--bg-color);
+            color: var(--text-main);
+            border: 1px solid var(--border);
+            padding: 6px 12px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 12px;
+            font-weight: 600;
+        }
+        @media (max-width: 600px) {
+            body { padding: 0; }
+            .article-wrapper { border-radius: 0; padding: 20px; }
+            h1 { font-size: 22px; }
+        }
+    </style>
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+    <link rel="dns-prefetch" href="https://cdnjs.cloudflare.com">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <meta http-equiv="X-Content-Type-Options" content="nosniff">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Show HN: OoOpsie – Out-of-order pipeline simulator and interactive explorer">
+    <meta name="twitter:description" content="It’s a whole simulator, so it’s about two megabytes. It needs JavaScript, too, and that’s turned off here. According to recent reports, modern processors d">
+    <meta name="twitter:image" content="https://ooopsie.dev/preview.png">
+</head>
+<body>
+    <div class="article-wrapper">
+        <div class="top-nav">
+            <a href="../index.html" class="back-link">&larr; Back to Portal Home</a>
+            <div style="display:flex; gap:8px; align-items:center; flex-wrap:wrap;">
+                <a href="../category-general.html" class="cat-badge">General</a>
+                <span class="cat-badge" style="background:#fef3c7; color:#d97706;">⚖️ Neutral</span>
+                <button class="ctrl-btn" onclick="document.body.classList.toggle('dark-mode')">🌙 Dark Mode</button>
+            </div>
+        </div>
+        <h1>Show HN: OoOpsie – Out-of-order pipeline simulator and interactive explorer</h1>
+        <div class="meta-line">🌐 Source: <strong>Ooopsie</strong> &bull; 📅 <time datetime="2027-01-01T20:29:19+07:00">01 Jan 2027, 20:29 (11 hours ago)</time> &bull; ⏱️ 31 min read (6239 words, 📚 Deep Dive, 🟡 Moderate)</div>
+        <div style="display:flex; gap:8px; flex-wrap:wrap; margin-bottom:18px;">
+            <a href="https://api.whatsapp.com/send?text=Show HN: OoOpsie – Out-of-order pipeline simulator and interactive explorer%20https://slametalbarkah.github.io/functionblogspot/artikel/show-hn-ooopsie-out-of-order-pipeline-simulator-and-interactive-e-10327.html" target="_blank" rel="noopener" style="background:#25d366; color:#fff; padding:6px 12px; border-radius:6px; font-size:12px; font-weight:700; text-decoration:none;">💬 WhatsApp</a>
+            <a href="https://twitter.com/intent/tweet?text=Show HN: OoOpsie – Out-of-order pipeline simulator and interactive explorer&url=https://slametalbarkah.github.io/functionblogspot/artikel/show-hn-ooopsie-out-of-order-pipeline-simulator-and-interactive-e-10327.html" target="_blank" rel="noopener" style="background:#0f172a; color:#fff; padding:6px 12px; border-radius:6px; font-size:12px; font-weight:700; text-decoration:none;">✖ Share on X</a>
+            <button class="ctrl-btn" onclick="navigator.clipboard.writeText(window.location.href).then(() => { this.innerText='✅ Copied!'; setTimeout(() => this.innerText='🔗 Copy Link', 1800); })">🔗 Copy Link</button>
+        </div>
+        
+        <div class="tldr-box" style="background: rgba(37, 99, 235, 0.08); border-left: 4px solid #2563eb; padding: 14px 18px; border-radius: 8px; margin: 18px 0;">
+            <div style="font-weight: 700; margin-bottom: 8px; color: #2563eb; font-size: 14px;">💡 Key Takeaways</div>
+            <ul style="margin: 0; padding-left: 18px; font-size: 14px; line-height: 1.6;"><li style='margin-bottom:6px;'>It’s a whole simulator, so it’s about two megabytes.</li><li style='margin-bottom:6px;'>It needs JavaScript, too, and that’s turned off here.</li><li style='margin-bottom:6px;'>According to recent reports, modern processors don’t run your program one instruction at a time, in order.</li></ul>
+        </div>
+        
+        
+        <div style="display:flex; flex-wrap:wrap; align-items:center; gap:8px; margin:12px 0 18px 0; padding:10px 14px; border:1px solid var(--border, #e2e8f0); border-radius:8px; font-size:13px;">
+            <strong style="color:var(--text-muted, #64748b);">📑 Quick Jump:</strong>
+            <a href="#sec-start-10327"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">1. Overview</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-mid-10327"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">2. Key Details</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-end-10327"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">3. Closing Notes</a>
+        </div>
+        
+<div style="text-align:center; margin-bottom:20px;"><img decoding="async" alt="Show HN: OoOpsie – Out-of-order pipeline simulator and interactive explorer" loading="lazy" src="https://ooopsie.dev/preview.png" style="max-width:100%; height:auto; border-radius:8px;"/></div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+<div class="article-body" style="line-height: 1.8;">
+<p id="sec-start-10327">It’s a whole simulator, so it’s about two megabytes.</p>
+<p>It needs JavaScript, too, and that’s turned off here.</p>
+<p>According to recent reports, modern processors don’t run your program one instruction at a time, in order. They work on lots at
+        once, start whichever is ready first, and when they get to an “if” they guess which way it’ll go and
+        carry on regardless. OoOpsie lets you step through all that one tick of the clock at a time: what’s
+        waiting, what’s jumped the queue, and what gets thrown away when a guess was wrong.</p>
+<p>Sources indicate that only here for one part of it, such as caches or branch prediction? Learn about one thing at a time.</p>
+<p>Heard of Spectre and
+        Meltdown? They’re here too: pick
+        one, and watch a secret leak out of work the processor threw away.</p>
+<p>Sources indicate that grew up with a BBC Micro, a
+        ZX Spectrum, an
+        Atari ST or an Amiga, an
+        Archimedes, an
+        early PC, a
+        PlayStation, a
+        PlayStation 2 or a
+        Dreamcast? See how their processors
+        got by without most of this.</p>
+<p>If you know all this already, pick a real core at the top, give it a program of your own with
+        “Write…”, and ask “what if?” about any load or branch.</p>
+<p>According to recent reports, you’ve followed a link to one particular moment in a run. To go straight there, choose “I’ll poke
+        around”.</p>
+<p>A program is a long list of tiny steps, called instructions: get this number, add it to
+            that one, go back to the top. Your processor (or CPU) works through them to the tick of a clock. Each tick is called a cycle, and on a modern CPU there are billions of them every second.</p>
+<p>This is a little program that adds up 32 numbers. The obvious way to run it is one instruction at
+            a time, finishing each before starting the next, and for a long time that’s just what processors
+            did. So why don’t they now?</p>
+<p>Adding two numbers takes one cycle, but getting a number from memory can take hundreds. That’s
+            hard to picture, so let’s pretend that a cycle lasts a whole second. Now an addition takes a
+            second, and a trip to memory takes four minutes or more. (Matt has
+            a Computerphile video
+            all about this idea.).</p>
+<p>Sources indicate that that’s why processors keep copies of whatever they’ve used lately in a small, quick memory of
+            their own, called a cache. It’s only a few “seconds” away, which is a substantial win. But the
+            first time you want something, it usually isn’t in there. If you only do one thing at a time,
+            that’s four minutes of twiddling your thumbs.</p>
+<p>On a real CPU, it takes about a nanosecond to get something from the cache, and more like a
+            hundred to get it from memory.</p>
+<p>You don’t stand and watch the kettle boil: you get the cups out, put the tea bags in, find the
+            sugar and milk, and so on. The processor does much the same. While the first number’s on its way,
+            it looks further down the list for anything that it could be doing already.</p>
+<p>According to recent reports, moving along to the second number doesn’t need the first one, so it does that now. It counts one
+            fewer left to do, and it even sends off for the second number. Only the adding has to wait,
+            because there’s nothing to add yet.</p>
+<p>This is called running out of order. A big modern processor can have hundreds of
+            instructions on the go at once.</p>
+<p>Hang on a mo, though. How did it know that there’d be a second number? At the end of each round,
+            our program asks if there are any left. If there are, it goes back to the top, and if not, it’s
+            finished. A place where a program can go either way is called a branch.</p>
+<p>The answer isn’t ready straight away. Instructions go through the processor as if on a production
+            line, so it’s often fifteen or twenty cycles before a branch gets its answer, and far longer if
+            that depends on something in memory. Programs are full of branches, so stopping at every one would
+            waste a lot of time.</p>
+<p>So it doesn’t stop. It guesses which way the branch will go, and carries on as if it knew. That’s
+            branch prediction.</p>
+<p>Sources indicate that prediction isn’t just tossing a coin. The processor remembers what each branch did the last few
+            times, and expects more of the same. (Much like “same as today” is a decent guess for tomorrow’s
+            weather.) Our loop goes round, and round again, so it soon gets the hang of that.</p>
+<p>In a recent development, when the real answer turns up and the guess was right, there’s nothing to put right, and no time’s
+            been lost. It’s as if the processor had known all along.</p>
+<p>After the last number in the array, our loop’s finally done. But it’s gone round every time so
+            far, so the processor expects it to go round again, and it’s already busy with a 33rd number that
+            doesn’t exist! (It still fetches this 33rd number, and… well, we’ll get to that.).</p>
+<p>Recent findings suggest that then the correct answer to the branch arrives: this time it isn’t taken, which means that
+            it doesn’t jump back to the top. Everything after the branch gets thrown away, and the processor
+            goes back and takes the other way. It can do that because nothing’s final until everything before
+            it is finished, so the total never includes a number that wasn’t there. All that’s lost is some
+            time, and it would’ve spent that waiting anyway.</p>
+<p>Industry observers note that so your program never knows that any of this went on. (Well, almost never. Throwing the work away
+            doesn’t take that 33rd number back out of the cache, and that’s the sort of trace that an attack
+            called Spectre looks for. But let’s not get ahead of ourselves.).</p>
+<p>That’s the substantial idea: don’t wait if there’s something else to do, and if you don’t know what comes
+            next, guess.</p>
+<p>Next up is the same little program on a simulated processor, which you can step through one cycle
+            at a time. There’s a lot going on in there, and you don’t have to follow it all! Look out for
+            three things:.</p>
+<p>Or, for just one part of it,
+            learn about one thing at a time.</p>
+<p>Pick a subject, and start at the top. Each stop is a small program that shows you around, and the end
+        of one leads to the next.</p>
+<p>Type in a program and watch it run. Your code goes to
+        Compiler Explorer, which compiles it
+        for us. There’s no C library, so no printf, and short programs are easiest to follow. It’s compiled for x86-64, so it needs a core that runs that.</p>
+<p>Assembly starts right at your first instruction, or at main if it has one. Comments start
+        with a #. You can give it machine code too, and that never leaves this page.</p>
+<p>Already built one? Open a file with a
+        static Linux program in it, or a trace.</p>
+<p>The Out-of-Order Pipeline Simulator and Interactive
+          Explorer shows what a modern processor gets up to while it runs a program: juggling several
+          instructions at once, running them out of order, and guessing which way each branch will go. There
+          are older ones to compare them with. It’s a teaching tool, and it’s very much unfinished.</p>
+<p>OoOpsie was written by Claude, Anthropic’s AI: the code and nearly all the words. I’m
+          Matt Godbolt, and I’m its executive
+          producer: I decided what it should be, argued about how it should work, and ran tests on my own
+          machines to see if it matched. I take responsibility for all of it. If you find something wrong,
+          tell me at bugs@ooopsie.dev and I’ll get it fixed.</p>
+<p>Recent findings suggest that that goes for anything that makes no sense, too. The “Share” button copies a link to exactly what
+          you’re looking at, which helps a lot.</p>
+<p>Show me around
+Learn about one thing at a time
+Show the welcome again.</p>
+<p>We’re only here because of the people who worked out what goes on inside these chips. Here’s who they are.</p>
+<p>Industry observers note that ooOpsie’s own code is under the BSD 2-clause licence. Here’s
+          what that says, along with the licences
+          of everything else that’s built in.</p>
+<p>The chips, consoles and computers here belong to the companies that made them, and so do their
+          names. We’ve nothing to do with any of them, and they haven’t approved any of this.</p>
+<p>The programs are real machine code. Every instruction is simulated, so the answers are right, but
+          the timing is only as good as what we know about each core:.</p>
+<p>According to recent reports, you can’t buy one of these. Its widths, queue sizes and latencies were picked to be easy to
+              watch, not to match anything real.</p>
+<p>According to recent reports, this never existed! Nobody has made a 6502 that runs things out of order, as far as we know. The
+              instructions are a real 6502’s, and what they work out is checked against our simulator of that
+              one. All of the rest is invented: every size, every latency, and how far away memory is. So the
+              number of cycles is only true of this imaginary one.</p>
+<p>Sources indicate that its best trick is real, though. It renames zero page as well as its registers, but only a few
+              bytes at a time. When a byte is loaded or stored, a small table remembers which physical
+              register holds it. If the program loads that byte again soon, the renamer just points at that
+              register, and there’s no need to go to memory. That’s called memory renaming, and Gary Tyson and
+              Todd Austin wrote about it in the 1990s. Agner Fog found that AMD’s Zen 2 does something of the
+              sort. (Our Zen 2 does it in a simpler way: the load still runs, but it needn’t wait for the
+              store.).</p>
+<p>Sources indicate that A few things are missing. It can’t run BRK, RTI or the instructions
+              that aren’t in the manual, and there are no interrupts.</p>
+<p>In a recent development, this one’s approximate, as we haven’t got one to measure. How its instructions are split up,
+              their ports and latencies come from Agner Fog’s tables, which cover the Pentium II and III too. Its sizes are from Agner’s guide and Intel’s own papers. We’ve checked that ours takes as long
+              as it should on the examples in the guide, but not on anything bigger.</p>
+<p>In a recent development, we’ve left out floating point, and a few quirks of its decoders. Writing to part of a register
+              takes ours a little too long as well. Some of what we say about its caches is our estimate. So
+              please don’t tune your code by its cycle counts.</p>
+<p>This one’s approximate, as we haven’t got one to measure. It’s the version in the first Xbox, at
+              733 MHz, with half of the second cache that a PC’s had. How its instructions are split up, their
+              ports and latencies come from Agner Fog’s tables, and those for SSE were timed on a Pentium III. The rest of the core is our Pentium Pro’s, as Agner’s guide treats the two as one. We’ve checked
+              that short loops take as long as the tables say, but not anything bigger.</p>
+<p>We’ve left out MMX and the older kind of floating point, x87. How far away its memory and its
+              second cache are is our estimate, as we couldn’t find either for an Xbox. So please don’t tune
+              your code by its cycle counts, even if you have a time machine and a game to ship.</p>
+<p>In a recent development, this one’s approximate, as we haven’t got one to measure. It’s the second version, Northwood,
+              from 2002. How its instructions are split up, their ports and latencies come from Agner Fog’s
+              tables, and its sizes are from Agner’s guide and papers by Intel and others. Ours takes about as
+              long as it should on nearly all the examples in the guide, but we haven’t tried anything bigger.</p>
+<p>Sources indicate that we know the least about its replays, when something starts before its data is there and goes
+              round again. That they happen is well known, but how long a round takes, and what gets to go
+              first, are our estimates. We’ve left out floating point, SSE2 and hyper-threading. So please
+              don’t tune your code by its cycle counts.</p>
+<p>We timed nearly every kind of instruction it runs on a real Penryn, to find its micro-ops, ports
+              and latencies. We timed a few dozen small loops there as well, and most of the ones we tried
+              here agree.</p>
+<p>According to recent reports, its sizes come from Intel’s manual and Agner Fog, and from our own estimates where we couldn’t
+              find any. We haven’t compared whole programs, so please don’t tune your code by its cycle
+              counts, or by its caches.</p>
+<p>Industry observers note that we timed nearly every kind of instruction it runs on a real Arrandale, to find its micro-ops,
+              ports and latencies. We timed a few dozen small loops there as well, and most of the ones we
+              tried here agree.</p>
+<p>It has been revealed that its sizes come from Intel’s manual and Agner Fog, and from our own estimates where we couldn’t
+              find any. We haven’t compared whole programs, so please don’t tune your code by its cycle
+              counts, or by its caches.</p>
+<p>According to recent reports, we timed nearly every kind of instruction it runs on two real Skylakes, to find its micro-ops,
+              ports and latencies. Its sizes come from published measurements where we could find them, and
+              our own estimates where we couldn’t.</p>
+<p>Industry observers note that then we compared ours with
+              BHive’s
+              measurements of another real Skylake, on 5,000 short blocks of code, and nearly nine in ten came
+              within 10%. (That’s with the micro-op cache off, and all the data in the L1.) We haven’t
+              compared whole programs, so please don’t tune your code by its cycle counts, or by its caches.</p>
+<p>In a recent development, we rented a server with one, and timed nearly every kind of instruction it runs, to find its
+              latencies and how many macro-ops there are. (That’s AMD’s name for a micro-op that can do more
+              than one thing, like loading a number, adding to it and storing it again.) The chip counts what
+              its vector ports do, but not the ones for integers and memory, so those are our reconstruction. The server was a virtual machine, and its counters went wrong when several ports were busy, so
+              there we went by the time things took.</p>
+<p>According to recent reports, the core is the same as a desktop Ryzen 3000’s, and so are the caches, but the memory you see
+              here is as slow as our server’s was. The PlayStation 5 and the Xbox Series X have Zen 2 cores
+              too, but we haven’t measured either, and they’re not quite like this:
+              the PlayStation’s
+              can do less floating-point work at once, and
+              the Xbox’s
+              have a quarter of the L3 cache.</p>
+<p>Its sizes come from published measurements and descriptions, and most of them agree with what we
+              timed. Where we couldn’t find any, they’re our own estimates. We’ve only compared a few dozen
+              small loops, so please don’t tune your code by its cycle counts, or by its caches.</p>
+<p>We rented a server with one, and timed nearly every kind of instruction it runs, to find its
+              latencies and how many macro-ops there are. (That’s AMD’s name for a micro-op that can do more
+              than one thing, like loading a number, adding to it and storing it again.) The chip counts what
+              its vector ports do, but not the ones for integers and memory, so those are our reconstruction.</p>
+<p>In a recent development, the core is the same as a desktop Ryzen 5000’s, and so are the caches, but the memory you see
+              here is as slow as our server’s was. Its sizes come from AMD and from published measurements,
+              and nearly all of them agree with what we timed. Where we couldn’t find any, they’re our own
+              estimates. We’ve only compared a few dozen small loops, so please don’t tune your code by its
+              cycle counts, or by its caches.</p>
+<p id="sec-mid-10327">We timed nearly every kind of instruction it runs on a real Zen 4, a server one, to find its
+              latencies and how many macro-ops there are. (That’s AMD’s name for a micro-op that can do two
+              things, like loading a number and adding it.) The chip counts what its vector ports do, but not
+              the ones for integers and memory, so those are our reconstruction.</p>
+<p>Its sizes come from AMD and from published measurements, and from our own estimates where we
+              couldn’t find any. We’ve only compared a few dozen small loops, so please don’t tune your code
+              by its cycle counts, or by its caches.</p>
+<p>Recent findings suggest that we rented a Granite Rapids server, which Intel sells as Xeon 6, and timed nearly every kind of
+              instruction it runs, to find its micro-ops, ports and latencies. We also filled up its queues to
+              see how much they hold. Meteor Lake laptops have the same core, with other caches.</p>
+<p>It’s the next core after Golden Cove, and most of what we timed is exactly the same on both. So
+              put them side by side with “Compare with”, and look for what isn’t. If you copy a register and
+              then change the copy, Redwood Cove can make one micro-op of the two, and it can do that with
+              some loads too. Try differences to see how much that saves. Multiplying
+              floating-point numbers takes 3 cycles and not 4, it repeats longer loops straight from its queue
+              (192 micro-ops instead of 144), and it knows twice as many jumps well enough to take one in
+              every cycle. Its L1 instruction cache is twice as big, and its L2 is over half as big again. But
+              it takes longer to fetch something from the L3, as a server has a lot more of that to look
+              through.</p>
+<p>The other sizes come from Intel and from published measurements, and from our own estimates
+              where we couldn’t find any. The L3 is a lot smaller than the real one, as 160 MB would be a bit
+              much for your browser. We’ve only compared a few dozen small loops, so please don’t tune your
+              code by its cycle counts, or by its caches.</p>
+<p>We timed nearly every kind of instruction it runs on a real Zen 5, a server one, to find its
+              latencies and how many macro-ops there are. (That’s AMD’s name for a micro-op that can do more
+              than one thing, like loading a number, adding to it and storing it again.) The chip counts what
+              its vector ports do, but not the ones for integers and memory, so those are our reconstruction.</p>
+<p>In a recent development, the core is the same as a desktop Ryzen 9000’s, but the memory you see here is as slow as the
+              server’s was. Its sizes come from AMD and from published measurements, and they agree with what
+              we timed. Where we couldn’t find any, they’re our own estimates. It has a second decoder too,
+              which only works for a second thread, so you won’t see it here. We’ve only compared a few dozen
+              small loops, so please don’t tune your code by its cycle counts, or by its caches.</p>
+<p>According to recent reports, we timed nearly every kind of instruction it runs on a real one, to find its micro-ops, ports
+              and latencies. Ours was in a Sapphire Rapids, a workstation chip with the same core as Alder
+              Lake’s big ones.</p>
+<p>Industry observers note that its sizes come from Intel and from published measurements, and from our own estimates where we
+              couldn’t find any. We’ve only compared a few dozen small loops, so please don’t tune your code
+              by its cycle counts, or by its caches.</p>
+<p>We rented a server with one, and timed nearly every kind of instruction it runs, to find its
+              micro-ops, ports and latencies. Its core is the same as the laptop version’s, which is the one
+              you see here, but for a few things. The laptop version can’t skip moves between registers,
+              probably because Intel turned that off over a bug.</p>
+<p>Its sizes come from Intel and from published measurements, and from our own estimates where we
+              couldn’t find any. We’ve only compared a few dozen small loops, so please don’t tune your code
+              by its cycle counts, or by its caches.</p>
+<p>This is a RISC-V core from Berkeley, and anybody can read its source code. So that’s where its
+              sizes and latencies come from, and what each micro-op does. We’ve left some details out, though,
+              and what’s beyond its first caches is our estimate.</p>
+<p>In a recent development, A round of the CoreMark benchmark takes it between 173,000 and 184,000 cycles with the compilers
+              of the time. People who’ve run the real design in a simulator report 168,000 to 204,000, so ours
+              is about right, but that’s only one benchmark. So trust it to show you how BOOM works, but not
+              to tell you exactly how long your code would take.</p>
+<p>This is Arm’s, and Amazon rents it out as Graviton2. Its ports and latencies are the ones the
+              LLVM compiler goes by when it picks instructions for this chip. We then rented one, timed a few
+              hundred small loops on it, and put right what was off.</p>
+<p>Sources indicate that most of its sizes are from what Arm and others have published. A good deal of its branch
+              predictor is our estimate, and so are its prefetchers. Division always takes as long here, but
+              the real one is quicker with small numbers.</p>
+<p>Industry observers note that this is Arm’s, and it came between the N1 and the V2. Amazon rents it out as Graviton3. Its
+              ports and latencies are the ones the LLVM compiler goes by. We then rented one, timed some two
+              hundred kinds of small loops on it, and put right what was off. Most of its sizes are what we
+              found on it too.</p>
+<p>Arm hasn’t published as much about this one, so where we couldn’t tell, we’ve assumed that it’s
+              like the V2. A good deal of its branch predictor is our estimate, and so are its prefetchers. We’ve left some things out, too. The real one is quicker to divide small numbers, for example,
+              and is a good deal slower when there are lots of jumps right next to each other.</p>
+<p>This is Arm’s, and four years younger than the N1. Amazon rents it out as Graviton4. Its ports
+              and latencies are the ones the LLVM compiler goes by. We then rented one, timed some two hundred
+              kinds of small loops on it, and put right what was off. Most of its sizes are what we found on
+              it too, or what Arm and others have published.</p>
+<p>Sources indicate that one thing took us a while. It has six ports for additions, but in a long row of nothing else it
+              only does four or five a cycle, unless they come from the slower decoders: then it does six. We
+              think that each one’s port is decided by its place in the group it’s delivered in. That’s how it
+              works here, and it fits what we timed, but Arm hasn’t mentioned so.</p>
+<p>A good deal of its branch predictor is our estimate, and so are its prefetchers. We’ve left some
+              things out, too. The real one is quicker to divide small numbers, for example, and handles some
+              nops in pairs.</p>
+<p>Nobody’s timed one for us, so this is all from what’s been written about it. Luckily Compaq
+              wrote a lot down! Which unit does what and how long that takes, how it shares instructions out
+              between its two clusters, how it predicts branches, and nearly all of its sizes are from their
+              manuals. How far away its second cache and memory are was measured on a real AlphaServer.</p>
+<p>It has been revealed that we’ve left out how it starts things before it knows whether a load has hit, and has to start
+              them again if it hasn’t. A page walk is done by software on a real one, and how long ours takes
+              is our estimate. We haven’t compared any of it with a real one, so if you’ve still got one, do
+              get in touch!</p>
+<p>We haven’t compared this with a real one. Which unit does what, how long that takes, how significant its
+              queues are and what it does with branches are all from its manual, and we’ve checked that small
+              loops take as long as the manual says. How far away its second cache and memory are is from a
+              paper by the people who made the Origin, one of Silicon Graphics’s servers.</p>
+<p>Sources indicate that the manual claims that loads on a wrong path bring lines into the cache, and that they stay there. So Spectre works here, but that’s what our model does: we haven’t tried it on a real one, and we
+              don’t know of anybody who has. Whether Meltdown would work, nobody’s told us, so we’ve assumed
+              not.</p>
+<p>We’ve left some things out. Silicon Graphics ran it with the biggest byte of a number first, and
+              ours has the smallest first, which it can also do. Loads and stores share one queue of 16 in the
+              real one, where ours have 16 each. And its second cache has to guess which of two places a
+              line’s in, which ours never gets wrong.</p>
+<p>In a recent development, this one’s approximate. How long each instruction takes is from the manual of Microsoft’s
+              assembler, and what holds things up is from Intel’s advice to programmers of the time. It’s got
+              one cache for code and data, and no branch predictor, like the real one.</p>
+<p>Recent findings suggest that how long floating point takes depends on the numbers, so ours always takes the average from
+              Intel’s manual. How long memory, the second cache and writes take are our estimates. We’ve left
+              out sines, logarithms and the like, and the cycle that it loses if you write part of a register
+              and then use all of it. Nobody’s compared it with a real one yet.</p>
+<p>This one’s approximate. Which instructions can go in pairs, how long they take and how it
+              guesses branches all come from Agner Fog’s manuals, and we’ve checked that ours does what the
+              examples in there say.</p>
+<p>How long memory and the second cache take, and what happens to writes that aren’t in the cache,
+              are our estimates. It does floating point, and those timings are Agner’s too, but we’ve left out
+              sines, logarithms and the like, and a few quirks of the branch predictor. Matt hopes to get hold
+              of a real one to compare it with. Until then, please don’t tune your code by its cycle counts. (Is anyone still tuning code for a Pentium?).</p>
+<p>This is one of the Saturn’s two processors. Hitachi’s manual states what goes on in every stage of
+              the pipeline, and ours goes by that. LysergicWarp has timed short stretches of code on a real
+              Saturn. Of the 23 that we’ve tried here, ours takes as long as theirs for 22, give or take a
+              quarter of a cycle. The other’s a third of a cycle out.</p>
+<p>How long memory takes is worked out from cheviman’s measurements of another Saturn. We’ve left
+              out everything around the processor: the second SH-2, the unit for dividing, and the other chips
+              that want the memory too. We haven’t timed whole programs on a real one.</p>
+<p>According to recent reports, how it’s put together and how long everything takes is from IBM’s own manual, and from the
+              papers that its engineers wrote in 1967. Each time round the loop at the end of Robert
+              Tomasulo’s takes 12 cycles on ours, and 11 in the paper. Where they don’t say, such as who goes
+              first if two sums are ready at once, it’s an estimate.</p>
+<p>What the instructions do has been compared with Hercules, an emulator that people run old
+              mainframe software on. We only have the ones that programs like these need. Nobody’s compared
+              ours with a real one, and that’d be tricky: IBM only made between 10 and 20 of them, depending
+              on whom you ask, and as best we know none of them works any more.</p>
+<p>Industry observers note that how many cycles each instruction takes, and what it does with memory in each of them, is from
+              its data sheet. How long those cycles are depends on the computer. Ours has the memory of an
+              Archimedes, which takes one cycle if you want the next word and two if you want any other. It
+              can only do four words in a row like that, which is from the data sheet of its memory
+              controller.</p>
+<p>What the instructions do agrees with 292,883 published tests. Those are for a later ARM, so we
+              left out what’s different about it, which is mostly to do with R15. In a real Archimedes, the
+              screen and the sound wanted the memory as well, and the processor had to wait for them. We’ve
+              left that out, and nobody’s compared ours with a real one yet. (The first ARM that Matt
+              programmed was one of these, so we’d like to get it right.).</p>
+<p>Recent findings suggest that the first PlayStation’s processor, and this one’s approximate. How long it takes to read memory
+              was measured on a real console by Jakub Czekański, and how long it takes to multiply is from the
+              psx-spx project, which writes down everything that people have found out about the PlayStation. What the instructions do agrees with 55,000 published tests.</p>
+<p>Recent findings suggest that how long a write takes is from a note that Sony sent to programmers, which also notes that “only
+              GOD knows the exact number of cycles”. So that’s only a rough guide. How long it takes to fill
+              the instruction cache is our estimate. We’ve left out the geometry engine, which did the 3D
+              sums, and the other chips that want memory too. We haven’t timed a real one yet, so please don’t
+              tune your code by its cycle counts.</p>
+<p>Recent findings suggest that the Dreamcast’s processor. Hitachi’s manual for it is unusually good: it notes how long every
+              instruction takes, which part of the processor it needs in each cycle, and what can go beside
+              what. Ours goes by that, and all the examples in there come out as they’re drawn.</p>
+<p>According to recent reports, how long memory takes is from the Dreamcast wiki, and always the longest that it notes. A few
+              details that the manual doesn’t mention are our estimates. What the instructions do agrees with
+              97,000 published tests. We haven’t timed a real one yet, so please don’t tune your code by its
+              cycle counts.</p>
+<p>Industry observers note that the PlayStation 2’s main processor, in the chip that Sony called the Emotion Engine. Toshiba
+              made a chip with nearly the same processor and published a manual for it, so ours goes by that:
+              what can go together, how long most things take, and how it guesses. What’s different in the
+              PlayStation 2, such as smaller caches, is from PSI’s notes. Its instructions give the same
+              results that the ps2autotests project got from a real one.</p>
+<p>We couldn’t find a source that we can use for how long its floating point takes, so that’s our
+              estimate, from the stages it goes through and from what the vector units need. Memory takes
+              about 40 cycles, and that’s a rough figure too. We’ve left out VU0 as a part of this processor,
+              the translation of addresses, and all the other chips that want memory. We haven’t timed a real
+              one, so please don’t tune your code by its cycle counts.</p>
+<p>How long things take in VU0 and VU1 is from PSI’s notes on how a PlayStation 2 works. We’ve also
+              run some of the programs from the ps2autotests project, which has what a real one made of them. Ours gives the same answers, to the last bit, for whole numbers, random numbers, clipping,
+              divisions, and one short sum from a real game. For sines and the like, it’s only very close.</p>
+<p>Some of those programs look at the answer of a division a cycle too early and a cycle too late,
+              so we know that takes as long as it should. We haven’t timed whole programs on a real one,
+              though. We’ve left out how the triangles get to the graphics chip, and how the main processor
+              can use VU0 as a part of itself. And we never wrote a program that jumps right after changing
+              the number that decides it, because we don’t know exactly what a real one does then.</p>
+<p>According to recent reports, this one’s a small simulator of its own. We’ve run it through 2.56 million published tests,
+              10,000 for each opcode, and it does the right thing with memory in every cycle of them. Those
+              tests come from another simulator, and not from a real 6502.</p>
+<p>Recent findings suggest that we also ran our programs on
+              jsbeeb, Matt’s BBC Micro
+              emulator, and on
+              perfect6502,
+              which simulates every transistor of the chip. They take exactly as long on both, and perfect6502
+              does the same with memory in every cycle, from the start of the reset.</p>
+<p>Two of the programs also need a BBC Micro’s slow bus and a timer, which perfect6502 doesn’t
+              have. We only ran those on jsbeeb, and they’re the same there at every instruction. There’s no
+              more of a BBC Micro here than that.</p>
+<p>With a 6502 on show, “See this cycle in the chip’s transistors”, under the picture of its
+              memory, takes you to
+              Visual 6502, which draws
+              those transistors too. Its picture of the chip was made from photographs of a real one.</p>
+<p>This one’s a small simulator of its own. We’ve run it through 317,500 published tests, 2,500 for
+              each of 127 kinds of instruction, and it uses memory in the same cycles, and for the same
+              things, in all of them.</p>
+<p>Industry observers note that those tests come from
+              MAME, which runs the
+              chip’s own microcode, and not from a real 68000. Their authors say that they’re not sure of two
+              instructions, TAS and TRAPV. Our programs use neither. The tests don’t
+              cover what happens when it’s switched on, so two of those 40 cycles may be in the wrong place.</p>
+<p>Industry observers note that it’s just the processor. In a real Atari ST or Amiga, the graphics chips wanted the memory as
+              well, and now and then the processor had to wait for them.</p>
+<p>According to recent reports, this one’s a small simulator of its own. We’ve run it through 1.6 million published tests, 1,000
+              for each of 1,604 opcodes, undocumented ones and all. It does the right thing with its pins in
+              every cycle of them.</p>
+<p>Sources indicate that those tests come from another simulator,
+              ares, and not from a real
+              Z80. They don’t cover what happens when it’s switched on, so we’re less sure of those first five
+              cycles.</p>
+<p>Industry observers note that it’s just the processor, and nothing ever interrupts it. In a real ZX Spectrum, the screen
+              wanted some of the memory as well, and now and then the processor had to wait for it.</p>
+<p>This one’s a small simulator of its own, and the one we’re surest of. It runs the chip’s real
+              microcode: the 448 tiny steps that Intel built its instructions from. We’ve run it through 1.4
+              million tests that Daniel Balsom recorded from a real 8086, and it does the same with its pins
+              and its queue in every cycle of them.</p>
+<p>Those don’t cover what happens when it’s switched on, but that’s in the microcode as well. What
+              we’ve left out is the world around it: nothing ever interrupts it, there’s no 8087 beside it to
+              do floating point, and memory’s always ready.</p>
+<p>The first IBM PC had an 8088. That’s the same thing inside, but it has a queue of four bytes,
+              and can only fetch one at a time.</p>
+<p>According to recent reports, chip makers don’t tell us much about what’s inside. Most of what we know, we know because people
+          timed clever little loops, worked out what must be going on, and then published it for the rest of
+          us. OoOpsie wouldn’t exist without them. Thank you! If we’ve missed you, or got something of yours
+          wrong, please
+          tell us.</p>
+<p>Malcolm Rowe, Peter Bindels, Jared Wyles, Joe DiTommasso,
+          Jeremy Rifkin, Laurie Kirk and Dan Dillon had a go before it was ready, and
+          told us what was broken, missing or just baffling. It’s a lot better for it. Thank you!</p>
+<p>Sources indicate that we’d like to know whether anybody’s here, and which bits are worth improving. So we count:.</p>
+<p id="sec-end-10327">It has been revealed that goatCounter
+          does the adding up. It keeps totals (so many people on Firefox, so many in Canada) rather than IP
+          addresses.</p>
+<div style="margin:16px 0;padding:12px 16px;background:rgba(37,99,235,0.05);border-left:3px solid #2563eb;border-radius:6px;font-size:14px;"><strong>📌 Read also:</strong><ul style="margin:6px 0 0 0;padding-left:18px;"><li><a href="pacific-link-pipeline-ramps-up-hiring-ahead-of-final-approval-6132.html" style="color:var(--primary,#2563eb);font-weight:600;text-decoration:none;">Pacific Link pipeline ramps up hiring ahead of final approval</a></li><li><a href="europes-hydrogen-pipeline-aims-need-a-customer-check-10780.html" style="color:var(--primary,#2563eb);font-weight:600;text-decoration:none;">Europe’s Hydrogen Pipeline Aims Need a Customer Check</a></li></ul></div>
+<p style="margin-top: 25px;">
+<a href="https://ooopsie.dev/" rel="nofollow noopener" style="color: #0d6efd; text-decoration: none; font-weight: bold;" target="_blank">
+                        → Read original article
+                    </a>
+</p>
+</div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+
+        
+    <nav aria-label="Article navigation" style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;margin-top:22px;padding:14px;background:var(--bg-color,#f8fafc);border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;">
+        <div><a href="latest-update-singapores-bus-network-was-built-for-a-different-er-7897.html" style="color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">&larr; Newer: #7897. Latest Update: Singapore&#x27;s bus network was built for a </a></div>
+        <div><a href="nfl-week-17-expert-picks-best-bets-odds-will-commanders-upset-jag-8073.html" style="color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">Older: #8073. NFL Week 17 expert picks, best bets, odds: Will Command &rarr;</a></div>
+    </nav>
+    
+        
+    <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
+        <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
+        
+        <a href="show-hn-smartqueue-a-personal-gpu-job-scheduler-for-your-mac-in-r-11172.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #11172. Show HN: SmartQueue – a personal GPU job scheduler for your Mac, in Rust
+        </a>
+        
+        <a href="show-hn-rowfox-catch-wrong-rows-in-csv-exports-even-when-totals-m-11170.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #11170. Show HN: Rowfox – Catch wrong rows in CSV exports even when totals match
+        </a>
+        
+        <a href="show-hn-reverse-engineering-bet365s-bytecode-vm-and-integrity-hea-11167.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #11167. Show HN: Reverse engineering bet365's bytecode VM and integrity header in Rust
+        </a>
+        
+        <a href="show-hn-a-calm-accessible-writing-workspace-with-context-aware-ai-11164.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #11164. Show HN: A calm, accessible writing workspace with context-aware AI
+        </a>
+        
+    </div>
+    
+        
+    <div style="margin-top:22px;padding:14px 16px;border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;">
+        <div style="font-weight:700;margin-bottom:8px;color:var(--text-main,#1e293b);">⚡ Freshly Published Articles</div>
+        <ul style="margin:0;padding-left:18px;"><li style="margin-bottom:5px;"><a href="celebration-and-fear-collide-on-cubas-revolutionary-anniversary-11223.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #11223. Celebration and fear collide on Cuba’s revolutionary anniversary</a></li><li style="margin-bottom:5px;"><a href="is-costco-a-buy-below-1100-11066.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #11066. Is Costco a Buy Below $1,100?</a></li><li style="margin-bottom:5px;"><a href="invesco-qqqs-unluckiest-buyers-waited-almost-15-years-to-break-ev-11064.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #11064. Invesco QQQ&#x27;s Unluckiest Buyers Waited Almost 15 Years to Break Even. Here&#x27;s What $100 a Month Starting the Same Day Is Worth Now.</a></li><li style="margin-bottom:5px;"><a href="leeds-united-boss-daniel-farke-delivers-dominic-calvert-lewin-ass-10903.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #10903. Leeds United boss Daniel Farke delivers Dominic Calvert-Lewin assessment after exploits against Everton</a></li><li style="margin-bottom:5px;"><a href="lakers-legend-fuels-scary-rumors-amid-350m-contract-uncertainty-10571.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #10571. Lakers legend fuels ‘scary’ rumors amid $350M contract uncertainty</a></li><li style="margin-bottom:5px;"><a href="the-10-greatest-middle-earth-villains-that-arent-sauron-10822.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #10822. The 10 Greatest Middle-earth Villains That Aren&#x27;t Sauron</a></li><li style="margin-bottom:5px;"><a href="tech-report-mamdani-made-a-vow-to-jewish-new-yorkers-now-we-know--10584.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #10584. Tech Report: Mamdani made a vow to Jewish New Yorkers — now we know it was empty</a></li><li style="margin-bottom:5px;"><a href="kendra-scott-makes-major-life-change-after-sudden-end-to-zac-brow-10586.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #10586. Kendra Scott makes major life change after sudden end to Zac Brown marriage</a></li><li style="margin-bottom:5px;"><a href="california-man-buried-in-mudslide-that-destroyed-his-home-is-pict-10589.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #10589. California man buried in mudslide that destroyed his home is pictured — as his heroic acts are revealed</a></li><li style="margin-bottom:5px;"><a href="tech-report-lions-dan-campbell-gets-honest-about-facing-bears-qb--10606.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #10606. Tech Report: Lions’ Dan Campbell Gets Honest About Facing Bears QB Caleb Williams</a></li><li style="margin-bottom:5px;"><a href="harry-potter-season-1-review-removed-from-rotten-tomatoes-after-m-10823.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #10823. Harry Potter Season 1 Review Removed From Rotten Tomatoes After Major Critic Controversy</a></li><li style="margin-bottom:5px;"><a href="lizzo-reveals-major-relationship-change-in-year-end-confession-10975.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #10975. Lizzo reveals major relationship change in year-end confession</a></li></ul>
+    </div>
+    
+        <footer style="margin-top:28px; padding-top:16px; border-top:1px solid var(--border); font-size:13px; color:var(--text-muted); display:flex; flex-wrap:wrap; gap:14px; justify-content:space-between;">
+            <span>&copy; Global News Desk</span>
+            <span style="display:flex; gap:14px; flex-wrap:wrap;">
+                <a href="../index.html" style="color:var(--primary); text-decoration:none;">Home</a>
+                <a href="../about.html" style="color:var(--primary); text-decoration:none;">About</a>
+                <a href="../editorial-policy.html" style="color:var(--primary); text-decoration:none;">Editorial Policy</a>
+                <a href="../sitemap.html" style="color:var(--primary); text-decoration:none;">Sitemap</a>
+                <a href="../feed.xml" style="color:var(--primary); text-decoration:none;">RSS</a>
+            </span>
+        </footer>
+    </div>
+    <script>
+        (function() {
+            const saved = localStorage.getItem('themeMode');
+            if (saved === 'dark' || saved === 'oled' || (!saved && new Date().getHours() >= 18)) {
+                document.body.classList.add('dark-mode');
+            }
+            const btn = document.querySelector('.top-nav .ctrl-btn');
+            if (btn) {
+                btn.onclick = function() {
+                    document.body.classList.toggle('dark-mode');
+                    localStorage.setItem('themeMode', document.body.classList.contains('dark-mode') ? 'dark' : 'light');
+                };
+            }
+        })();
+    </script>
+</body>
+</html>

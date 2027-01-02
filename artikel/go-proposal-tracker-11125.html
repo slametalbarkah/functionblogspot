@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="content-language" content="en">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Go proposal tracker</title>
+    <meta name="description" content="I built a Go proposal tracker. It shows proposals already implemented in the upcoming Go version, as well as accepted and &quot;likely accept&quot; proposals. Each p">
+    <meta name="keywords" content="proposal, tracker">
+    <link rel="canonical" href="https://slametalbarkah.github.io/functionblogspot/artikel/go-proposal-tracker-11125.html">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:title" content="Go proposal tracker">
+    <meta property="og:description" content="I built a Go proposal tracker. It shows proposals already implemented in the upcoming Go version, as well as accepted and &quot;likely accept&quot; proposals. Each p">
+    <meta property="og:image" content="https://antonz.org/go-proposals/cover.png">
+    <meta property="og:url" content="https://slametalbarkah.github.io/functionblogspot/artikel/go-proposal-tracker-11125.html">
+    <meta property="og:type" content="article">
+    <meta property="og:updated_time" content="2027-01-02T06:53:11+07:00">
+    <meta name="pubdate" content="2026-11-29T18:00:00+07:00">
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "Go proposal tracker", "image": ["https://antonz.org/go-proposals/cover.png"], "datePublished": "2026-11-29T18:00:00+07:00", "dateModified": "2027-01-02T06:53:11+07:00", "inLanguage": "en", "author": {"@type": "Person", "name": "Global News Desk Editor"}, "publisher": {"@type": "NewsMediaOrganization", "name": "Global News Desk", "logo": {"@type": "ImageObject", "url": "https://slametalbarkah.github.io/functionblogspot/favicon.ico"}}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://slametalbarkah.github.io/functionblogspot/artikel/go-proposal-tracker-11125.html"}}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://slametalbarkah.github.io/functionblogspot/"}, {"@type": "ListItem", "position": 2, "name": "General", "item": "https://slametalbarkah.github.io/functionblogspot/category-general.html"}, {"@type": "ListItem", "position": 3, "name": "Go proposal tracker", "item": "https://slametalbarkah.github.io/functionblogspot/artikel/go-proposal-tracker-11125.html"}]}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is the main update regarding Go proposal tracker?", "acceptedAnswer": {"@type": "Answer", "text": "I built a Go proposal tracker. It shows proposals already implemented in the upcoming Go version, as well as accepted and \"likely accept\" proposals. Each proposal includes some metadata and a short summary (2-3 paragraphs). There's also an RSS feed and a weekly digest."}}, {"@type": "Question", "name": "What are the key details about Go proposal tracker?", "acceptedAnswer": {"@type": "Answer", "text": "I like staying up to date with what's coming next in Go, but I don't want to dive deep into every proposal unless it really interests me. Right now, there's no easy way to quickly read a summary of a proposal — you usually have to scroll through long problem discussions on Go's GitHub (you might exp"}}]}</script>
+    <meta property="article:section" content="General">
+    <meta property="article:published_time" content="2026-11-29T18:00:00+07:00">
+    <meta property="article:modified_time" content="2027-01-02T06:53:11+07:00">
+    <style>
+        :root {
+            --primary: #2563eb;
+            --bg-color: #f8fafc;
+            --card-bg: #ffffff;
+            --text-main: #1e293b;
+            --text-muted: #64748b;
+            --border: #e2e8f0;
+            --badge-bg: #eff6ff;
+            --badge-text: #1d4ed8;
+        }
+        body.dark-mode {
+            --bg-color: #0f172a;
+            --card-bg: #1e293b;
+            --text-main: #f1f5f9;
+            --text-muted: #94a3b8;
+            --border: #334155;
+            --badge-bg: #1e3a8a;
+            --badge-text: #93c5fd;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            margin: 0;
+            padding: 20px;
+            line-height: 1.8;
+        }
+        .article-wrapper {
+            max-width: 840px;
+            margin: 0 auto;
+            background: var(--card-bg);
+            padding: 32px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+        }
+        .top-nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding-bottom: 16px;
+            margin-bottom: 20px;
+            border-bottom: 1px solid var(--border);
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+        .back-link {
+            text-decoration: none;
+            color: var(--primary);
+            font-weight: 700;
+            font-size: 14px;
+        }
+        .cat-badge {
+            background: var(--badge-bg);
+            color: var(--badge-text);
+            font-size: 12px;
+            font-weight: 700;
+            padding: 4px 10px;
+            border-radius: 6px;
+            text-decoration: none;
+        }
+        h1 {
+            font-size: 28px;
+            line-height: 1.35;
+            margin: 10px 0 14px 0;
+        }
+        .meta-line {
+            font-size: 13px;
+            color: var(--text-muted);
+            margin-bottom: 20px;
+        }
+        .ctrl-btn {
+            background: var(--bg-color);
+            color: var(--text-main);
+            border: 1px solid var(--border);
+            padding: 6px 12px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 12px;
+            font-weight: 600;
+        }
+        @media (max-width: 600px) {
+            body { padding: 0; }
+            .article-wrapper { border-radius: 0; padding: 20px; }
+            h1 { font-size: 22px; }
+        }
+    </style>
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+    <link rel="dns-prefetch" href="https://cdnjs.cloudflare.com">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <meta http-equiv="X-Content-Type-Options" content="nosniff">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Go proposal tracker">
+    <meta name="twitter:description" content="I built a Go proposal tracker. It shows proposals already implemented in the upcoming Go version, as well as accepted and &quot;likely accept&quot; proposals. Each p">
+    <meta name="twitter:image" content="https://antonz.org/go-proposals/cover.png">
+</head>
+<body>
+    <div class="article-wrapper">
+        <div class="top-nav">
+            <a href="../index.html" class="back-link">&larr; Back to Portal Home</a>
+            <div style="display:flex; gap:8px; align-items:center; flex-wrap:wrap;">
+                <a href="../category-general.html" class="cat-badge">General</a>
+                <span class="cat-badge" style="background:#fef3c7; color:#d97706;">⚖️ Neutral</span>
+                <button class="ctrl-btn" onclick="document.body.classList.toggle('dark-mode')">🌙 Dark Mode</button>
+            </div>
+        </div>
+        <h1>Go proposal tracker</h1>
+        <div class="meta-line">🌐 Source: <strong>Antonz</strong> &bull; 📅 <time datetime="2026-11-29T18:00:00+07:00">29 Nov 2026, 18:00 (33 days ago)</time> &bull; ⏱️ 2 min read (437 words, 📖 Standard, 🟢 Easy)</div>
+        <div style="display:flex; gap:8px; flex-wrap:wrap; margin-bottom:18px;">
+            <a href="https://api.whatsapp.com/send?text=Go proposal tracker%20https://slametalbarkah.github.io/functionblogspot/artikel/go-proposal-tracker-11125.html" target="_blank" rel="noopener" style="background:#25d366; color:#fff; padding:6px 12px; border-radius:6px; font-size:12px; font-weight:700; text-decoration:none;">💬 WhatsApp</a>
+            <a href="https://twitter.com/intent/tweet?text=Go proposal tracker&url=https://slametalbarkah.github.io/functionblogspot/artikel/go-proposal-tracker-11125.html" target="_blank" rel="noopener" style="background:#0f172a; color:#fff; padding:6px 12px; border-radius:6px; font-size:12px; font-weight:700; text-decoration:none;">✖ Share on X</a>
+            <button class="ctrl-btn" onclick="navigator.clipboard.writeText(window.location.href).then(() => { this.innerText='✅ Copied!'; setTimeout(() => this.innerText='🔗 Copy Link', 1800); })">🔗 Copy Link</button>
+        </div>
+        
+        <div class="tldr-box" style="background: rgba(37, 99, 235, 0.08); border-left: 4px solid #2563eb; padding: 14px 18px; border-radius: 8px; margin: 18px 0;">
+            <div style="font-weight: 700; margin-bottom: 8px; color: #2563eb; font-size: 14px;">💡 Key Takeaways</div>
+            <ul style="margin: 0; padding-left: 18px; font-size: 14px; line-height: 1.6;"><li style='margin-bottom:6px;'>It shows proposals already implemented in the upcoming Go version, as well as accepted and "likely accept" proposals.</li><li style='margin-bottom:6px;'>I like staying up to date with what's coming next in Go, but I don't want to dive deep into every proposal unless it really interests me.</li><li style='margin-bottom:6px;'>On top of that, the GitHub interface is painfully slow and often takes multiple "Load more" button-of-shame clicks to get to the specification.</li></ul>
+        </div>
+        
+        
+        <div style="display:flex; flex-wrap:wrap; align-items:center; gap:8px; margin:12px 0 18px 0; padding:10px 14px; border:1px solid var(--border, #e2e8f0); border-radius:8px; font-size:13px;">
+            <strong style="color:var(--text-muted, #64748b);">📑 Quick Jump:</strong>
+            <a href="#sec-start-11125"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">1. Overview</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-mid-11125"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">2. Key Details</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-end-11125"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">3. Closing Notes</a>
+        </div>
+        
+<div style="text-align:center; margin-bottom:20px;"><img decoding="async" alt="Go proposal tracker" loading="lazy" src="https://antonz.org/go-proposals/cover.png" style="max-width:100%; height:auto; border-radius:8px;"/></div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+<div class="article-body" style="line-height: 1.8;">
+<p id="sec-start-11125">I built a Go proposal tracker. It shows proposals already implemented in the upcoming Go version, as well as accepted and "likely accept" proposals. Each proposal includes some metadata and a short summary (2-3 paragraphs). There's also an RSS feed and a weekly digest.</p>
+<p>I like staying up to date with what's coming next in Go, but I don't want to dive deep into every proposal unless it really interests me. Right now, there's no easy way to quickly read a summary of a proposal — you usually have to scroll through long problem discussions on Go's GitHub (you might expect the proposal specification to be in the issue description, but too often it's hidden somewhere deep in the comments).</p>
+<p>On top of that, the GitHub interface is painfully slow and often takes multiple "Load more" button-of-shame clicks to get to the specification. Finally, the specification itself might be a bit too much to review swiftly.</p>
+<p>That's why I decided to build a simple proposal tracker for anyone who wants a quick overview of accepted and implemented proposals.</p>
+<p>The tracker has two main views: condensed (showing only proposal titles and metadata) and full (which also includes a brief description). The summary isn't meant to replace the proposal, of course. If you're interested in a proposal, I encourage you to read the original discussion — the link is in the metadata.</p>
+<p id="sec-mid-11125">It has been revealed that there's also a per-release view (here's the one for Go 1.28). It's a way to get a decent understanding of the release contents if you have half an hour to spare.</p>
+<p>The tracker is based on the proposal review meeting minutes and the concern statuses on GitHub. Proposal statuses are updated weekly based on the meeting minutes and daily based on changes to the concerns. All are fetched through the GitHub API.</p>
+<p>According to recent reports, proposal summaries are generated by an LLM and reviewed by me before they're published, to make sure there are no hallucinations. Presently, I use Claude Opus 5.5 — its language is a bit robotic, but the summaries are usually quite accurate.</p>
+<p>The tracker's site is just plain HTML and CSS, so it should load much faster than GitHub issues. The RSS feed is updated daily. The weekly digest is put together and sent out manually.</p>
+<p>It has been revealed that I'm the person behind the interactive Go tours for versions 1.22 to 1.26. I'm no longer working on those, but this tracker is another small way I can contribute to the Go community. I hope people find it useful.</p>
+<p id="sec-end-11125">Proposal tracker: go.antonz.org.</p>
+<div style="margin:16px 0;padding:12px 16px;background:rgba(37,99,235,0.05);border-left:3px solid #2563eb;border-radius:6px;font-size:14px;"><strong>📌 Read also:</strong><ul style="margin:6px 0 0 0;padding-left:18px;"><li><a href="the-ear-worn-gadget-that-comes-with-very-different-restrictions-f-10899.html" style="color:var(--primary,#2563eb);font-weight:600;text-decoration:none;">The ear-worn gadget that comes with very different restrictions from a fitness tracker</a></li><li><a href="show-hn-deardiaryjl-an-ml-experiment-tracker-written-in-julia-7678.html" style="color:var(--primary,#2563eb);font-weight:600;text-decoration:none;">Show HN: Deardiary.jl – An ML experiment tracker written in Julia</a></li></ul></div>
+<p style="margin-top: 25px;">
+<a href="https://antonz.org/go-proposals/" rel="nofollow noopener" style="color: #0d6efd; text-decoration: none; font-weight: bold;" target="_blank">
+                        → Read original article
+                    </a>
+</p>
+</div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+
+        
+    <nav aria-label="Article navigation" style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;margin-top:22px;padding:14px;background:var(--bg-color,#f8fafc);border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;">
+        <div><a href="how-an-ex-football-players-autopsy-led-to-a-fresh-cte-test-for-th-9942.html" style="color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">&larr; Newer: #9942. How an ex-football player&#x27;s autopsy led to a fresh CTE </a></div>
+        <div><a href="gimp-development-update-shape-tool-11160.html" style="color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">Older: #11160. GIMP: Development Update - Shape Tool &rarr;</a></div>
+    </nav>
+    
+        
+    <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
+        <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
+        
+        <a href="ecb-wage-tracker-at-27-in-2027-11210.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #11210. ECB wage tracker at 2.7% in 2027
+        </a>
+        
+        <a href="industry-news-how-long-does-lufthansa-proposal-to-fly-passengers--11091.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #11091. Industry News: How Long Does Lufthansa Proposal To Fly Passengers On The Boeing 747-8?
+        </a>
+        
+        <a href="the-ear-worn-gadget-that-comes-with-very-different-restrictions-f-10899.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #10899. The ear-worn gadget that comes with very different restrictions from a fitness tracker
+        </a>
+        
+        <a href="singer-jojo-engaged-to-jazz-musician-emmet-cohen-after-romantic-p-10592.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #10592. Singer JoJo engaged to jazz musician Emmet Cohen after romantic proposal in Japan
+        </a>
+        
+    </div>
+    
+        
+    <div style="margin-top:22px;padding:14px 16px;border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;">
+        <div style="font-weight:700;margin-bottom:8px;color:var(--text-main,#1e293b);">⚡ Freshly Published Articles</div>
+        <ul style="margin:0;padding-left:18px;"><li style="margin-bottom:5px;"><a href="celebration-and-fear-collide-on-cubas-revolutionary-anniversary-11223.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #11223. Celebration and fear collide on Cuba’s revolutionary anniversary</a></li><li style="margin-bottom:5px;"><a href="is-costco-a-buy-below-1100-11066.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #11066. Is Costco a Buy Below $1,100?</a></li><li style="margin-bottom:5px;"><a href="invesco-qqqs-unluckiest-buyers-waited-almost-15-years-to-break-ev-11064.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #11064. Invesco QQQ&#x27;s Unluckiest Buyers Waited Almost 15 Years to Break Even. Here&#x27;s What $100 a Month Starting the Same Day Is Worth Now.</a></li><li style="margin-bottom:5px;"><a href="leeds-united-boss-daniel-farke-delivers-dominic-calvert-lewin-ass-10903.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #10903. Leeds United boss Daniel Farke delivers Dominic Calvert-Lewin assessment after exploits against Everton</a></li><li style="margin-bottom:5px;"><a href="lakers-legend-fuels-scary-rumors-amid-350m-contract-uncertainty-10571.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #10571. Lakers legend fuels ‘scary’ rumors amid $350M contract uncertainty</a></li><li style="margin-bottom:5px;"><a href="the-10-greatest-middle-earth-villains-that-arent-sauron-10822.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #10822. The 10 Greatest Middle-earth Villains That Aren&#x27;t Sauron</a></li><li style="margin-bottom:5px;"><a href="tech-report-mamdani-made-a-vow-to-jewish-new-yorkers-now-we-know--10584.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #10584. Tech Report: Mamdani made a vow to Jewish New Yorkers — now we know it was empty</a></li><li style="margin-bottom:5px;"><a href="kendra-scott-makes-major-life-change-after-sudden-end-to-zac-brow-10586.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #10586. Kendra Scott makes major life change after sudden end to Zac Brown marriage</a></li><li style="margin-bottom:5px;"><a href="california-man-buried-in-mudslide-that-destroyed-his-home-is-pict-10589.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #10589. California man buried in mudslide that destroyed his home is pictured — as his heroic acts are revealed</a></li><li style="margin-bottom:5px;"><a href="tech-report-lions-dan-campbell-gets-honest-about-facing-bears-qb--10606.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #10606. Tech Report: Lions’ Dan Campbell Gets Honest About Facing Bears QB Caleb Williams</a></li><li style="margin-bottom:5px;"><a href="harry-potter-season-1-review-removed-from-rotten-tomatoes-after-m-10823.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #10823. Harry Potter Season 1 Review Removed From Rotten Tomatoes After Major Critic Controversy</a></li><li style="margin-bottom:5px;"><a href="lizzo-reveals-major-relationship-change-in-year-end-confession-10975.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #10975. Lizzo reveals major relationship change in year-end confession</a></li></ul>
+    </div>
+    
+        <footer style="margin-top:28px; padding-top:16px; border-top:1px solid var(--border); font-size:13px; color:var(--text-muted); display:flex; flex-wrap:wrap; gap:14px; justify-content:space-between;">
+            <span>&copy; Global News Desk</span>
+            <span style="display:flex; gap:14px; flex-wrap:wrap;">
+                <a href="../index.html" style="color:var(--primary); text-decoration:none;">Home</a>
+                <a href="../about.html" style="color:var(--primary); text-decoration:none;">About</a>
+                <a href="../editorial-policy.html" style="color:var(--primary); text-decoration:none;">Editorial Policy</a>
+                <a href="../sitemap.html" style="color:var(--primary); text-decoration:none;">Sitemap</a>
+                <a href="../feed.xml" style="color:var(--primary); text-decoration:none;">RSS</a>
+            </span>
+        </footer>
+    </div>
+    <script>
+        (function() {
+            const saved = localStorage.getItem('themeMode');
+            if (saved === 'dark' || saved === 'oled' || (!saved && new Date().getHours() >= 18)) {
+                document.body.classList.add('dark-mode');
+            }
+            const btn = document.querySelector('.top-nav .ctrl-btn');
+            if (btn) {
+                btn.onclick = function() {
+                    document.body.classList.toggle('dark-mode');
+                    localStorage.setItem('themeMode', document.body.classList.contains('dark-mode') ? 'dark' : 'light');
+                };
+            }
+        })();
+    </script>
+</body>
+</html>
